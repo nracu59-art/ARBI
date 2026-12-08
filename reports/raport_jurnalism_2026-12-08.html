@@ -1,0 +1,841 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Monitorizare Jurnalism Investigativ Moldova – 08.12.2026</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: 'Segoe UI', Arial, sans-serif; background: #f0f2f5; color: #2c3e50; }
+  .header { background: #1b4332; color: #fff; padding: 28px 40px; }
+  .header h1 { font-size: 1.6rem; font-weight: 700; letter-spacing: 0.5px; }
+  .header .subtitle { margin-top: 6px; font-size: 0.9rem; opacity: 0.85; }
+  .stats-bar { background: #2d6a4f; color: #fff; padding: 16px 40px;
+                display: flex; gap: 36px; flex-wrap: wrap; }
+  .stat { display: flex; flex-direction: column; }
+  .stat .val { font-size: 1.8rem; font-weight: 700; }
+  .stat .lbl { font-size: 0.72rem; opacity: 0.82; text-transform: uppercase; letter-spacing: 0.8px; }
+  .cat-bar { background: #40916c; color: #fff; padding: 12px 40px;
+              display: flex; gap: 16px; flex-wrap: wrap; align-items: center; }
+  .cat-chip { background: rgba(255,255,255,0.18); border-radius: 20px;
+               padding: 4px 14px; font-size: 0.78rem; font-weight: 600;
+               white-space: nowrap; }
+  .container { max-width: 1040px; margin: 30px auto; padding: 0 20px 40px; }
+  .section-title { font-size: 0.95rem; font-weight: 700; color: #1b4332;
+                    text-transform: uppercase; letter-spacing: 1px;
+                    margin: 28px 0 14px; border-bottom: 2px solid #1b4332;
+                    padding-bottom: 6px; display: flex; align-items: center; gap: 8px; }
+  .card { background: #fff; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,.08);
+           padding: 18px 22px; margin-bottom: 14px; border-left: 5px solid #1b4332;
+           transition: box-shadow .15s; }
+  .card:hover { box-shadow: 0 4px 16px rgba(0,0,0,.13); }
+  .card.investigativ { border-left-color: #d62828; }
+  .card-title { font-size: 1rem; font-weight: 700; color: #1b4332; margin-bottom: 8px; }
+  .card-title a { color: inherit; text-decoration: none; }
+  .card-title a:hover { text-decoration: underline; }
+  .meta { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 8px;
+           font-size: 0.8rem; color: #555; }
+  .badge { display: inline-block; font-size: 0.68rem; font-weight: 700;
+            padding: 2px 8px; border-radius: 12px; color: #fff;
+            margin-right: 4px; vertical-align: middle; }
+  .badge-inv { background: #d62828; }
+  .source-tag { background: #e8f4ec; color: #1b4332; border-radius: 4px;
+                 padding: 1px 8px; font-size: 0.75rem; font-weight: 600; }
+  .summary { font-size: 0.85rem; color: #444; line-height: 1.55; margin-top: 6px; }
+  .cat-tags { margin-top: 8px; display: flex; flex-wrap: wrap; gap: 6px; }
+  .cat-tag { font-size: 0.72rem; padding: 2px 10px; border-radius: 10px;
+              font-weight: 600; background: #e8f4ec; color: #1b4332; }
+  .link-btn { display: inline-block; margin-top: 10px; padding: 5px 14px;
+               background: #1b4332; color: #fff; border-radius: 5px;
+               font-size: 0.78rem; text-decoration: none; font-weight: 600; }
+  .link-btn:hover { background: #2d6a4f; }
+  .empty-box { background: #fff; border-radius: 8px; padding: 30px 24px;
+                text-align: center; color: #7f8c8d; font-size: 0.95rem;
+                box-shadow: 0 2px 8px rgba(0,0,0,.06); }
+  .source-grid { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 24px; }
+  .source-box { background: #fff; border-radius: 8px; padding: 12px 18px;
+                 box-shadow: 0 2px 6px rgba(0,0,0,.07); min-width: 140px;
+                 border-top: 3px solid #1b4332; }
+  .source-box .sname { font-size: 0.78rem; font-weight: 700; color: #1b4332; }
+  .source-box .scount { font-size: 1.4rem; font-weight: 700; color: #2d6a4f; margin-top: 2px; }
+  .footer { text-align: center; font-size: 0.75rem; color: #999;
+             margin-top: 40px; padding-bottom: 20px; }
+  @media (max-width: 600px) {
+    .header, .stats-bar, .cat-bar { padding: 18px 16px; }
+    .stats-bar { gap: 20px; }
+  }
+</style>
+</head>
+<body>
+<div class="header">
+  <h1>🔍 Monitorizare Jurnalism Investigativ – Moldova</h1>
+  <div class="subtitle">
+    Surse monitorizate: 8 &nbsp;|&nbsp;
+    Ultimele 26 ore &nbsp;|&nbsp;
+    Generat: 2026-12-08 17:49 UTC
+  </div>
+</div>
+<div class="stats-bar">
+  <div class="stat"><span class="val">129</span><span class="lbl">Articole noi</span></div>
+  <div class="stat"><span class="val">43</span><span class="lbl">Investigative</span></div>
+  <div class="stat"><span class="val">8</span><span class="lbl">Surse active</span></div>
+  <div class="stat"><span class="val">08.12.2026</span><span class="lbl">Data raportului</span></div>
+</div>
+<div class="cat-bar">
+  <span style="font-size:.8rem;opacity:.85;margin-right:4px">Categorii:</span>
+  <span class="cat-chip">⚖️ Justiție & Procurori (78)</span><span class="cat-chip">🏛️ Politică & Putere (49)</span><span class="cat-chip">📰 Media & Libertatea Presei (18)</span><span class="cat-chip">💰 Corupție (8)</span><span class="cat-chip">💼 Afaceri & Contracte Publice (6)</span><span class="cat-chip">🔐 Securitate & Intelligence (3)</span><span class="cat-chip">👥 Social & Drepturile Omului (1)</span>
+</div>
+<div class="container">
+<div class="section-title">📊 Articole pe surse</div><div class="source-grid"><div class="source-box"><div class="sname">Anticorupție.md</div><div class="scount">100</div></div><div class="source-box"><div class="sname">Ziarul de Gardă</div><div class="scount">10</div></div><div class="source-box"><div class="sname">Mold-Street</div><div class="scount">7</div></div><div class="source-box"><div class="sname">Jurnal.md</div><div class="scount">6</div></div><div class="source-box"><div class="sname">Newsmaker.md</div><div class="scount">4</div></div><div class="source-box"><div class="sname">RISE Moldova</div><div class="scount">1</div></div><div class="source-box"><div class="sname">Agora.md</div><div class="scount">1</div></div></div>
+<div class="section-title">🔍 Articole Investigative (43)</div>
+
+  <div class="card investigativ">
+    <div class="card-title"><a href="https://anticoruptie.md/ro/post_show/dosare/scheme-de-fraudare-a-achizitiilor-publice-la-ministerul-apararii-108-perchezitii-13-retineri-comisioane-ilegale-de-15-si-prejudicii-de-peste-60-de-milioane-de-lei" target="_blank">Scheme de fraudare a achizițiilor publice la Ministerul Apărării: 108 percheziții, 13 rețineri, comisioane ilegale de 15% și prejudicii de peste 60 de milioane de lei</a> <span class="badge badge-inv">🔍 Investigativ</span></div>
+    <div class="meta">
+      <span class="source-tag">📰 Anticorupție.md</span>
+      <span>📅 08.12.2026</span>
+    </div>
+    <div class='summary'>13 persoane au fost reținute și 108 percheziții au fost efectuate marți, 8 decembrie, de ofițerii Centrului Național Anticorupție (CNA), în comun cu procurorii Procuraturii Anticorupție (PA), la Agenția Asigurare Resurse și Administrare Patrimoniu a ...</div>
+    <div class='cat-tags'><span class="cat-tag">⚖️ Justiție & Procurori</span></div>
+    <a class="link-btn" href="https://anticoruptie.md/ro/post_show/dosare/scheme-de-fraudare-a-achizitiilor-publice-la-ministerul-apararii-108-perchezitii-13-retineri-comisioane-ilegale-de-15-si-prejudicii-de-peste-60-de-milioane-de-lei" target="_blank">Citește articolul →</a>
+  </div>
+
+  <div class="card investigativ">
+    <div class="card-title"><a href="https://anticoruptie.md/ro/post_show/dosare/cine-sunt-cei-5-functionari-retinuti-in-dosarul-de-coruptie-de-la-ministerul-apararii-ce-se-stie-despre-ei-si-ce-ancheteaza-cna" target="_blank">Cine sunt cei 5 funcționari reținuți în dosarul de corupție de la Ministerul Apărării. Ce se știe despre ei și ce anchetează CNA</a> <span class="badge badge-inv">🔍 Investigativ</span></div>
+    <div class="meta">
+      <span class="source-tag">📰 Anticorupție.md</span>
+      <span>📅 08.12.2026</span>
+    </div>
+    <div class='summary'>Dintre cele 13 persoane reținute în urma celor 108 percheziții desfășurate de CNA și Procuratura Anticorupție în dosarul achizițiilor publice de la Ministerul Apărării, 5 nume au fost făcute publice până acum de presă, pe baza unor surse. CNA nu a...</div>
+    <div class='cat-tags'><span class="cat-tag">⚖️ Justiție & Procurori</span><span class="cat-tag">🏛️ Politică & Putere</span><span class="cat-tag">📰 Media & Libertatea Presei</span></div>
+    <a class="link-btn" href="https://anticoruptie.md/ro/post_show/dosare/cine-sunt-cei-5-functionari-retinuti-in-dosarul-de-coruptie-de-la-ministerul-apararii-ce-se-stie-despre-ei-si-ce-ancheteaza-cna" target="_blank">Citește articolul →</a>
+  </div>
+
+  <div class="card investigativ">
+    <div class="card-title"><a href="https://anticoruptie.md/ro/post_show/stiri/integritatea-alegerilor-depinde-de-o-dezbatere-publica-autentica-de-informatii-de-incredere-si-de-jurnalism-independent-vitalie-gritco-de-la-stratcom-la-forumul-jurnalistilor-de-investigatie" target="_blank">„Integritatea alegerilor depinde de o dezbatere publică autentică, de informații de încredere și de jurnalism independent”. Vitalie Gritco, de la StratCom, la Forumul Jurnaliștilor de Investigație</a> <span class="badge badge-inv">🔍 Investigativ</span></div>
+    <div class="meta">
+      <span class="source-tag">📰 Anticorupție.md</span>
+      <span>📅 08.12.2026</span>
+    </div>
+    <div class='summary'>Jurnalismul de investigație este esențial pentru protejarea integrității electorale, dezvăluirea tentativelor de manipulare și informarea corectă a cetățenilor. Este mesajul transmis de StratCom Moldova — Centrul pentru Comunicare Strategică și Contr...</div>
+    <div class='cat-tags'><span class="cat-tag">⚖️ Justiție & Procurori</span><span class="cat-tag">🏛️ Politică & Putere</span><span class="cat-tag">📰 Media & Libertatea Presei</span></div>
+    <a class="link-btn" href="https://anticoruptie.md/ro/post_show/stiri/integritatea-alegerilor-depinde-de-o-dezbatere-publica-autentica-de-informatii-de-incredere-si-de-jurnalism-independent-vitalie-gritco-de-la-stratcom-la-forumul-jurnalistilor-de-investigatie" target="_blank">Citește articolul →</a>
+  </div>
+
+  <div class="card investigativ">
+    <div class="card-title"><a href="https://anticoruptie.md/ro/post_show/special/fundatia-mercator-elvetia-se-alatura-ij4eu-ca-finantator-urmeaza-un-nou-apel-de-granturi-pentru-investigatii-transfrontaliere" target="_blank">Fundația Mercator Elveția se alătură IJ4EU ca finanțator. Urmează un nou apel de granturi pentru investigații transfrontaliere</a> <span class="badge badge-inv">🔍 Investigativ</span></div>
+    <div class="meta">
+      <span class="source-tag">📰 Anticorupție.md</span>
+      <span>📅 08.12.2026</span>
+    </div>
+    <div class='summary'>Fundația Mercator Elveția s-a alăturat programului Investigative Journalism for Europe (IJ4EU) în calitate de nou co-finanțator, consolidând una dintre cele mai importante surse de finanțare pentru jurnalismul de investigație de interes public din Eu...</div>
+    <div class='cat-tags'><span class="cat-tag">💼 Afaceri & Contracte Publice</span></div>
+    <a class="link-btn" href="https://anticoruptie.md/ro/post_show/special/fundatia-mercator-elvetia-se-alatura-ij4eu-ca-finantator-urmeaza-un-nou-apel-de-granturi-pentru-investigatii-transfrontaliere" target="_blank">Citește articolul →</a>
+  </div>
+
+  <div class="card investigativ">
+    <div class="card-title"><a href="https://anticoruptie.md/ro/post_show/dosare/dupa-16-ani-de-judecata-mitropolia-basarabiei-a-castigat-procesul-privind-folosinta-lacasurilor-de-cult-ocrotite-de-stat" target="_blank">După 16 ani de judecată, Mitropolia Basarabiei a câștigat procesul privind folosința lăcașurilor de cult ocrotite de stat</a> <span class="badge badge-inv">🔍 Investigativ</span></div>
+    <div class="meta">
+      <span class="source-tag">📰 Anticorupție.md</span>
+      <span>📅 08.12.2026</span>
+    </div>
+    <div class='summary'>Mitropolia Basarabiei a obținut, după 16 ani de judecată, anularea definitivă a temeiului juridic care permitea unei singure structuri bisericești să folosească, în mod exclusiv, lăcașuri de cult ocrotite de stat. La 7 decembrie 2026, Curtea Supremă ...</div>
+    <div class='cat-tags'><span class="cat-tag">⚖️ Justiție & Procurori</span><span class="cat-tag">🏛️ Politică & Putere</span></div>
+    <a class="link-btn" href="https://anticoruptie.md/ro/post_show/dosare/dupa-16-ani-de-judecata-mitropolia-basarabiei-a-castigat-procesul-privind-folosinta-lacasurilor-de-cult-ocrotite-de-stat" target="_blank">Citește articolul →</a>
+  </div>
+
+  <div class="card investigativ">
+    <div class="card-title"><a href="https://anticoruptie.md/ro/post_show/stiri/coruptia-nu-va-fi-tolerata-nimeni-nu-este-mai-presus-de-lege-reactii-dupa-perchezitiile-cna-la-ministerul-apararii" target="_blank">„Corupția nu va fi tolerată. Nimeni nu este mai presus de lege”. Reacții după perchezițiile CNA la Ministerul Apărării</a> <span class="badge badge-inv">🔍 Investigativ</span></div>
+    <div class="meta">
+      <span class="source-tag">📰 Anticorupție.md</span>
+      <span>📅 08.12.2026</span>
+    </div>
+    <div class='summary'>Perchezițiile desfășurate de Centrul Național Anticorupție (CNA) și Procuratura Anticorupție (PA) în dosarul fraudării achizițiilor publice de la Ministerul Apărării, soldate cu 13 persoane reținute, au provocat reacții la cel mai înalt nivel — de la...</div>
+    <div class='cat-tags'><span class="cat-tag">⚖️ Justiție & Procurori</span><span class="cat-tag">💰 Corupție</span></div>
+    <a class="link-btn" href="https://anticoruptie.md/ro/post_show/stiri/coruptia-nu-va-fi-tolerata-nimeni-nu-este-mai-presus-de-lege-reactii-dupa-perchezitiile-cna-la-ministerul-apararii" target="_blank">Citește articolul →</a>
+  </div>
+
+  <div class="card investigativ">
+    <div class="card-title"><a href="https://anticoruptie.md/ro/post_show/stiri/balti-risca-sa-plateasca-peste-184000-de-euro-pentru-o-greseala-la-o-achizitie-europeana-investigatie-nordnews" target="_blank">Bălțenii riscă să plătească peste 184.000 de euro pentru o greșeală la o achiziție europeană. Investigație NordNews</a> <span class="badge badge-inv">🔍 Investigativ</span></div>
+    <div class="meta">
+      <span class="source-tag">📰 Anticorupție.md</span>
+      <span>📅 08.12.2026</span>
+    </div>
+    <div class='summary'>Municipiul Bălți riscă să achite din bugetul local peste 184.000 de euro, după ce un audit a constatat nereguli la o achiziție publică dintr-un proiect transfrontalier realizat împreună cu Primăria Botoșani. Constatarea apare într-o investigație publ...</div>
+    <div class='cat-tags'><span class="cat-tag">⚖️ Justiție & Procurori</span><span class="cat-tag">🏛️ Politică & Putere</span><span class="cat-tag">💼 Afaceri & Contracte Publice</span></div>
+    <a class="link-btn" href="https://anticoruptie.md/ro/post_show/stiri/balti-risca-sa-plateasca-peste-184000-de-euro-pentru-o-greseala-la-o-achizitie-europeana-investigatie-nordnews" target="_blank">Citește articolul →</a>
+  </div>
+
+  <div class="card investigativ">
+    <div class="card-title"><a href="https://anticoruptie.md/ro/post_show/dosare/fostul-premier-iurie-leanca-condamnat-la-6-ani-de-inchisoare-cu-executare-in-dosarul-concesionarii-aeroportului" target="_blank">Fostul premier Iurie Leancă, condamnat la 6 ani de închisoare cu executare în dosarul concesionării Aeroportului</a> <span class="badge badge-inv">🔍 Investigativ</span></div>
+    <div class="meta">
+      <span class="source-tag">📰 Anticorupție.md</span>
+      <span>📅 08.12.2026</span>
+    </div>
+    <div class='summary'>Fostul prim-ministru Iurie Leancă a fost condamnat la șase ani de închisoare cu executare în dosarul concesionării Aeroportului Internațional Chișinău. Sentința a fost pronunțată luni, 30 noiembrie, de Judecătoria Chișinău, sediul Buiucani, în primă ...</div>
+    <div class='cat-tags'><span class="cat-tag">⚖️ Justiție & Procurori</span><span class="cat-tag">🏛️ Politică & Putere</span></div>
+    <a class="link-btn" href="https://anticoruptie.md/ro/post_show/dosare/fostul-premier-iurie-leanca-condamnat-la-6-ani-de-inchisoare-cu-executare-in-dosarul-concesionarii-aeroportului" target="_blank">Citește articolul →</a>
+  </div>
+
+  <div class="card investigativ">
+    <div class="card-title"><a href="https://anticoruptie.md/ro/post_show/dosare/dosarul-concesionarii-aeroportului-chisinau-ajunge-la-verdict-fostul-premier-leanca-si-alti-sapte-fosti-oficiali-isi-afla-azi-sentinta" target="_blank">Dosarul concesionării Aeroportului Chișinău ajunge la verdict. Fostul premier Leancă și alți șapte foști oficiali își află azi sentința</a> <span class="badge badge-inv">🔍 Investigativ</span></div>
+    <div class="meta">
+      <span class="source-tag">📰 Anticorupție.md</span>
+      <span>📅 08.12.2026</span>
+    </div>
+    <div class='summary'>După mai bine de 12 ani de la pornirea urmăririi penale, dosarul concesionării Aeroportului Internațional Chișinău ajunge luni, 30 noiembrie, la verdict în prima instanță. Opt foști demnitari și funcționari publici, printre care fostul premier Iurie ...</div>
+    <div class='cat-tags'><span class="cat-tag">⚖️ Justiție & Procurori</span><span class="cat-tag">🏛️ Politică & Putere</span></div>
+    <a class="link-btn" href="https://anticoruptie.md/ro/post_show/dosare/dosarul-concesionarii-aeroportului-chisinau-ajunge-la-verdict-fostul-premier-leanca-si-alti-sapte-fosti-oficiali-isi-afla-azi-sentinta" target="_blank">Citește articolul →</a>
+  </div>
+
+  <div class="card investigativ">
+    <div class="card-title"><a href="https://anticoruptie.md/ro/post_show/dosare/administratorul-zel-balti-marin-ciobanu-printre-persoanele-retinute-in-dosarul-achizitiilor-de-la-aparare-cine-este-marin-din-interceptarile-cna" target="_blank">Administratorul ZEL Bălți printre persoanele reținute în dosarul achizițiilor de la Apărare. Cine este „Marin” din interceptările CNA</a> <span class="badge badge-inv">🔍 Investigativ</span></div>
+    <div class="meta">
+      <span class="source-tag">📰 Anticorupție.md</span>
+      <span>📅 08.12.2026</span>
+    </div>
+    <div class='summary'>Administratorul Zonei Economice Libere (ZEL) „Bălți”, Marin Ciobanu, s-ar număra printre persoanele reținute marți dimineață, 8 decembrie, în cadrul operațiunii de amploare a Centrului Național Anticorupție (CNA) și a Procuraturii Anticorupție (PA) î...</div>
+    <div class='cat-tags'><span class="cat-tag">⚖️ Justiție & Procurori</span></div>
+    <a class="link-btn" href="https://anticoruptie.md/ro/post_show/dosare/administratorul-zel-balti-marin-ciobanu-printre-persoanele-retinute-in-dosarul-achizitiilor-de-la-aparare-cine-este-marin-din-interceptarile-cna" target="_blank">Citește articolul →</a>
+  </div>
+
+  <div class="card investigativ">
+    <div class="card-title"><a href="https://anticoruptie.md/ro/post_show/stiri/ministrul-apararii-anatolie-nosatii-si-a-depus-demisia-de-onoare-dupa-perchezitiile-cna-in-dosarul-achizitiilor-trucate" target="_blank">Ministrul Apărării, Anatolie Nosatîi, și-a depus demisia de onoare după perchezițiile CNA în dosarul achizițiilor trucate</a> <span class="badge badge-inv">🔍 Investigativ</span></div>
+    <div class="meta">
+      <span class="source-tag">📰 Anticorupție.md</span>
+      <span>📅 08.12.2026</span>
+    </div>
+    <div class='summary'>Ministrul Apărării, Anatolie Nosatîi, și-a anunțat demisia de onoare, în urma perchezițiilor desfășurate de Centrul Național Anticorupție (CNA) și Procuratura Anticorupție (PA) în dosarul privind trucarea achizițiilor publice din sectorul apărării, î...</div>
+    <div class='cat-tags'><span class="cat-tag">⚖️ Justiție & Procurori</span><span class="cat-tag">🏛️ Politică & Putere</span></div>
+    <a class="link-btn" href="https://anticoruptie.md/ro/post_show/stiri/ministrul-apararii-anatolie-nosatii-si-a-depus-demisia-de-onoare-dupa-perchezitiile-cna-in-dosarul-achizitiilor-trucate" target="_blank">Citește articolul →</a>
+  </div>
+
+  <div class="card investigativ">
+    <div class="card-title"><a href="https://anticoruptie.md/ro/post_show/interviuri/cornelia-cozonac-sor-cu-toate-schemele-lui-s-a-mutat-in-kargazstan" target="_blank">Cornelia Cozonac: „Șor cu toate schemele lui s-a mutat în Kârgâzstan”</a> <span class="badge badge-inv">🔍 Investigativ</span></div>
+    <div class="meta">
+      <span class="source-tag">📰 Anticorupție.md</span>
+      <span>📅 08.12.2026</span>
+    </div>
+    <div class='summary'>Ce ascunde plăcerea de a realiza investigații jurnalistice? Cum ar trebui jurnaliștii să țină piept războiului hibrid rusesc, în condițiile în care spațiul informațional al Republicii Moldova nu este deloc securizat? Și de ce orice guvernare trebuie ...</div>
+    <div class='cat-tags'><span class="cat-tag">⚖️ Justiție & Procurori</span><span class="cat-tag">🏛️ Politică & Putere</span><span class="cat-tag">📰 Media & Libertatea Presei</span></div>
+    <a class="link-btn" href="https://anticoruptie.md/ro/post_show/interviuri/cornelia-cozonac-sor-cu-toate-schemele-lui-s-a-mutat-in-kargazstan" target="_blank">Citește articolul →</a>
+  </div>
+
+  <div class="card investigativ">
+    <div class="card-title"><a href="https://anticoruptie.md/ro/post_show/special/justitia-climatica-republica-moldova-se-incalzeste-spatiile-publice-tin-pasul" target="_blank">JUSTIȚIA CLIMATICĂ: Republica Moldova se încălzește. Spațiile publice țin pasul?</a> <span class="badge badge-inv">🔍 Investigativ</span></div>
+    <div class="meta">
+      <span class="source-tag">📰 Anticorupție.md</span>
+      <span>📅 08.12.2026</span>
+    </div>
+    <div class='summary'>Bănci amplasate în plin soare, stații de transport public fără umbră, terenuri de joacă și stadioane expuse arșiței. În perioadele caniculare, unele investiții publice își pierd o parte din utilitate tocmai atunci când oamenii au nevoie de ele. În Re...</div>
+    <div class='cat-tags'><span class="cat-tag">⚖️ Justiție & Procurori</span><span class="cat-tag">💼 Afaceri & Contracte Publice</span></div>
+    <a class="link-btn" href="https://anticoruptie.md/ro/post_show/special/justitia-climatica-republica-moldova-se-incalzeste-spatiile-publice-tin-pasul" target="_blank">Citește articolul →</a>
+  </div>
+
+  <div class="card investigativ">
+    <div class="card-title"><a href="https://anticoruptie.md/ro/post_show/stiri/premiile-pentru-excelenta-au-ajuns-la-destinatari-cele-mai-bune-investigatii-jurnalistice-premiate-in-cadrul-forumului-jurnalistilor-de-investigatie-2" target="_blank">Premiile pentru Excelență au ajuns la destinatari. Cele mai bune investigații jurnalistice, premiate în cadrul Forumului Jurnaliștilor de Investigație</a> <span class="badge badge-inv">🔍 Investigativ</span></div>
+    <div class="meta">
+      <span class="source-tag">📰 Anticorupție.md</span>
+      <span>📅 08.12.2026</span>
+    </div>
+    <div class='summary'>Juriul Concursului de Excelență în Jurnalismul de Investigație, organizat în cadrul Forumului Jurnaliștilor de Investigație, a anunțat câștigătorii competiției. Este vorba despre 4 premii, la patru categorii. Patru dintre cele 30 de investigații de r...</div>
+    <div class='cat-tags'><span class="cat-tag">⚖️ Justiție & Procurori</span><span class="cat-tag">📰 Media & Libertatea Presei</span></div>
+    <a class="link-btn" href="https://anticoruptie.md/ro/post_show/stiri/premiile-pentru-excelenta-au-ajuns-la-destinatari-cele-mai-bune-investigatii-jurnalistice-premiate-in-cadrul-forumului-jurnalistilor-de-investigatie-2" target="_blank">Citește articolul →</a>
+  </div>
+
+  <div class="card investigativ">
+    <div class="card-title"><a href="https://anticoruptie.md/ro/post_show/stiri/premiile-pentru-excelenta-cele-patru-investigatii-jurnalistice-care-au-facut-anul" target="_blank">Premiile pentru Excelență// Cele patru investigații jurnalistice care au făcut anul</a> <span class="badge badge-inv">🔍 Investigativ</span></div>
+    <div class="meta">
+      <span class="source-tag">📰 Anticorupție.md</span>
+      <span>📅 08.12.2026</span>
+    </div>
+    <div class='summary'>Patru investigații jurnalistice au acumulat cel mai mare punctaj din partea juriului internațional al Concursului de Excelență în Jurnalismul de Investigație, organizat în cadrul Forumului Jurnaliștilor de Investigație. Anchetele au fost selectate di...</div>
+    <div class='cat-tags'><span class="cat-tag">⚖️ Justiție & Procurori</span><span class="cat-tag">📰 Media & Libertatea Presei</span></div>
+    <a class="link-btn" href="https://anticoruptie.md/ro/post_show/stiri/premiile-pentru-excelenta-cele-patru-investigatii-jurnalistice-care-au-facut-anul" target="_blank">Citește articolul →</a>
+  </div>
+
+  <div class="card investigativ">
+    <div class="card-title"><a href="https://anticoruptie.md/ro/post_show/stiri/adela-sevciuc" target="_blank">Jurnalista Adela Șevciuc, despre „Fețele nevăzute ale oligarhului”, o investigație de rezonanță a echipei Cu Sens</a> <span class="badge badge-inv">🔍 Investigativ</span></div>
+    <div class="meta">
+      <span class="source-tag">📰 Anticorupție.md</span>
+      <span>📅 08.12.2026</span>
+    </div>
+    <div class='summary'>Cum se construiește o investigație video? O întrebare de principiu pentru jurnaliștii care abordează genul investigativ. În cadrul Forumului Jurnaliștilor de Investigație, jurnalista Adela Șevciuc a demonstrat, pas cu pas, cum se transformă un dosar...</div>
+    <div class='cat-tags'><span class="cat-tag">⚖️ Justiție & Procurori</span><span class="cat-tag">🏛️ Politică & Putere</span><span class="cat-tag">📰 Media & Libertatea Presei</span></div>
+    <a class="link-btn" href="https://anticoruptie.md/ro/post_show/stiri/adela-sevciuc" target="_blank">Citește articolul →</a>
+  </div>
+
+  <div class="card investigativ">
+    <div class="card-title"><a href="https://anticoruptie.md/ro/post_show/stiri/sesiunea-7" target="_blank">Forumul Jurnaliștilor de Investigație din Moldova//Jurnalistul Vladimir Thoric: „Dușmanii unui jurnalist de investigație sunt lenea și frica”</a> <span class="badge badge-inv">🔍 Investigativ</span></div>
+    <div class="meta">
+      <span class="source-tag">📰 Anticorupție.md</span>
+      <span>📅 08.12.2026</span>
+    </div>
+    <div class='summary'>Cea de-a doua zi a Forumului Jurnaliștilor de Investigație a început cu subiectul investigării în profunzime a materialelor jurnalistice. Participanții la Forum au avut ocazia să afle detalii despre munca de investigație din experiența jurnalistului ...</div>
+    <div class='cat-tags'><span class="cat-tag">⚖️ Justiție & Procurori</span><span class="cat-tag">📰 Media & Libertatea Presei</span></div>
+    <a class="link-btn" href="https://anticoruptie.md/ro/post_show/stiri/sesiunea-7" target="_blank">Citește articolul →</a>
+  </div>
+
+  <div class="card investigativ">
+    <div class="card-title"><a href="https://anticoruptie.md/ro/post_show/investigatii/zece-ani-de-lucrari-si-credite-de-peste-14-milioane-de-euro-blocul-cu-72-de-apartamente-sociale-din-rezina-nu-este-gata-nici-astazi" target="_blank">Zece ani de lucrări și credite de peste 1,4 milioane de euro. Blocul cu 72 de apartamente sociale din Rezina nu este gata nici astăzi</a> <span class="badge badge-inv">🔍 Investigativ</span></div>
+    <div class="meta">
+      <span class="source-tag">📰 Anticorupție.md</span>
+      <span>📅 08.12.2026</span>
+    </div>
+    <div class='summary'>Reconstrucția unui bloc abandonat din orașul Rezina, unde urmau să fie amenajate 72 de apartamente sociale, nu este gata nici la zece ani după lansarea proiectului. Deși era prezentat ca o viitoare realizare grandioasă a guvernării democrate, complex...</div>
+    <div class='cat-tags'><span class="cat-tag">⚖️ Justiție & Procurori</span><span class="cat-tag">🏛️ Politică & Putere</span></div>
+    <a class="link-btn" href="https://anticoruptie.md/ro/post_show/investigatii/zece-ani-de-lucrari-si-credite-de-peste-14-milioane-de-euro-blocul-cu-72-de-apartamente-sociale-din-rezina-nu-este-gata-nici-astazi" target="_blank">Citește articolul →</a>
+  </div>
+
+  <div class="card investigativ">
+    <div class="card-title"><a href="https://anticoruptie.md/ro/post_show/dosare/europol-a-destructurat-retele-de-frauda-alimentara-confiscand-produse-contrafacute-in-valoare-de-79-de-milioane-de-euro" target="_blank">Europol a destructurat rețele de fraudă alimentară, confiscând produse contrafăcute în valoare de 79 de milioane de euro</a> <span class="badge badge-inv">🔍 Investigativ</span></div>
+    <div class="meta">
+      <span class="source-tag">📰 Anticorupție.md</span>
+      <span>📅 08.12.2026</span>
+    </div>
+    <div class='summary'>Armenia, Georgia, Moldova și Ucraina au participat la Operațiunea OPSON XV, o acțiune globală de combatere a fraudei alimentare și a produselor alimentare contrafăcute, desfășurată pe o perioadă de șase luni de către Europol și INTERPOL, cu sprijinul...</div>
+    <div class='cat-tags'><span class="cat-tag">💰 Corupție</span><span class="cat-tag">⚖️ Justiție & Procurori</span></div>
+    <a class="link-btn" href="https://anticoruptie.md/ro/post_show/dosare/europol-a-destructurat-retele-de-frauda-alimentara-confiscand-produse-contrafacute-in-valoare-de-79-de-milioane-de-euro" target="_blank">Citește articolul →</a>
+  </div>
+
+  <div class="card investigativ">
+    <div class="card-title"><a href="https://anticoruptie.md/ro/post_show/stiri/forumul-jurnalistilor-de-investigatie-din-moldova-studentii-jurnalistii-de-investigtie-de-maine" target="_blank">Forumul Jurnaliștilor de Investigație din Moldova// Studenții, jurnaliștii de investigație de mâine</a> <span class="badge badge-inv">🔍 Investigativ</span></div>
+    <div class="meta">
+      <span class="source-tag">📰 Anticorupție.md</span>
+      <span>📅 08.12.2026</span>
+    </div>
+    <div class='summary'>Pregătirea unei generații de profesioniști capabili și pregătiți să abordeze jurnalismul de investigație a reprezentat subiectul discuțiilor între universități, școli de jurnalism și redacții. Moderator: Vitalie Guțu, jurnalist Participanți: ...</div>
+    <div class='cat-tags'><span class="cat-tag">⚖️ Justiție & Procurori</span><span class="cat-tag">📰 Media & Libertatea Presei</span></div>
+    <a class="link-btn" href="https://anticoruptie.md/ro/post_show/stiri/forumul-jurnalistilor-de-investigatie-din-moldova-studentii-jurnalistii-de-investigtie-de-maine" target="_blank">Citește articolul →</a>
+  </div>
+<div class="section-title">⚖️ Justiție & Procurori (47)</div>
+
+  <div class="card">
+    <div class="card-title"><a href="https://www.zdg.md/stiri/stiri-justitie/un-angajat-al-asp-de-la-balti-decorat-cu-ordinul-credinta-patriei-condamnat-la-3-ani-de-inchisoare-cu-suspendare-si-amendat-cu-250-de-mii-de-lei-pentru-influenta-la-obtinerea-permi/" target="_blank">Un angajat al ASP de la Bălți, decorat cu ordinul „Credință Patriei”, condamnat la 3 ani de închisoare cu suspendare și amendat cu 250 de mii de lei pentru influență la obținerea permisului</a> </div>
+    <div class="meta">
+      <span class="source-tag">📰 Ziarul de Gardă</span>
+      <span>📅 08.12.2026</span>
+    </div>
+    <div class='summary'>Un angajat al Secției de Înmatriculare a Transportului și Calificare a Conducătorilor Auto din municipiul Bălți (SÎTCCA Bălți), din cadrul Instituției Publice „Agenția Servicii Publice” (ASP), a fost condamnat cu suspendare la 3 ani de închisoare, pentru comiterea infracțiunilor de trafic de influență și corupere pasivă. Sentința urmează să fie contestată cu apel de acuzarea...</div>
+    <div class='cat-tags'><span class="cat-tag">⚖️ Justiție & Procurori</span><span class="cat-tag">💰 Corupție</span><span class="cat-tag">🏛️ Politică & Putere</span></div>
+    <a class="link-btn" href="https://www.zdg.md/stiri/stiri-justitie/un-angajat-al-asp-de-la-balti-decorat-cu-ordinul-credinta-patriei-condamnat-la-3-ani-de-inchisoare-cu-suspendare-si-amendat-cu-250-de-mii-de-lei-pentru-influenta-la-obtinerea-permi/" target="_blank">Citește articolul →</a>
+  </div>
+
+  <div class="card">
+    <div class="card-title"><a href="https://anticoruptie.md/ro/post_show/dosare/presedintele-sindicatelor-retinut-in-flagrant-intr-un-dosar-de-mita" target="_blank">Președintele sindicatelor, reținut în flagrant într-un dosar de mită. Ar fi pretins o mită de 8.000 de dolari</a> </div>
+    <div class="meta">
+      <span class="source-tag">📰 Anticorupție.md</span>
+      <span>📅 08.12.2026</span>
+    </div>
+    <div class='summary'>Președintele Confederației Naționale a Sindicatelor din Moldova (CNSM), Igor Zubcu, a fost reținut în flagrant delict luni, 16 noiembrie, într-un dosar de luare de mită, instrumentat de Centrul Național Anticorupție sub conducerea procesuală a Procur...</div>
+    <div class='cat-tags'><span class="cat-tag">💰 Corupție</span><span class="cat-tag">⚖️ Justiție & Procurori</span><span class="cat-tag">🏛️ Politică & Putere</span></div>
+    <a class="link-btn" href="https://anticoruptie.md/ro/post_show/dosare/presedintele-sindicatelor-retinut-in-flagrant-intr-un-dosar-de-mita" target="_blank">Citește articolul →</a>
+  </div>
+
+  <div class="card">
+    <div class="card-title"><a href="https://anticoruptie.md/ro/post_show/dosare/aparare-prinmituire-fost-avocat-retinut-pentru-trafic-de-influenta" target="_blank">Apărăre prin...mituire. Fost avocat, reținut pentru trafic de influență</a> </div>
+    <div class="meta">
+      <span class="source-tag">📰 Anticorupție.md</span>
+      <span>📅 08.12.2026</span>
+    </div>
+    <div class='summary'>Un fost avocat din municipiul Chișinău este cercetat de Centrul Național Anticorupție (CNA) și Procuratura Anticorupție (PA), fiind bănuit de trafic de influență. Acesta ar fi primit bani de la părintele unui tânăr învinuit de trafic de droguri, prom...</div>
+    <div class='cat-tags'><span class="cat-tag">⚖️ Justiție & Procurori</span><span class="cat-tag">💰 Corupție</span></div>
+    <a class="link-btn" href="https://anticoruptie.md/ro/post_show/dosare/aparare-prinmituire-fost-avocat-retinut-pentru-trafic-de-influenta" target="_blank">Citește articolul →</a>
+  </div>
+
+  <div class="card">
+    <div class="card-title"><a href="https://www.zdg.md/stiri/stiri-economice/administratorul-zonei-economice-libere-balti-retinut-in-urma-perchezitiilor-in-cauzele-de-fraudare-a-achizitiilor-publice-ale-ministerul-apararii-nu-am-acuzatii-deocamdata/" target="_blank">Administratorul Zonei Economice Libere Bălți, reținut în urma perchezițiilor în cauzele de fraudare a achizițiilor publice ale Ministerul Apărării: „Nu am acuzații deocamdată”</a> </div>
+    <div class="meta">
+      <span class="source-tag">📰 Ziarul de Gardă</span>
+      <span>📅 08.12.2026</span>
+    </div>
+    <div class='summary'>„Nu am acuzații deocamdată. Întrebații pe dumnealor”. Astfel a răspuns administratorul Zonei Economice Libere Bălți, Marin Ciobanu, când a fost întrebat, în timp ce era escortat de ofițerii Centrul Național Anticorupție despre reținerea în urma perchezițiilor în cauzele penale ce vizează trucarea achizițiilor publice ale Ministerului Apărării, corupere pasivă, corupere activă, evaziune fiscală și …</div>
+    <div class='cat-tags'><span class="cat-tag">⚖️ Justiție & Procurori</span><span class="cat-tag">💰 Corupție</span></div>
+    <a class="link-btn" href="https://www.zdg.md/stiri/stiri-economice/administratorul-zonei-economice-libere-balti-retinut-in-urma-perchezitiilor-in-cauzele-de-fraudare-a-achizitiilor-publice-ale-ministerul-apararii-nu-am-acuzatii-deocamdata/" target="_blank">Citește articolul →</a>
+  </div>
+
+  <div class="card">
+    <div class="card-title"><a href="https://anticoruptie.md/ro/post_show/dosare/trei-fosti-politisti-din-sectorul-botanica-vizati-intr-un-dosar-de-coruptie-condamnati-la-inchisoare-pentru-abuz-de-serviciu" target="_blank">Trei foști polițiști din sectorul Botanica, vizați într-un dosar de corupție, condamnați la închisoare pentru abuz de serviciu</a> </div>
+    <div class="meta">
+      <span class="source-tag">📰 Anticorupție.md</span>
+      <span>📅 08.12.2026</span>
+    </div>
+    <div class='summary'>Judecătoria Chișinău, sediul Buiucani, a pronunțat sentința de condamnare în privința a trei polițiști din cadrul Inspectoratului de Poliție Botanica, pentru săvârșirea infracțiunii de abuz de serviciu. Decizia, emisă în vineri, poate fi contestată l...</div>
+    <div class='cat-tags'><span class="cat-tag">💰 Corupție</span><span class="cat-tag">⚖️ Justiție & Procurori</span><span class="cat-tag">🏛️ Politică & Putere</span></div>
+    <a class="link-btn" href="https://anticoruptie.md/ro/post_show/dosare/trei-fosti-politisti-din-sectorul-botanica-vizati-intr-un-dosar-de-coruptie-condamnati-la-inchisoare-pentru-abuz-de-serviciu" target="_blank">Citește articolul →</a>
+  </div>
+
+  <div class="card">
+    <div class="card-title"><a href="https://anticoruptie.md/ro/post_show/dosare/doc-investitiile-air-moldova-raman-pe-regim-standby-decizie-nefavorabila-in-prima-instanta" target="_blank">DOC// Investițiile Air Moldova rămân pe regim standby. Decizie nefavorabilă în prima instanță</a> </div>
+    <div class="meta">
+      <span class="source-tag">📰 Anticorupție.md</span>
+      <span>📅 08.12.2026</span>
+    </div>
+    <div class='summary'>Air Moldova, compania care ar fi dirijată din umbră de polticianul fugar, Ilan Șor, a primit răspuns negativ la acțiunea în contencios administrativ împotriva Consiliului pentru Examinarea Investițiilor de Importanță pentru Securitatea Statului. Disp...</div>
+    <div class='cat-tags'><span class="cat-tag">⚖️ Justiție & Procurori</span><span class="cat-tag">🏛️ Politică & Putere</span></div>
+    <a class="link-btn" href="https://anticoruptie.md/ro/post_show/dosare/doc-investitiile-air-moldova-raman-pe-regim-standby-decizie-nefavorabila-in-prima-instanta" target="_blank">Citește articolul →</a>
+  </div>
+
+  <div class="card">
+    <div class="card-title"><a href="https://anticoruptie.md/ro/post_show/stiri/organizatii-media-si-pentru-drepturile-omului-denunta-presiuni-sistematice-asupra-presei-din-ucraina" target="_blank">Organizații media și pentru drepturile omului denunță presiuni sistematice asupra presei din Ucraina</a> </div>
+    <div class="meta">
+      <span class="source-tag">📰 Anticorupție.md</span>
+      <span>📅 08.12.2026</span>
+    </div>
+    <div class='summary'>Procuratura Generală a Ucrainei a deschis la 1 decembrie o anchetă privind presupusa hărțuire a jurnaliștilor, după ce zeci de organizații media, pentru drepturile omului și anticorupție au denunțat presiuni sistematice asupra publicației independent...</div>
+    <div class='cat-tags'><span class="cat-tag">⚖️ Justiție & Procurori</span><span class="cat-tag">📰 Media & Libertatea Presei</span><span class="cat-tag">🔐 Securitate & Intelligence</span></div>
+    <a class="link-btn" href="https://anticoruptie.md/ro/post_show/stiri/organizatii-media-si-pentru-drepturile-omului-denunta-presiuni-sistematice-asupra-presei-din-ucraina" target="_blank">Citește articolul →</a>
+  </div>
+
+  <div class="card">
+    <div class="card-title"><a href="https://anticoruptie.md/ro/post_show/stiri/pace-in-conditiile-moscovei-dezinformare-inaintea-discutiilor-de-la-abu-dhabi" target="_blank">Pace în condițiile Moscovei: dezinformare înaintea discuțiilor de la Abu Dhabi</a> </div>
+    <div class="meta">
+      <span class="source-tag">📰 Anticorupție.md</span>
+      <span>📅 08.12.2026</span>
+    </div>
+    <div class='summary'>În perioada 10-11 noiembrie, Rusia și Ucraina au purtat discuții de pace mediate de SUA la Abu Dhabi. Înainte de întâlnire, Kremlinul a declarat că este cu adevărat pregătit pentru discuții. În același timp, mașinăria sa de manipulare și interferență...</div>
+    <div class='cat-tags'><span class="cat-tag">⚖️ Justiție & Procurori</span><span class="cat-tag">📰 Media & Libertatea Presei</span></div>
+    <a class="link-btn" href="https://anticoruptie.md/ro/post_show/stiri/pace-in-conditiile-moscovei-dezinformare-inaintea-discutiilor-de-la-abu-dhabi" target="_blank">Citește articolul →</a>
+  </div>
+
+  <div class="card">
+    <div class="card-title"><a href="https://www.zdg.md/stiri/politic/doua-persoane-si-trei-companii-din-r-moldova-sanctionate-de-sua-pentru-intermedierea-transportului-de-petrol-iranian/" target="_blank">Două persoane și trei companii din R. Moldova, sancționate de SUA pentru intermedierea transportului de petrol iranian</a> </div>
+    <div class="meta">
+      <span class="source-tag">📰 Ziarul de Gardă</span>
+      <span>📅 08.12.2026</span>
+    </div>
+    <div class='summary'>Două persoane și trei companii din R. Moldova au fost incluse pe lista sancțiunilor SUA pentru că ar fi facilitat comerțul cu petrol pentru Iran. Este vorba despre verișoara fostului parlamentar ucrainean devenit cetățean rus, Viktor Baranski, Alina Samson și mama ei, Ludmila Romanovscaia, și companiile Zolos Shipping SRL, MRK Shipmanagement SRL și Sync Solution...</div>
+    <div class='cat-tags'><span class="cat-tag">⚖️ Justiție & Procurori</span><span class="cat-tag">🏛️ Politică & Putere</span></div>
+    <a class="link-btn" href="https://www.zdg.md/stiri/politic/doua-persoane-si-trei-companii-din-r-moldova-sanctionate-de-sua-pentru-intermedierea-transportului-de-petrol-iranian/" target="_blank">Citește articolul →</a>
+  </div>
+
+  <div class="card">
+    <div class="card-title"><a href="https://www.zdg.md/stiri/un-sofer-fara-drept-de-a-conduce-a-refuzat-testarea-antidrog-acesta-a-fost-retinut-pentru-72-de-ore/" target="_blank">Un șofer fără drept de a conduce a refuzat testarea antidrog. Acesta a fost reținut pentru 72 de ore</a> </div>
+    <div class="meta">
+      <span class="source-tag">📰 Ziarul de Gardă</span>
+      <span>📅 08.12.2026</span>
+    </div>
+    <div class='summary'>Noaptea trecută, polițiștii de patrulare au stopat, pe strada Podgorenilor din capitală, o Dacia, la volanul căreia se afla un bărbat de 55 de ani. Potrivit Inspectoratului General al Poliției (IGP), verificările au arătat că acesta nu avea dreptul de a conduce din cauza acumulării numărului maxim de puncte de penalizare. În timpul discuțiilor, polițiștii...</div>
+    <div class='cat-tags'><span class="cat-tag">⚖️ Justiție & Procurori</span></div>
+    <a class="link-btn" href="https://www.zdg.md/stiri/un-sofer-fara-drept-de-a-conduce-a-refuzat-testarea-antidrog-acesta-a-fost-retinut-pentru-72-de-ore/" target="_blank">Citește articolul →</a>
+  </div>
+<div class="section-title">🏛️ Politică & Putere (36)</div>
+
+  <div class="card">
+    <div class="card-title"><a href="https://www.zdg.md/stiri/stiri-justitie/un-angajat-al-asp-de-la-balti-decorat-cu-ordinul-credinta-patriei-condamnat-la-3-ani-de-inchisoare-cu-suspendare-si-amendat-cu-250-de-mii-de-lei-pentru-influenta-la-obtinerea-permi/" target="_blank">Un angajat al ASP de la Bălți, decorat cu ordinul „Credință Patriei”, condamnat la 3 ani de închisoare cu suspendare și amendat cu 250 de mii de lei pentru influență la obținerea permisului</a> </div>
+    <div class="meta">
+      <span class="source-tag">📰 Ziarul de Gardă</span>
+      <span>📅 08.12.2026</span>
+    </div>
+    <div class='summary'>Un angajat al Secției de Înmatriculare a Transportului și Calificare a Conducătorilor Auto din municipiul Bălți (SÎTCCA Bălți), din cadrul Instituției Publice „Agenția Servicii Publice” (ASP), a fost condamnat cu suspendare la 3 ani de închisoare, pentru comiterea infracțiunilor de trafic de influență și corupere pasivă. Sentința urmează să fie contestată cu apel de acuzarea...</div>
+    <div class='cat-tags'><span class="cat-tag">⚖️ Justiție & Procurori</span><span class="cat-tag">💰 Corupție</span><span class="cat-tag">🏛️ Politică & Putere</span></div>
+    <a class="link-btn" href="https://www.zdg.md/stiri/stiri-justitie/un-angajat-al-asp-de-la-balti-decorat-cu-ordinul-credinta-patriei-condamnat-la-3-ani-de-inchisoare-cu-suspendare-si-amendat-cu-250-de-mii-de-lei-pentru-influenta-la-obtinerea-permi/" target="_blank">Citește articolul →</a>
+  </div>
+
+  <div class="card">
+    <div class="card-title"><a href="https://anticoruptie.md/ro/post_show/dosare/presedintele-sindicatelor-retinut-in-flagrant-intr-un-dosar-de-mita" target="_blank">Președintele sindicatelor, reținut în flagrant într-un dosar de mită. Ar fi pretins o mită de 8.000 de dolari</a> </div>
+    <div class="meta">
+      <span class="source-tag">📰 Anticorupție.md</span>
+      <span>📅 08.12.2026</span>
+    </div>
+    <div class='summary'>Președintele Confederației Naționale a Sindicatelor din Moldova (CNSM), Igor Zubcu, a fost reținut în flagrant delict luni, 16 noiembrie, într-un dosar de luare de mită, instrumentat de Centrul Național Anticorupție sub conducerea procesuală a Procur...</div>
+    <div class='cat-tags'><span class="cat-tag">💰 Corupție</span><span class="cat-tag">⚖️ Justiție & Procurori</span><span class="cat-tag">🏛️ Politică & Putere</span></div>
+    <a class="link-btn" href="https://anticoruptie.md/ro/post_show/dosare/presedintele-sindicatelor-retinut-in-flagrant-intr-un-dosar-de-mita" target="_blank">Citește articolul →</a>
+  </div>
+
+  <div class="card">
+    <div class="card-title"><a href="https://anticoruptie.md/ro/post_show/dosare/trei-fosti-politisti-din-sectorul-botanica-vizati-intr-un-dosar-de-coruptie-condamnati-la-inchisoare-pentru-abuz-de-serviciu" target="_blank">Trei foști polițiști din sectorul Botanica, vizați într-un dosar de corupție, condamnați la închisoare pentru abuz de serviciu</a> </div>
+    <div class="meta">
+      <span class="source-tag">📰 Anticorupție.md</span>
+      <span>📅 08.12.2026</span>
+    </div>
+    <div class='summary'>Judecătoria Chișinău, sediul Buiucani, a pronunțat sentința de condamnare în privința a trei polițiști din cadrul Inspectoratului de Poliție Botanica, pentru săvârșirea infracțiunii de abuz de serviciu. Decizia, emisă în vineri, poate fi contestată l...</div>
+    <div class='cat-tags'><span class="cat-tag">💰 Corupție</span><span class="cat-tag">⚖️ Justiție & Procurori</span><span class="cat-tag">🏛️ Politică & Putere</span></div>
+    <a class="link-btn" href="https://anticoruptie.md/ro/post_show/dosare/trei-fosti-politisti-din-sectorul-botanica-vizati-intr-un-dosar-de-coruptie-condamnati-la-inchisoare-pentru-abuz-de-serviciu" target="_blank">Citește articolul →</a>
+  </div>
+
+  <div class="card">
+    <div class="card-title"><a href="https://anticoruptie.md/ro/post_show/dosare/doc-investitiile-air-moldova-raman-pe-regim-standby-decizie-nefavorabila-in-prima-instanta" target="_blank">DOC// Investițiile Air Moldova rămân pe regim standby. Decizie nefavorabilă în prima instanță</a> </div>
+    <div class="meta">
+      <span class="source-tag">📰 Anticorupție.md</span>
+      <span>📅 08.12.2026</span>
+    </div>
+    <div class='summary'>Air Moldova, compania care ar fi dirijată din umbră de polticianul fugar, Ilan Șor, a primit răspuns negativ la acțiunea în contencios administrativ împotriva Consiliului pentru Examinarea Investițiilor de Importanță pentru Securitatea Statului. Disp...</div>
+    <div class='cat-tags'><span class="cat-tag">⚖️ Justiție & Procurori</span><span class="cat-tag">🏛️ Politică & Putere</span></div>
+    <a class="link-btn" href="https://anticoruptie.md/ro/post_show/dosare/doc-investitiile-air-moldova-raman-pe-regim-standby-decizie-nefavorabila-in-prima-instanta" target="_blank">Citește articolul →</a>
+  </div>
+
+  <div class="card">
+    <div class="card-title"><a href="https://anticoruptie.md/ro/post_show/dosare/doczubic" target="_blank">DOC// Ex-viceministrul de Interne, Valentin Zubic, o nouă acțiune împotriva SIS</a> </div>
+    <div class="meta">
+      <span class="source-tag">📰 Anticorupție.md</span>
+      <span>📅 08.12.2026</span>
+    </div>
+    <div class='summary'>Valentin Zubic, fostul viceministru de Interne în perioada guvernării comuniste și șef al statului major în timpul protestelor din 2009, a constestat decizia primei instanțe, în litigiul împotriva Serviciului de Informații și Securitate (SIS). O cere...</div>
+    <div class='cat-tags'><span class="cat-tag">🏛️ Politică & Putere</span><span class="cat-tag">🔐 Securitate & Intelligence</span></div>
+    <a class="link-btn" href="https://anticoruptie.md/ro/post_show/dosare/doczubic" target="_blank">Citește articolul →</a>
+  </div>
+
+  <div class="card">
+    <div class="card-title"><a href="https://www.zdg.md/stiri/politic/doua-persoane-si-trei-companii-din-r-moldova-sanctionate-de-sua-pentru-intermedierea-transportului-de-petrol-iranian/" target="_blank">Două persoane și trei companii din R. Moldova, sancționate de SUA pentru intermedierea transportului de petrol iranian</a> </div>
+    <div class="meta">
+      <span class="source-tag">📰 Ziarul de Gardă</span>
+      <span>📅 08.12.2026</span>
+    </div>
+    <div class='summary'>Două persoane și trei companii din R. Moldova au fost incluse pe lista sancțiunilor SUA pentru că ar fi facilitat comerțul cu petrol pentru Iran. Este vorba despre verișoara fostului parlamentar ucrainean devenit cetățean rus, Viktor Baranski, Alina Samson și mama ei, Ludmila Romanovscaia, și companiile Zolos Shipping SRL, MRK Shipmanagement SRL și Sync Solution...</div>
+    <div class='cat-tags'><span class="cat-tag">⚖️ Justiție & Procurori</span><span class="cat-tag">🏛️ Politică & Putere</span></div>
+    <a class="link-btn" href="https://www.zdg.md/stiri/politic/doua-persoane-si-trei-companii-din-r-moldova-sanctionate-de-sua-pentru-intermedierea-transportului-de-petrol-iranian/" target="_blank">Citește articolul →</a>
+  </div>
+
+  <div class="card">
+    <div class="card-title"><a href="https://anticoruptie.md/ro/post_show/stiri/reguli-mai-clare-si-protectie-sporita-pentru-pasageri-in-cazul-zborurilor-anulate-sau-intarziate-prelungit" target="_blank">Reguli mai clare și protecție sporită pentru pasageri în cazul zborurilor anulate sau întârziate prelungit</a> </div>
+    <div class="meta">
+      <span class="source-tag">📰 Anticorupție.md</span>
+      <span>📅 08.12.2026</span>
+    </div>
+    <div class='summary'>Pasagerii care călătoresc cu avionul vor beneficia de o protecție sporită a drepturilor în raport cu operatorii aerieni și de reguli mai clare privind acordarea compensațiilor și a asistenței. Guvernul a aprobat, în ședința din 7 decembrie, modificăr...</div>
+    <div class='cat-tags'><span class="cat-tag">⚖️ Justiție & Procurori</span><span class="cat-tag">🏛️ Politică & Putere</span><span class="cat-tag">🔐 Securitate & Intelligence</span></div>
+    <a class="link-btn" href="https://anticoruptie.md/ro/post_show/stiri/reguli-mai-clare-si-protectie-sporita-pentru-pasageri-in-cazul-zborurilor-anulate-sau-intarziate-prelungit" target="_blank">Citește articolul →</a>
+  </div>
+
+  <div class="card">
+    <div class="card-title"><a href="https://anticoruptie.md/ro/post_show/stiri/doc-de-la-500-la-1000-de-lei-guvernul-a-aprobat-mecanismul-de-acordare-a-compensatiilor-la-energie" target="_blank">DOC// De la 500 la 1000 de lei. Guvernul a aprobat mecanismul de acordare a compensațiilor la energie</a> </div>
+    <div class="meta">
+      <span class="source-tag">📰 Anticorupție.md</span>
+      <span>📅 08.12.2026</span>
+    </div>
+    <div class='summary'>Guvernul a aprobat mecanismul de acordare a compensațiilor la energie sub formă de plată monetară pentru perioada noiembrie 2026 – martie 2027. Sprijinul financiar va fi acordat gospodăriilor casnice în funcție de sursa principală de încălzire, venit...</div>
+    <div class='cat-tags'><span class="cat-tag">⚖️ Justiție & Procurori</span><span class="cat-tag">🏛️ Politică & Putere</span></div>
+    <a class="link-btn" href="https://anticoruptie.md/ro/post_show/stiri/doc-de-la-500-la-1000-de-lei-guvernul-a-aprobat-mecanismul-de-acordare-a-compensatiilor-la-energie" target="_blank">Citește articolul →</a>
+  </div>
+
+  <div class="card">
+    <div class="card-title"><a href="https://anticoruptie.md/ro/post_show/stiri/doi-ani-de-proteste-pro-europene-in-georgia-mars-aniversar-la-tbilisi-sub-sloganul-georgia-fara-ivanishvili-georgia-este-europa" target="_blank">Doi ani de proteste pro-europene în Georgia: marș aniversar la Tbilisi sub sloganul „Georgia fără Ivanishvili, Georgia este Europa”</a> </div>
+    <div class="meta">
+      <span class="source-tag">📰 Anticorupție.md</span>
+      <span>📅 08.12.2026</span>
+    </div>
+    <div class='summary'>Sub sloganul „Georgia fără Ivanishvili, Georgia este Europa”, mii de protestatari pro-europeni au pornit sâmbătă, 28 noiembrie, în marș din trei puncte centrale ale Tbilisiului spre Piața Libertății, marcând doi ani de proteste continue declanșate d...</div>
+    <div class='cat-tags'><span class="cat-tag">⚖️ Justiție & Procurori</span><span class="cat-tag">🏛️ Politică & Putere</span></div>
+    <a class="link-btn" href="https://anticoruptie.md/ro/post_show/stiri/doi-ani-de-proteste-pro-europene-in-georgia-mars-aniversar-la-tbilisi-sub-sloganul-georgia-fara-ivanishvili-georgia-este-europa" target="_blank">Citește articolul →</a>
+  </div>
+
+  <div class="card">
+    <div class="card-title"><a href="https://anticoruptie.md/ro/post_show/stiri/maia-sandu-la-adunarea-parlamentara-a-nato-rusia-duce-doua-razboaie-unul-conventional-si-unul-cognitiv" target="_blank">Maia Sandu, la Adunarea Parlamentară a NATO: Rusia duce două războaie, unul convențional și unul cognitiv</a> </div>
+    <div class="meta">
+      <span class="source-tag">📰 Anticorupție.md</span>
+      <span>📅 08.12.2026</span>
+    </div>
+    <div class='summary'>„Rusia duce două războaie care se alimentează reciproc: unul convențional, împotriva Ucrainei, și unul cognitiv, împotriva democrațiilor europene și a statelor NATO”, a declarat luni, președinta Republicii Moldova, Maia Sandu, în discursul rostit la ...</div>
+    <div class='cat-tags'><span class="cat-tag">🏛️ Politică & Putere</span><span class="cat-tag">⚖️ Justiție & Procurori</span></div>
+    <a class="link-btn" href="https://anticoruptie.md/ro/post_show/stiri/maia-sandu-la-adunarea-parlamentara-a-nato-rusia-duce-doua-razboaie-unul-conventional-si-unul-cognitiv" target="_blank">Citește articolul →</a>
+  </div>
+<div class="section-title">📰 Media & Libertatea Presei (5)</div>
+
+  <div class="card">
+    <div class="card-title"><a href="https://anticoruptie.md/ro/post_show/stiri/organizatii-media-si-pentru-drepturile-omului-denunta-presiuni-sistematice-asupra-presei-din-ucraina" target="_blank">Organizații media și pentru drepturile omului denunță presiuni sistematice asupra presei din Ucraina</a> </div>
+    <div class="meta">
+      <span class="source-tag">📰 Anticorupție.md</span>
+      <span>📅 08.12.2026</span>
+    </div>
+    <div class='summary'>Procuratura Generală a Ucrainei a deschis la 1 decembrie o anchetă privind presupusa hărțuire a jurnaliștilor, după ce zeci de organizații media, pentru drepturile omului și anticorupție au denunțat presiuni sistematice asupra publicației independent...</div>
+    <div class='cat-tags'><span class="cat-tag">⚖️ Justiție & Procurori</span><span class="cat-tag">📰 Media & Libertatea Presei</span><span class="cat-tag">🔐 Securitate & Intelligence</span></div>
+    <a class="link-btn" href="https://anticoruptie.md/ro/post_show/stiri/organizatii-media-si-pentru-drepturile-omului-denunta-presiuni-sistematice-asupra-presei-din-ucraina" target="_blank">Citește articolul →</a>
+  </div>
+
+  <div class="card">
+    <div class="card-title"><a href="https://anticoruptie.md/ro/post_show/stiri/pace-in-conditiile-moscovei-dezinformare-inaintea-discutiilor-de-la-abu-dhabi" target="_blank">Pace în condițiile Moscovei: dezinformare înaintea discuțiilor de la Abu Dhabi</a> </div>
+    <div class="meta">
+      <span class="source-tag">📰 Anticorupție.md</span>
+      <span>📅 08.12.2026</span>
+    </div>
+    <div class='summary'>În perioada 10-11 noiembrie, Rusia și Ucraina au purtat discuții de pace mediate de SUA la Abu Dhabi. Înainte de întâlnire, Kremlinul a declarat că este cu adevărat pregătit pentru discuții. În același timp, mașinăria sa de manipulare și interferență...</div>
+    <div class='cat-tags'><span class="cat-tag">⚖️ Justiție & Procurori</span><span class="cat-tag">📰 Media & Libertatea Presei</span></div>
+    <a class="link-btn" href="https://anticoruptie.md/ro/post_show/stiri/pace-in-conditiile-moscovei-dezinformare-inaintea-discutiilor-de-la-abu-dhabi" target="_blank">Citește articolul →</a>
+  </div>
+
+  <div class="card">
+    <div class="card-title"><a href="https://anticoruptie.md/ro/post_show/stiri/gala-ecoenergetica-printre-premianti" target="_blank">Gala Moldova Eco Energetică 2026: printre premianți un freelance al portalului Anticoruptie.md</a> </div>
+    <div class="meta">
+      <span class="source-tag">📰 Anticorupție.md</span>
+      <span>📅 08.12.2026</span>
+    </div>
+    <div class='summary'>Jurnalista Eleonora Lisnic, colaboratoare freelance a portalului Anticoruptie.md, a câștigat premiul pentru cel mai bun material radio în cadrul concursului «Promovarea energiei durabile în Republica Moldova», organizat de Centrul Național pentru Ene...</div>
+    <div class='cat-tags'><span class="cat-tag">💰 Corupție</span><span class="cat-tag">⚖️ Justiție & Procurori</span><span class="cat-tag">📰 Media & Libertatea Presei</span></div>
+    <a class="link-btn" href="https://anticoruptie.md/ro/post_show/stiri/gala-ecoenergetica-printre-premianti" target="_blank">Citește articolul →</a>
+  </div>
+
+  <div class="card">
+    <div class="card-title"><a href="https://anticoruptie.md/ro/post_show/stiri/aminteste-ti-numele-tau-un-documentar-despre-cetateni-din-asia-centrala-ajunsi-in-razboiul-rusiei-impotriva-ucrainei-prezentat-la-chisinau" target="_blank">«Amintește-ți numele tău», un documentar despre cetățeni din Asia Centrală ajunși în războiul Rusiei împotriva Ucrainei, prezentat la Chișinău</a> </div>
+    <div class="meta">
+      <span class="source-tag">📰 Anticorupție.md</span>
+      <span>📅 08.12.2026</span>
+    </div>
+    <div class='summary'>Cum ajung cetățeni din Asia Centrală să lupte de partea Rusiei în războiul din Ucraina? Un film documentar al jurnalistului kârgâz Adil Turdukulov, prezentat săptămâna aceasta la Chișinău, caută răspunsul la această întrebare. Proiecția a avut loc în...</div>
+    <div class='cat-tags'><span class="cat-tag">⚖️ Justiție & Procurori</span><span class="cat-tag">📰 Media & Libertatea Presei</span></div>
+    <a class="link-btn" href="https://anticoruptie.md/ro/post_show/stiri/aminteste-ti-numele-tau-un-documentar-despre-cetateni-din-asia-centrala-ajunsi-in-razboiul-rusiei-impotriva-ucrainei-prezentat-la-chisinau" target="_blank">Citește articolul →</a>
+  </div>
+
+  <div class="card">
+    <div class="card-title"><a href="https://agora.md/media-kit" target="_blank">Comunicăm. Producem. Plasăm.Crești împreună cu AGORA</a> </div>
+    <div class="meta">
+      <span class="source-tag">📰 Agora.md</span>
+      <span>📅 –</span>
+    </div>
+    <div class='summary'>Dezvoltăm istorii care ajung natural la oameni — prin parteneriate editoriale, conținut sponsorizat nativ, video, evenimente și acoperire multiplatformă.</div>
+    <div class='cat-tags'><span class="cat-tag">⚖️ Justiție & Procurori</span><span class="cat-tag">📰 Media & Libertatea Presei</span></div>
+    <a class="link-btn" href="https://agora.md/media-kit" target="_blank">Citește articolul →</a>
+  </div>
+<div class="section-title">💰 Corupție (6)</div>
+
+  <div class="card">
+    <div class="card-title"><a href="https://www.zdg.md/stiri/stiri-justitie/un-angajat-al-asp-de-la-balti-decorat-cu-ordinul-credinta-patriei-condamnat-la-3-ani-de-inchisoare-cu-suspendare-si-amendat-cu-250-de-mii-de-lei-pentru-influenta-la-obtinerea-permi/" target="_blank">Un angajat al ASP de la Bălți, decorat cu ordinul „Credință Patriei”, condamnat la 3 ani de închisoare cu suspendare și amendat cu 250 de mii de lei pentru influență la obținerea permisului</a> </div>
+    <div class="meta">
+      <span class="source-tag">📰 Ziarul de Gardă</span>
+      <span>📅 08.12.2026</span>
+    </div>
+    <div class='summary'>Un angajat al Secției de Înmatriculare a Transportului și Calificare a Conducătorilor Auto din municipiul Bălți (SÎTCCA Bălți), din cadrul Instituției Publice „Agenția Servicii Publice” (ASP), a fost condamnat cu suspendare la 3 ani de închisoare, pentru comiterea infracțiunilor de trafic de influență și corupere pasivă. Sentința urmează să fie contestată cu apel de acuzarea...</div>
+    <div class='cat-tags'><span class="cat-tag">⚖️ Justiție & Procurori</span><span class="cat-tag">💰 Corupție</span><span class="cat-tag">🏛️ Politică & Putere</span></div>
+    <a class="link-btn" href="https://www.zdg.md/stiri/stiri-justitie/un-angajat-al-asp-de-la-balti-decorat-cu-ordinul-credinta-patriei-condamnat-la-3-ani-de-inchisoare-cu-suspendare-si-amendat-cu-250-de-mii-de-lei-pentru-influenta-la-obtinerea-permi/" target="_blank">Citește articolul →</a>
+  </div>
+
+  <div class="card">
+    <div class="card-title"><a href="https://anticoruptie.md/ro/post_show/dosare/presedintele-sindicatelor-retinut-in-flagrant-intr-un-dosar-de-mita" target="_blank">Președintele sindicatelor, reținut în flagrant într-un dosar de mită. Ar fi pretins o mită de 8.000 de dolari</a> </div>
+    <div class="meta">
+      <span class="source-tag">📰 Anticorupție.md</span>
+      <span>📅 08.12.2026</span>
+    </div>
+    <div class='summary'>Președintele Confederației Naționale a Sindicatelor din Moldova (CNSM), Igor Zubcu, a fost reținut în flagrant delict luni, 16 noiembrie, într-un dosar de luare de mită, instrumentat de Centrul Național Anticorupție sub conducerea procesuală a Procur...</div>
+    <div class='cat-tags'><span class="cat-tag">💰 Corupție</span><span class="cat-tag">⚖️ Justiție & Procurori</span><span class="cat-tag">🏛️ Politică & Putere</span></div>
+    <a class="link-btn" href="https://anticoruptie.md/ro/post_show/dosare/presedintele-sindicatelor-retinut-in-flagrant-intr-un-dosar-de-mita" target="_blank">Citește articolul →</a>
+  </div>
+
+  <div class="card">
+    <div class="card-title"><a href="https://anticoruptie.md/ro/post_show/dosare/aparare-prinmituire-fost-avocat-retinut-pentru-trafic-de-influenta" target="_blank">Apărăre prin...mituire. Fost avocat, reținut pentru trafic de influență</a> </div>
+    <div class="meta">
+      <span class="source-tag">📰 Anticorupție.md</span>
+      <span>📅 08.12.2026</span>
+    </div>
+    <div class='summary'>Un fost avocat din municipiul Chișinău este cercetat de Centrul Național Anticorupție (CNA) și Procuratura Anticorupție (PA), fiind bănuit de trafic de influență. Acesta ar fi primit bani de la părintele unui tânăr învinuit de trafic de droguri, prom...</div>
+    <div class='cat-tags'><span class="cat-tag">⚖️ Justiție & Procurori</span><span class="cat-tag">💰 Corupție</span></div>
+    <a class="link-btn" href="https://anticoruptie.md/ro/post_show/dosare/aparare-prinmituire-fost-avocat-retinut-pentru-trafic-de-influenta" target="_blank">Citește articolul →</a>
+  </div>
+
+  <div class="card">
+    <div class="card-title"><a href="https://www.zdg.md/stiri/stiri-economice/administratorul-zonei-economice-libere-balti-retinut-in-urma-perchezitiilor-in-cauzele-de-fraudare-a-achizitiilor-publice-ale-ministerul-apararii-nu-am-acuzatii-deocamdata/" target="_blank">Administratorul Zonei Economice Libere Bălți, reținut în urma perchezițiilor în cauzele de fraudare a achizițiilor publice ale Ministerul Apărării: „Nu am acuzații deocamdată”</a> </div>
+    <div class="meta">
+      <span class="source-tag">📰 Ziarul de Gardă</span>
+      <span>📅 08.12.2026</span>
+    </div>
+    <div class='summary'>„Nu am acuzații deocamdată. Întrebații pe dumnealor”. Astfel a răspuns administratorul Zonei Economice Libere Bălți, Marin Ciobanu, când a fost întrebat, în timp ce era escortat de ofițerii Centrul Național Anticorupție despre reținerea în urma perchezițiilor în cauzele penale ce vizează trucarea achizițiilor publice ale Ministerului Apărării, corupere pasivă, corupere activă, evaziune fiscală și …</div>
+    <div class='cat-tags'><span class="cat-tag">⚖️ Justiție & Procurori</span><span class="cat-tag">💰 Corupție</span></div>
+    <a class="link-btn" href="https://www.zdg.md/stiri/stiri-economice/administratorul-zonei-economice-libere-balti-retinut-in-urma-perchezitiilor-in-cauzele-de-fraudare-a-achizitiilor-publice-ale-ministerul-apararii-nu-am-acuzatii-deocamdata/" target="_blank">Citește articolul →</a>
+  </div>
+
+  <div class="card">
+    <div class="card-title"><a href="https://anticoruptie.md/ro/post_show/dosare/trei-fosti-politisti-din-sectorul-botanica-vizati-intr-un-dosar-de-coruptie-condamnati-la-inchisoare-pentru-abuz-de-serviciu" target="_blank">Trei foști polițiști din sectorul Botanica, vizați într-un dosar de corupție, condamnați la închisoare pentru abuz de serviciu</a> </div>
+    <div class="meta">
+      <span class="source-tag">📰 Anticorupție.md</span>
+      <span>📅 08.12.2026</span>
+    </div>
+    <div class='summary'>Judecătoria Chișinău, sediul Buiucani, a pronunțat sentința de condamnare în privința a trei polițiști din cadrul Inspectoratului de Poliție Botanica, pentru săvârșirea infracțiunii de abuz de serviciu. Decizia, emisă în vineri, poate fi contestată l...</div>
+    <div class='cat-tags'><span class="cat-tag">💰 Corupție</span><span class="cat-tag">⚖️ Justiție & Procurori</span><span class="cat-tag">🏛️ Politică & Putere</span></div>
+    <a class="link-btn" href="https://anticoruptie.md/ro/post_show/dosare/trei-fosti-politisti-din-sectorul-botanica-vizati-intr-un-dosar-de-coruptie-condamnati-la-inchisoare-pentru-abuz-de-serviciu" target="_blank">Citește articolul →</a>
+  </div>
+
+  <div class="card">
+    <div class="card-title"><a href="https://anticoruptie.md/ro/post_show/stiri/gala-ecoenergetica-printre-premianti" target="_blank">Gala Moldova Eco Energetică 2026: printre premianți un freelance al portalului Anticoruptie.md</a> </div>
+    <div class="meta">
+      <span class="source-tag">📰 Anticorupție.md</span>
+      <span>📅 08.12.2026</span>
+    </div>
+    <div class='summary'>Jurnalista Eleonora Lisnic, colaboratoare freelance a portalului Anticoruptie.md, a câștigat premiul pentru cel mai bun material radio în cadrul concursului «Promovarea energiei durabile în Republica Moldova», organizat de Centrul Național pentru Ene...</div>
+    <div class='cat-tags'><span class="cat-tag">💰 Corupție</span><span class="cat-tag">⚖️ Justiție & Procurori</span><span class="cat-tag">📰 Media & Libertatea Presei</span></div>
+    <a class="link-btn" href="https://anticoruptie.md/ro/post_show/stiri/gala-ecoenergetica-printre-premianti" target="_blank">Citește articolul →</a>
+  </div>
+<div class="section-title">💼 Afaceri & Contracte Publice (2)</div>
+
+  <div class="card">
+    <div class="card-title"><a href="https://www.zdg.md/stiri/taierea-ilicita-a-arborilor-si-depozitarea-neautorizata-a-deseurilor-doua-persoane-ar-putea-fi-sanctionate-contraventional/" target="_blank">Tăierea ilicită a arborilor și depozitarea neautorizată a deșeurilor: două persoane ar putea fi sancționate contravențional</a> </div>
+    <div class="meta">
+      <span class="source-tag">📰 Ziarul de Gardă</span>
+      <span>📅 08.12.2026</span>
+    </div>
+    <div class='summary'>Inspectorii de mediu au prevenit tăierea ilicită a arborilor și au depistat depozitarea neautorizată a deșeurilor în fondul forestier. Două persoane au fost identificate în flagrant, potrivit unui comunicat al Inspectoratului pentru Protecția Mediului. Cazul a avut loc în Hîncești. Inspectorii de mediu au depistat două persoane care tăiau ilegal arbuști din fondul forestier de...</div>
+    <div class='cat-tags'><span class="cat-tag">🏛️ Politică & Putere</span><span class="cat-tag">💼 Afaceri & Contracte Publice</span></div>
+    <a class="link-btn" href="https://www.zdg.md/stiri/taierea-ilicita-a-arborilor-si-depozitarea-neautorizata-a-deseurilor-doua-persoane-ar-putea-fi-sanctionate-contraventional/" target="_blank">Citește articolul →</a>
+  </div>
+
+  <div class="card">
+    <div class="card-title"><a href="https://anticoruptie.md/ro/post_show/special/justitia-climatica-la-zubresti-femeile-au-cerut-umbra-pentru-copii-iar-comunitatea-a-transformat-ideea-in-realitate" target="_blank">JUSTIȚIA CLIMATICĂ: La Zubrești, femeile au cerut umbră pentru copii, iar comunitatea a transformat ideea în realitate</a> </div>
+    <div class="meta">
+      <span class="source-tag">📰 Anticorupție.md</span>
+      <span>📅 08.12.2026</span>
+    </div>
+    <div class='summary'>O problemă semnalată de femeile din satul Zubrești, raionul Strășeni, a devenit punctul de pornire al unui proiect de adaptare la schimbările climatice. Pe terenul de joacă de pe stadion au fost instalate opt pânze de umbrire și plantați 20 de platan...</div>
+    <div class='cat-tags'><span class="cat-tag">💼 Afaceri & Contracte Publice</span></div>
+    <a class="link-btn" href="https://anticoruptie.md/ro/post_show/special/justitia-climatica-la-zubresti-femeile-au-cerut-umbra-pentru-copii-iar-comunitatea-a-transformat-ideea-in-realitate" target="_blank">Citește articolul →</a>
+  </div>
+<div class="section-title">🔐 Securitate & Intelligence (3)</div>
+
+  <div class="card">
+    <div class="card-title"><a href="https://anticoruptie.md/ro/post_show/stiri/organizatii-media-si-pentru-drepturile-omului-denunta-presiuni-sistematice-asupra-presei-din-ucraina" target="_blank">Organizații media și pentru drepturile omului denunță presiuni sistematice asupra presei din Ucraina</a> </div>
+    <div class="meta">
+      <span class="source-tag">📰 Anticorupție.md</span>
+      <span>📅 08.12.2026</span>
+    </div>
+    <div class='summary'>Procuratura Generală a Ucrainei a deschis la 1 decembrie o anchetă privind presupusa hărțuire a jurnaliștilor, după ce zeci de organizații media, pentru drepturile omului și anticorupție au denunțat presiuni sistematice asupra publicației independent...</div>
+    <div class='cat-tags'><span class="cat-tag">⚖️ Justiție & Procurori</span><span class="cat-tag">📰 Media & Libertatea Presei</span><span class="cat-tag">🔐 Securitate & Intelligence</span></div>
+    <a class="link-btn" href="https://anticoruptie.md/ro/post_show/stiri/organizatii-media-si-pentru-drepturile-omului-denunta-presiuni-sistematice-asupra-presei-din-ucraina" target="_blank">Citește articolul →</a>
+  </div>
+
+  <div class="card">
+    <div class="card-title"><a href="https://anticoruptie.md/ro/post_show/dosare/doczubic" target="_blank">DOC// Ex-viceministrul de Interne, Valentin Zubic, o nouă acțiune împotriva SIS</a> </div>
+    <div class="meta">
+      <span class="source-tag">📰 Anticorupție.md</span>
+      <span>📅 08.12.2026</span>
+    </div>
+    <div class='summary'>Valentin Zubic, fostul viceministru de Interne în perioada guvernării comuniste și șef al statului major în timpul protestelor din 2009, a constestat decizia primei instanțe, în litigiul împotriva Serviciului de Informații și Securitate (SIS). O cere...</div>
+    <div class='cat-tags'><span class="cat-tag">🏛️ Politică & Putere</span><span class="cat-tag">🔐 Securitate & Intelligence</span></div>
+    <a class="link-btn" href="https://anticoruptie.md/ro/post_show/dosare/doczubic" target="_blank">Citește articolul →</a>
+  </div>
+
+  <div class="card">
+    <div class="card-title"><a href="https://anticoruptie.md/ro/post_show/stiri/reguli-mai-clare-si-protectie-sporita-pentru-pasageri-in-cazul-zborurilor-anulate-sau-intarziate-prelungit" target="_blank">Reguli mai clare și protecție sporită pentru pasageri în cazul zborurilor anulate sau întârziate prelungit</a> </div>
+    <div class="meta">
+      <span class="source-tag">📰 Anticorupție.md</span>
+      <span>📅 08.12.2026</span>
+    </div>
+    <div class='summary'>Pasagerii care călătoresc cu avionul vor beneficia de o protecție sporită a drepturilor în raport cu operatorii aerieni și de reguli mai clare privind acordarea compensațiilor și a asistenței. Guvernul a aprobat, în ședința din 7 decembrie, modificăr...</div>
+    <div class='cat-tags'><span class="cat-tag">⚖️ Justiție & Procurori</span><span class="cat-tag">🏛️ Politică & Putere</span><span class="cat-tag">🔐 Securitate & Intelligence</span></div>
+    <a class="link-btn" href="https://anticoruptie.md/ro/post_show/stiri/reguli-mai-clare-si-protectie-sporita-pentru-pasageri-in-cazul-zborurilor-anulate-sau-intarziate-prelungit" target="_blank">Citește articolul →</a>
+  </div>
+<div class="section-title">👥 Social & Drepturile Omului (1)</div>
+
+  <div class="card">
+    <div class="card-title"><a href="https://anticoruptie.md/ro/post_show/stiri/zece-morti-si-peste-50-de-raniti-in-urma-atacului-rusesc-asupra-kievului-la-nivel-national-bilantul-ajunge-la-24-de-victime" target="_blank">Zece morți și peste 50 de răniți, în urma atacului rusesc asupra Kievului. La nivel național, bilanțul ajunge la 24 de victime</a> </div>
+    <div class="meta">
+      <span class="source-tag">📰 Anticorupție.md</span>
+      <span>📅 08.12.2026</span>
+    </div>
+    <div class='summary'>Zece persoane au fost ucise, iar alte peste 50 au fost rănite în urma atacului masiv lansat de armata rusă asupra capitalei Ucrainei, Kiev, noaptea trecută. În total, atacurile rusești asupra mai multor regiuni ale țării s-au soldat cu 24 de morți și...</div>
+    <div class='cat-tags'><span class="cat-tag">👥 Social & Drepturile Omului</span></div>
+    <a class="link-btn" href="https://anticoruptie.md/ro/post_show/stiri/zece-morti-si-peste-50-de-raniti-in-urma-atacului-rusesc-asupra-kievului-la-nivel-national-bilantul-ajunge-la-24-de-victime" target="_blank">Citește articolul →</a>
+  </div>
+<div class="section-title">📌 Alte articole (21)</div>
+
+  <div class="card">
+    <div class="card-title"><a href="https://anticoruptie.md/ro/post_show/stiri/adolescenti-recrutati-online-pentru-atacuri-in-ucraina-serviciile-ruse-ar-folosi-jocuri-si-canale-de-telegram-pentru-a-i-convinge-sa-dea-foc-sa-otraveasca-sau-sa-impuste" target="_blank">Adolescenți recrutați online pentru atacuri în Ucraina. Serviciile ruse ar folosi jocuri și canale de Telegram pentru a-i convinge să dea foc, să otrăvească sau să împuște</a> </div>
+    <div class="meta">
+      <span class="source-tag">📰 Anticorupție.md</span>
+      <span>📅 08.12.2026</span>
+    </div>
+    <div class='summary'>Adolescenți din Ucraina sunt recrutați online, prin jocuri și canale de Telegram, pentru a comite, la comanda serviciilor ruse, atacuri armate în școli, incendieri și sabotaje, susțin autoritățile ucrainene. Între 2024 și 2026, 365 de adolescenți au ...</div>
+    
+    <a class="link-btn" href="https://anticoruptie.md/ro/post_show/stiri/adolescenti-recrutati-online-pentru-atacuri-in-ucraina-serviciile-ruse-ar-folosi-jocuri-si-canale-de-telegram-pentru-a-i-convinge-sa-dea-foc-sa-otraveasca-sau-sa-impuste" target="_blank">Citește articolul →</a>
+  </div>
+
+  <div class="card">
+    <div class="card-title"><a href="https://anticoruptie.md/ro/post_show/stiri/ambasadoarea-ue-progresele-moldovei-in-justitie-au-fost-evaluate-pozitiv-de-comisia-europeana-dar-sunt-necesare-rezultate-concrete-in-dosarele-de-coruptie-la-nivel-inalt" target="_blank">Ambasadoarea UE: Progresele Moldovei în justiție au fost evaluate pozitiv de Comisia Europeană, dar sunt necesare rezultate concrete în dosarele de corupție la nivel înalt</a> </div>
+    <div class="meta">
+      <span class="source-tag">📰 Anticorupție.md</span>
+      <span>📅 08.12.2026</span>
+    </div>
+    <div class='summary'>Progresele înregistrate de Republica Moldova în domeniul justiției au fost evaluate pozitiv de Comisia Europeană, însă autoritățile trebuie să obțină rezultate concrete în dosarele de corupție la nivel înalt, să reducă durata examinării cauzelor și s...</div>
+    
+    <a class="link-btn" href="https://anticoruptie.md/ro/post_show/stiri/ambasadoarea-ue-progresele-moldovei-in-justitie-au-fost-evaluate-pozitiv-de-comisia-europeana-dar-sunt-necesare-rezultate-concrete-in-dosarele-de-coruptie-la-nivel-inalt" target="_blank">Citește articolul →</a>
+  </div>
+
+  <div class="card">
+    <div class="card-title"><a href="https://anticoruptie.md/ro/post_show/stiri/moldova-se-aliniaza-sanctiunilor-ue-32-de-posturi-si-agentii-media-ruse-ar-putea-fi-interzise" target="_blank">Moldova se aliniază sancțiunilor UE. 32 de posturi și agenții media ruse ar putea fi interzise</a> </div>
+    <div class="meta">
+      <span class="source-tag">📰 Anticorupție.md</span>
+      <span>📅 08.12.2026</span>
+    </div>
+    <div class='summary'>Republica Moldova a început pregătirile pentru alinierea la sancțiunile Uniunii Europene care vizează 32 de instituții și platforme media din Federația Rusă. Printre acestea se numără Russia Today, Sputnik, RIA Novosti, Pervîi Kanal, NTV și Izvestia....</div>
+    
+    <a class="link-btn" href="https://anticoruptie.md/ro/post_show/stiri/moldova-se-aliniaza-sanctiunilor-ue-32-de-posturi-si-agentii-media-ruse-ar-putea-fi-interzise" target="_blank">Citește articolul →</a>
+  </div>
+
+  <div class="card">
+    <div class="card-title"><a href="https://anticoruptie.md/ro/post_show/stiri/la-chisinau-a-fost-lansat-consortiul-media-interregional-noua-redactii-independente-unite-impotriva-dezinformarii" target="_blank">La Chișinău a fost lansat Consorțiul Media Interregional: nouă redacții independente unite împotriva dezinformării</a> </div>
+    <div class="meta">
+      <span class="source-tag">📰 Anticorupție.md</span>
+      <span>📅 08.12.2026</span>
+    </div>
+    <div class='summary'>Nouă redacții independente din nordul, centrul și sudul Republicii Moldova, inclusiv din regiunea transnistreană, s-au unit în Consorțiul Media Interregional pentru a produce împreună jurnalism verificat, a face schimb de informații și expertiză și a...</div>
+    
+    <a class="link-btn" href="https://anticoruptie.md/ro/post_show/stiri/la-chisinau-a-fost-lansat-consortiul-media-interregional-noua-redactii-independente-unite-impotriva-dezinformarii" target="_blank">Citește articolul →</a>
+  </div>
+
+  <div class="card">
+    <div class="card-title"><a href="https://anticoruptie.md/ro/post_show/blog/un-fragment-obosit-de-228-de-miliarde-cum-ucraina-a-prabusit-arcul-podului-crimeii-chiar-inainte-de-summit-ul-dintre-xi-jinping-putin-si-trump" target="_blank">Un fragment „obosit” de 228 de miliarde: cum Ucraina a prăbușit arcul podului Crimeii chiar înainte de summit-ul dintre Xi Jinping, Putin și Trump</a> </div>
+    <div class="meta">
+      <span class="source-tag">📰 Anticorupție.md</span>
+      <span>📅 08.12.2026</span>
+    </div>
+    <div class='summary'>În istoria regimurilor autoritare există aproape întotdeauna o construcție gigantică, menită să simbolizeze măreția pentru secole înainte, dar care ajunge să devină un monument al corupției, nepotismului și vulnerabilității. În noaptea de 17 noiembri...</div>
+    
+    <a class="link-btn" href="https://anticoruptie.md/ro/post_show/blog/un-fragment-obosit-de-228-de-miliarde-cum-ucraina-a-prabusit-arcul-podului-crimeii-chiar-inainte-de-summit-ul-dintre-xi-jinping-putin-si-trump" target="_blank">Citește articolul →</a>
+  </div>
+
+  <div class="card">
+    <div class="card-title"><a href="https://anticoruptie.md/ro/post_show/stiri/programul-moldova-pregatita-lansat-oficial-cum-te-pregatesti-pentru-primele-72-de-ore-ale-unei-eventuale-crize" target="_blank">Programul Moldova Pregătită, lansat oficial. Cum te pregătești pentru primele 72 de ore ale unei eventuale crize</a> </div>
+    <div class="meta">
+      <span class="source-tag">📰 Anticorupție.md</span>
+      <span>📅 08.12.2026</span>
+    </div>
+    <div class='summary'>Republica Moldova lansează oficial programul Moldova Pregătită, o inițiativă menită să pregătească populația pentru situații de criză și să-i ajute pe cetățeni să reacționeze corect în cazul unor situații de urgență. Autoritățile recomandă ca fiecare...</div>
+    
+    <a class="link-btn" href="https://anticoruptie.md/ro/post_show/stiri/programul-moldova-pregatita-lansat-oficial-cum-te-pregatesti-pentru-primele-72-de-ore-ale-unei-eventuale-crize" target="_blank">Citește articolul →</a>
+  </div>
+
+  <div class="card">
+    <div class="card-title"><a href="https://anticoruptie.md/ro/post_show/stiri/b" target="_blank">Marta Kos: Republica Moldova ar putea închide 20–25 de capitole de negociere cu UE în 2027. Maia Sandu speră să semneze Tratatul de Aderare înainte de încheierea mandatului</a> </div>
+    <div class="meta">
+      <span class="source-tag">📰 Anticorupție.md</span>
+      <span>📅 08.12.2026</span>
+    </div>
+    <div class='summary'>Republica Moldova ar putea închide între 20 și 25 de capitole de negociere pentru aderarea la Uniunea Europeană în 2027, iar președinta Maia Sandu speră că Tratatul de Aderare va fi semnat înainte de încheierea mandatului său. Declarațiile au fost fă...</div>
+    
+    <a class="link-btn" href="https://anticoruptie.md/ro/post_show/stiri/b" target="_blank">Citește articolul →</a>
+  </div>
+
+  <div class="card">
+    <div class="card-title"><a href="https://anticoruptie.md/ro/post_show/stiri/ursula-von-der-leyen-moldova-are-multe-sa-ne-invete-despre-rezilienta" target="_blank">Ursula von der Leyen: „Moldova are multe să ne învețe despre reziliență”</a> </div>
+    <div class="meta">
+      <span class="source-tag">📰 Anticorupție.md</span>
+      <span>📅 08.12.2026</span>
+    </div>
+    <div class='summary'>Republica Moldova, care își protejează democrația împotriva ingerințelor străine, are multe să învețe Uniunea Europeană (UE) despre reziliență, a declarat președinta Comisiei Europene, Ursula von der Leyen, în discursul susținut luni, 16 noiembrie, l...</div>
+    
+    <a class="link-btn" href="https://anticoruptie.md/ro/post_show/stiri/ursula-von-der-leyen-moldova-are-multe-sa-ne-invete-despre-rezilienta" target="_blank">Citește articolul →</a>
+  </div>
+
+  <div class="card">
+    <div class="card-title"><a href="https://newsmaker.md/ru/czeny-na-kvartiry-v-kishineve-poshli-vverh-razbor-nm" target="_blank">Цены на квартиры в Кишиневе пошли вверх? Разбор NM</a> </div>
+    <div class="meta">
+      <span class="source-tag">📰 Newsmaker.md</span>
+      <span>📅 –</span>
+    </div>
+    <div class='summary'>DUOMO. Когда качество — не просто слово, это обязательство</div>
+    
+    <a class="link-btn" href="https://newsmaker.md/ru/czeny-na-kvartiry-v-kishineve-poshli-vverh-razbor-nm" target="_blank">Citește articolul →</a>
+  </div>
+
+  <div class="card">
+    <div class="card-title"><a href="https://newsmaker.md/ru/ot-doljen-byl-uiti-ranshe-do-spasibo-za-slujbu-kak-v-moldove-oczenili-otstavku-nosatogo" target="_blank">От «должен был уйти раньше» до «спасибо за службу». Как в Молдове оценили отставку Носатого</a> </div>
+    <div class="meta">
+      <span class="source-tag">📰 Newsmaker.md</span>
+      <span>📅 –</span>
+    </div>
+    
+    
+    <a class="link-btn" href="https://newsmaker.md/ru/ot-doljen-byl-uiti-ranshe-do-spasibo-za-slujbu-kak-v-moldove-oczenili-otstavku-nosatogo" target="_blank">Citește articolul →</a>
+  </div>
+</div>
+<div class="footer">
+  Raport generat automat zilnic &nbsp;·&nbsp; ARBI – Monitorizare Jurnalism Investigativ Moldova
+</div>
+</body>
+</html>
