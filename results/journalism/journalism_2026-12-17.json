@@ -1,0 +1,2443 @@
+{
+  "date": "2026-12-17",
+  "generated_at": "2026-12-17T12:32:57Z",
+  "lookback_hours": 26,
+  "sources_checked": 8,
+  "sources_ok": 8,
+  "stats": {
+    "total": 128,
+    "investigative": 30,
+    "by_source": {
+      "zdg_md": {
+        "name": "Ziarul de Gardă",
+        "count": 10
+      },
+      "anticoruptie_md": {
+        "name": "Anticorupție.md",
+        "count": 100
+      },
+      "newsmaker_md": {
+        "name": "Newsmaker.md",
+        "count": 4
+      },
+      "mold_street": {
+        "name": "Mold-Street",
+        "count": 7
+      },
+      "jurnal_md": {
+        "name": "Jurnal.md",
+        "count": 6
+      },
+      "agora_md": {
+        "name": "Agora.md",
+        "count": 1
+      }
+    },
+    "by_category": {
+      "coruptie": {
+        "label": "Corupție",
+        "emoji": "💰",
+        "count": 9
+      },
+      "justitie": {
+        "label": "Justiție & Procurori",
+        "emoji": "⚖️",
+        "count": 91
+      },
+      "politica": {
+        "label": "Politică & Putere",
+        "emoji": "🏛️",
+        "count": 53
+      },
+      "media": {
+        "label": "Media & Libertatea Presei",
+        "emoji": "📰",
+        "count": 14
+      },
+      "afaceri": {
+        "label": "Afaceri & Contracte Publice",
+        "emoji": "💼",
+        "count": 2
+      },
+      "securitate": {
+        "label": "Securitate & Intelligence",
+        "emoji": "🔐",
+        "count": 6
+      },
+      "social": {
+        "label": "Social & Drepturile Omului",
+        "emoji": "👥",
+        "count": 6
+      }
+    }
+  },
+  "articles": [
+    {
+      "id": "2da65a82a8fc",
+      "title": "Scheme de fraudare a achizițiilor publice la Ministerul Apărării: 108 percheziții, 13 rețineri, comisioane ilegale de 15% și prejudicii de peste 60 de milioane de lei",
+      "url": "https://anticoruptie.md/ro/post_show/dosare/scheme-de-fraudare-a-achizitiilor-publice-la-ministerul-apararii-108-perchezitii-13-retineri-comisioane-ilegale-de-15-si-prejudicii-de-peste-60-de-milioane-de-lei",
+      "source": "Anticorupție.md",
+      "source_key": "anticoruptie_md",
+      "published": "2026-12-17T12:26:42Z",
+      "published_date": "2026-12-17",
+      "summary": "13 persoane au fost reținute și 108 percheziții au fost efectuate marți, 8 decembrie, de ofițerii Centrului Național Anticorupție (CNA), în comun cu procurorii Procuraturii Anticorupție (PA), la Agenția Asigurare Resurse și Administrare Patrimoniu a ...",
+      "categories": [
+        "justitie"
+      ],
+      "category_scores": {
+        "justitie": 4
+      },
+      "investigative_score": 3,
+      "relevance_score": 10
+    },
+    {
+      "id": "6127d1df0650",
+      "title": "Cine sunt cei 5 funcționari reținuți în dosarul de corupție de la Ministerul Apărării. Ce se știe despre ei și ce anchetează CNA",
+      "url": "https://anticoruptie.md/ro/post_show/dosare/cine-sunt-cei-5-functionari-retinuti-in-dosarul-de-coruptie-de-la-ministerul-apararii-ce-se-stie-despre-ei-si-ce-ancheteaza-cna",
+      "source": "Anticorupție.md",
+      "source_key": "anticoruptie_md",
+      "published": "2026-12-17T12:30:18Z",
+      "published_date": "2026-12-17",
+      "summary": "Dintre cele 13 persoane reținute în urma celor 108 percheziții desfășurate de CNA și Procuratura Anticorupție în dosarul achizițiilor publice de la Ministerul Apărării, 5 nume au fost făcute publice până acum de presă, pe baza unor surse. CNA nu a...",
+      "categories": [
+        "justitie",
+        "politica",
+        "media"
+      ],
+      "category_scores": {
+        "justitie": 2,
+        "politica": 1,
+        "media": 1
+      },
+      "investigative_score": 2,
+      "relevance_score": 8
+    },
+    {
+      "id": "907a483a37e4",
+      "title": "„Integritatea alegerilor depinde de o dezbatere publică autentică, de informații de încredere și de jurnalism independent”. Vitalie Gritco, de la StratCom, la Forumul Jurnaliștilor de Investigație",
+      "url": "https://anticoruptie.md/ro/post_show/stiri/integritatea-alegerilor-depinde-de-o-dezbatere-publica-autentica-de-informatii-de-incredere-si-de-jurnalism-independent-vitalie-gritco-de-la-stratcom-la-forumul-jurnalistilor-de-investigatie",
+      "source": "Anticorupție.md",
+      "source_key": "anticoruptie_md",
+      "published": "2026-12-17T12:26:42Z",
+      "published_date": "2026-12-17",
+      "summary": "Jurnalismul de investigație este esențial pentru protejarea integrității electorale, dezvăluirea tentativelor de manipulare și informarea corectă a cetățenilor. Este mesajul transmis de StratCom Moldova — Centrul pentru Comunicare Strategică și Contr...",
+      "categories": [
+        "justitie",
+        "politica",
+        "media"
+      ],
+      "category_scores": {
+        "justitie": 1,
+        "politica": 1,
+        "media": 1
+      },
+      "investigative_score": 2,
+      "relevance_score": 7
+    },
+    {
+      "id": "8bd7e504c813",
+      "title": "După 16 ani de judecată, Mitropolia Basarabiei a câștigat procesul privind folosința lăcașurilor de cult ocrotite de stat",
+      "url": "https://anticoruptie.md/ro/post_show/dosare/dupa-16-ani-de-judecata-mitropolia-basarabiei-a-castigat-procesul-privind-folosinta-lacasurilor-de-cult-ocrotite-de-stat",
+      "source": "Anticorupție.md",
+      "source_key": "anticoruptie_md",
+      "published": "2026-12-17T12:26:42Z",
+      "published_date": "2026-12-17",
+      "summary": "Mitropolia Basarabiei a obținut, după 16 ani de judecată, anularea definitivă a temeiului juridic care permitea unei singure structuri bisericești să folosească, în mod exclusiv, lăcașuri de cult ocrotite de stat. La 7 decembrie 2026, Curtea Supremă ...",
+      "categories": [
+        "justitie",
+        "politica"
+      ],
+      "category_scores": {
+        "justitie": 3,
+        "politica": 1
+      },
+      "investigative_score": 1,
+      "relevance_score": 6
+    },
+    {
+      "id": "57c4b6fb6c41",
+      "title": "„Corupția nu va fi tolerată. Nimeni nu este mai presus de lege”. Reacții după perchezițiile CNA la Ministerul Apărării",
+      "url": "https://anticoruptie.md/ro/post_show/stiri/coruptia-nu-va-fi-tolerata-nimeni-nu-este-mai-presus-de-lege-reactii-dupa-perchezitiile-cna-la-ministerul-apararii",
+      "source": "Anticorupție.md",
+      "source_key": "anticoruptie_md",
+      "published": "2026-12-17T12:26:42Z",
+      "published_date": "2026-12-17",
+      "summary": "Perchezițiile desfășurate de Centrul Național Anticorupție (CNA) și Procuratura Anticorupție (PA) în dosarul fraudării achizițiilor publice de la Ministerul Apărării, soldate cu 13 persoane reținute, au provocat reacții la cel mai înalt nivel — de la...",
+      "categories": [
+        "justitie",
+        "coruptie"
+      ],
+      "category_scores": {
+        "justitie": 3,
+        "coruptie": 1
+      },
+      "investigative_score": 1,
+      "relevance_score": 6
+    },
+    {
+      "id": "15b73d16df5a",
+      "title": "ULTIMA ORĂ/ Statele membre ale UE au decis deschiderea negocierilor pe ultimele două grupuri de capitole cu R. Moldova. „În 2027 avem și mai mult de lucru”",
+      "url": "https://www.zdg.md/importante/ultima-ora-statele-membre-ale-ue-au-decis-deschiderea-negocierilor-pe-ultimele-doua-grupuri-de-capitole-cu-r-moldova-in-2027-avem-si-mai-mult-de-lucru/",
+      "source": "Ziarul de Gardă",
+      "source_key": "zdg_md",
+      "published": "2026-12-17T10:03:19Z",
+      "published_date": "2026-12-17",
+      "summary": "Cele 27 de state membre ale Uniunii Europene au decis joi, 17 decembrie, în unanimitate, convocarea celei de-a cincea Conferințe Interguvernamentale R. Moldova-UE, în cadrul căreia urmează să fie deschise oficial negocierile pe Clusterul 4 -„Agenda verde și conectivitate durabilă” și Clusterul 5 – „Resurse, agricultură și coeziune”. Anunțul a fost făcut de viceprim-ministra pentru...",
+      "categories": [
+        "politica",
+        "justitie"
+      ],
+      "category_scores": {
+        "politica": 2,
+        "justitie": 1
+      },
+      "investigative_score": 1,
+      "relevance_score": 5
+    },
+    {
+      "id": "798c9922cd37",
+      "title": "Editorial/ Fiecare investigație începe de la un om care are curajul să vorbească",
+      "url": "https://www.zdg.md/blog/editoriale/editorial-fiecare-investigatie-incepe-de-la-un-om-care-are-curajul-sa-vorbeasca/",
+      "source": "Ziarul de Gardă",
+      "source_key": "zdg_md",
+      "published": "2026-12-17T09:56:00Z",
+      "published_date": "2026-12-17",
+      "summary": "2026 a fost anul în care am citit sute de scrisori și mesaje, am ascultat numeroase povești despre nedreptăți, abuzuri și probleme nerezolvate, care uneori par fără vreo soluție. Știm că de cele mai multe ori ne contactați atunci când simțiți că nimeni nu vă ascultă, că parcă nu mai contați pentru nimeni. Uneori ne...",
+      "categories": [
+        "justitie",
+        "media",
+        "social"
+      ],
+      "category_scores": {
+        "justitie": 1,
+        "media": 1,
+        "social": 1
+      },
+      "investigative_score": 1,
+      "relevance_score": 5
+    },
+    {
+      "id": "bc42e048d4bb",
+      "title": "Protest pentru al treilea weekend consecutiv în centrul Chișinăului: nemulțumiți de facturi și costul vieții, cetățenii cer demisii și transparență la achizițiile de gaze",
+      "url": "https://anticoruptie.md/ro/post_show/stiri/protest-pentru-al-treilea-weekend-consecutiv-in-centrul-chisinaului-nemultumiti-de-facturi-si-costul-vietii-cetatenii-cer-demisii-si-transparenta-la-achizitiile-de-gaze",
+      "source": "Anticorupție.md",
+      "source_key": "anticoruptie_md",
+      "published": "2026-12-17T12:26:40Z",
+      "published_date": "2026-12-17",
+      "summary": "Mai mulți cetățeni au protestat duminică, 13 decembrie, în scuarul Catedralei Mitropolitane din Chișinău, nemulțumiți de costul vieții, tarifele la resursele energetice și lipsa de transparență în achizițiile de gaze naturale. Este al treilea weekend...",
+      "categories": [
+        "justitie",
+        "politica",
+        "social"
+      ],
+      "category_scores": {
+        "justitie": 1,
+        "politica": 1,
+        "social": 1
+      },
+      "investigative_score": 1,
+      "relevance_score": 5
+    },
+    {
+      "id": "e3eb3ae3c86d",
+      "title": "7 lucruri pe care le-am învățat la Forumul Jurnaliștilor de Investigație, ediția a 3-a",
+      "url": "https://anticoruptie.md/ro/post_show/stiri/7-lucruri-pe-care-le-am-invatat-la-forumul-jurnalistilor-de-investigatie-editia-a-3-a",
+      "source": "Anticorupție.md",
+      "source_key": "anticoruptie_md",
+      "published": "2026-12-17T12:26:41Z",
+      "published_date": "2026-12-17",
+      "summary": "Forumul Jurnaliștilor de Investigație, ediția a treia, din acest an, organizat de Centrul de Investigații Jurnalistice, nu a fost doar despre sesiuni și premii. A fost despre ce rămâne cu tine după ce se sting luminile în sală, despre ce iau cu ei pa...",
+      "categories": [
+        "justitie",
+        "media"
+      ],
+      "category_scores": {
+        "justitie": 2,
+        "media": 1
+      },
+      "investigative_score": 1,
+      "relevance_score": 5
+    },
+    {
+      "id": "036f23db1a1c",
+      "title": "BERD oferă Republicii Moldova un împrumut de 102,9 milioane de euro pentru reabilitarea sistemelor de irigare. Ce raioane vor beneficia de investiții",
+      "url": "https://anticoruptie.md/ro/post_show/stiri/berd-ofera-republicii-moldova-un-imprumut-de-1029-milioane-de-euro-pentru-reabilitarea-sistemelor-de-irigare-ce-raioane-vor-beneficia-de-investitii",
+      "source": "Anticorupție.md",
+      "source_key": "anticoruptie_md",
+      "published": "2026-12-17T12:26:41Z",
+      "published_date": "2026-12-17",
+      "summary": "Parlamentul a ratificat Acordul de împrumut dintre Republica Moldova și Banca Europeană pentru Reconstrucție și Dezvoltare (BERD), în valoare de 102,9 milioane de euro, destinat reabilitării și modernizării infrastructurii de irigare. Proiectul are u...",
+      "categories": [
+        "justitie",
+        "politica",
+        "securitate"
+      ],
+      "category_scores": {
+        "justitie": 1,
+        "politica": 1,
+        "securitate": 1
+      },
+      "investigative_score": 1,
+      "relevance_score": 5
+    },
+    {
+      "id": "60a1ce263e12",
+      "title": "Ilan Șor, desemnat „Persoana anului 2026” de OCCRP. Oligarhul fugar, considerat arhitectul unei rețele internaționale de influență și finanțare",
+      "url": "https://anticoruptie.md/ro/post_show/stiri/ilan-sor-desemnat-persoana-anului-2026-de-occrp-oligarhul-fugar-considerat-arhitectul-unei-retele-internationale-de-influenta-si-finantare",
+      "source": "Anticorupție.md",
+      "source_key": "anticoruptie_md",
+      "published": "2026-12-17T12:26:42Z",
+      "published_date": "2026-12-17",
+      "summary": "Oligarhul fugar Ilan Șor a fost desemnat „Persoana anului 2026” de Organizația pentru Reportajul Crimei Organizate și Corupției (OCCRP). Jurnaliștii de investigație îl consideră unul dintre principalii actori ai operațiunilor de influență pro-ruse di...",
+      "categories": [
+        "justitie",
+        "politica"
+      ],
+      "category_scores": {
+        "justitie": 2,
+        "politica": 1
+      },
+      "investigative_score": 1,
+      "relevance_score": 5
+    },
+    {
+      "id": "addbd1125151",
+      "title": "Administratorul ZEL Bălți printre persoanele reținute în dosarul achizițiilor de la Apărare. Cine este „Marin” din interceptările CNA",
+      "url": "https://anticoruptie.md/ro/post_show/dosare/administratorul-zel-balti-marin-ciobanu-printre-persoanele-retinute-in-dosarul-achizitiilor-de-la-aparare-cine-este-marin-din-interceptarile-cna",
+      "source": "Anticorupție.md",
+      "source_key": "anticoruptie_md",
+      "published": "2026-12-17T12:26:42Z",
+      "published_date": "2026-12-17",
+      "summary": "Administratorul Zonei Economice Libere (ZEL) „Bălți”, Marin Ciobanu, s-ar număra printre persoanele reținute marți dimineață, 8 decembrie, în cadrul operațiunii de amploare a Centrului Național Anticorupție (CNA) și a Procuraturii Anticorupție (PA) î...",
+      "categories": [
+        "justitie"
+      ],
+      "category_scores": {
+        "justitie": 3
+      },
+      "investigative_score": 1,
+      "relevance_score": 5
+    },
+    {
+      "id": "0d12621991a8",
+      "title": "Ministrul Apărării, Anatolie Nosatîi, și-a depus demisia de onoare după perchezițiile CNA în dosarul achizițiilor trucate",
+      "url": "https://anticoruptie.md/ro/post_show/stiri/ministrul-apararii-anatolie-nosatii-si-a-depus-demisia-de-onoare-dupa-perchezitiile-cna-in-dosarul-achizitiilor-trucate",
+      "source": "Anticorupție.md",
+      "source_key": "anticoruptie_md",
+      "published": "2026-12-17T12:26:42Z",
+      "published_date": "2026-12-17",
+      "summary": "Ministrul Apărării, Anatolie Nosatîi, și-a anunțat demisia de onoare, în urma perchezițiilor desfășurate de Centrul Național Anticorupție (CNA) și Procuratura Anticorupție (PA) în dosarul privind trucarea achizițiilor publice din sectorul apărării, î...",
+      "categories": [
+        "justitie",
+        "politica"
+      ],
+      "category_scores": {
+        "justitie": 2,
+        "politica": 1
+      },
+      "investigative_score": 1,
+      "relevance_score": 5
+    },
+    {
+      "id": "41e861940a32",
+      "title": "Cornelia Cozonac: „Șor cu toate schemele lui s-a mutat în Kârgâzstan”",
+      "url": "https://anticoruptie.md/ro/post_show/interviuri/cornelia-cozonac-sor-cu-toate-schemele-lui-s-a-mutat-in-kargazstan",
+      "source": "Anticorupție.md",
+      "source_key": "anticoruptie_md",
+      "published": "2026-12-17T12:26:43Z",
+      "published_date": "2026-12-17",
+      "summary": "Ce ascunde plăcerea de a realiza investigații jurnalistice? Cum ar trebui jurnaliștii să țină piept războiului hibrid rusesc, în condițiile în care spațiul informațional al Republicii Moldova nu este deloc securizat? Și de ce orice guvernare trebuie ...",
+      "categories": [
+        "justitie",
+        "politica",
+        "media"
+      ],
+      "category_scores": {
+        "justitie": 1,
+        "politica": 1,
+        "media": 1
+      },
+      "investigative_score": 1,
+      "relevance_score": 5
+    },
+    {
+      "id": "423f756b8f0f",
+      "title": "JUSTIȚIA CLIMATICĂ: Republica Moldova se încălzește. Spațiile publice țin pasul?",
+      "url": "https://anticoruptie.md/ro/post_show/special/justitia-climatica-republica-moldova-se-incalzeste-spatiile-publice-tin-pasul",
+      "source": "Anticorupție.md",
+      "source_key": "anticoruptie_md",
+      "published": "2026-12-17T12:26:43Z",
+      "published_date": "2026-12-17",
+      "summary": "Bănci amplasate în plin soare, stații de transport public fără umbră, terenuri de joacă și stadioane expuse arșiței. În perioadele caniculare, unele investiții publice își pierd o parte din utilitate tocmai atunci când oamenii au nevoie de ele. În Re...",
+      "categories": [
+        "justitie",
+        "afaceri"
+      ],
+      "category_scores": {
+        "justitie": 2,
+        "afaceri": 1
+      },
+      "investigative_score": 1,
+      "relevance_score": 5
+    },
+    {
+      "id": "6a303da31f88",
+      "title": "Locuitorii regiunii transnistrene vor avea acces gratuit la canalele de televiziune moldovenești",
+      "url": "https://www.zdg.md/stiri/stiri-sociale/locuitorii-regiunii-transnistrene-vor-avea-acces-gratuit-la-canalele-de-televiziune-moldovenesti/",
+      "source": "Ziarul de Gardă",
+      "source_key": "zdg_md",
+      "published": "2026-12-17T11:45:17Z",
+      "published_date": "2026-12-17",
+      "summary": "Locuitorii de pe malul stâng al Nistrului au acces la canalele de televiziune moldovenești, difuzate în regim liber, începând de joi, 17 decembrie. „Acest pas important, care contribuie la consolidarea încrederii, a fost propus și realizat în urma eforturilor de mediere ale Misiunii OSCE în Moldova. Accesul la surse diverse de informare contribuie la promovarea...",
+      "categories": [
+        "justitie",
+        "media"
+      ],
+      "category_scores": {
+        "justitie": 1,
+        "media": 1
+      },
+      "investigative_score": 1,
+      "relevance_score": 4
+    },
+    {
+      "id": "8f711d9cbd22",
+      "title": "Dosar de spălare a peste 100 de milioane de lei. Șase persoane, vizate de anchetă",
+      "url": "https://anticoruptie.md/ro/post_show/dosare/dosar-de-spalare-a-peste-100-de-milioane-de-lei-sase-persoane-vizate-de-ancheta",
+      "source": "Anticorupție.md",
+      "source_key": "anticoruptie_md",
+      "published": "2026-12-17T12:26:36Z",
+      "published_date": "2026-12-17",
+      "summary": "Șase persoane sunt vizate într-un dosar de spălare a banilor în proporții deosebit de mari. Prin intermediul unei rețele de companii înregistrate în străinătate și al unor conturi bancare deschise în mai multe țări, în circuitul economic al Republici...",
+      "categories": [
+        "justitie"
+      ],
+      "category_scores": {
+        "justitie": 2
+      },
+      "investigative_score": 1,
+      "relevance_score": 4
+    },
+    {
+      "id": "e701623dcd5e",
+      "title": "Bunuri de circa 14 milioane de lei, sechestrate de ARBI // Dosare noi, dosare trimise în instanță",
+      "url": "https://anticoruptie.md/ro/post_show/dosare/bunuri-de-circa-14-milioane-de-lei-sechestrate-de-arbi-dosare-noi-dosare-trimise-in-instanta",
+      "source": "Anticorupție.md",
+      "source_key": "anticoruptie_md",
+      "published": "2026-12-17T12:26:38Z",
+      "published_date": "2026-12-17",
+      "summary": "Agenția de Recuperare a Bunurilor Infracționale (ARBI) a aplicat sechestre pe 14 bunuri în valoare totală de circa 14 milioane de lei, în Săptămâna Anticorupție, potrivit sintezei prezentate de Centrul Național Anticorupție (CNA). De asemenea, age...",
+      "categories": [
+        "justitie"
+      ],
+      "category_scores": {
+        "justitie": 2
+      },
+      "investigative_score": 1,
+      "relevance_score": 4
+    },
+    {
+      "id": "95b257416782",
+      "title": "Aprobat: Fondul de convergență pentru regiunea transnistreană // 50 de milioane de lei din 2027",
+      "url": "https://anticoruptie.md/ro/post_show/stiri/aprobat-fondul-de-convergenta-pentru-regiunea-transnistreana-50-de-milioane-de-lei-din-2027",
+      "source": "Anticorupție.md",
+      "source_key": "anticoruptie_md",
+      "published": "2026-12-17T12:26:38Z",
+      "published_date": "2026-12-17",
+      "summary": "Guvernul a aprobat mecanismul de creare și implementare a Fondului de convergență, un instrument bugetar de sprijin complementar pentru locuitorii din regiunea transnistreană, care va deveni operațional la 1 ianuarie 2027, cu 50 de milioane de lei pr...",
+      "categories": [
+        "justitie",
+        "politica"
+      ],
+      "category_scores": {
+        "justitie": 1,
+        "politica": 1
+      },
+      "investigative_score": 1,
+      "relevance_score": 4
+    },
+    {
+      "id": "63f15b15655c",
+      "title": "În spatele Forumului: multă muncă, emoții și o breaslă care alege să rămână împreună",
+      "url": "https://anticoruptie.md/ro/post_show/blog/in-spatele-forumului-multa-munca-emotii-si-o-breasla-care-alege-sa-ramana-impreuna",
+      "source": "Anticorupție.md",
+      "source_key": "anticoruptie_md",
+      "published": "2026-12-17T12:26:40Z",
+      "published_date": "2026-12-17",
+      "summary": "În spatele unui eveniment este multă muncă, multe emoții și nu mai puțin stres. Forumul Jurnaliștilor de Investigație din acest an a fost acel eveniment pe care ni l-am dorit drept continuitate la ceea ce am făcut în anii anteriori. Continuitate în p...",
+      "categories": [
+        "justitie"
+      ],
+      "category_scores": {
+        "justitie": 2
+      },
+      "investigative_score": 1,
+      "relevance_score": 4
+    },
+    {
+      "id": "875c54bc6a65",
+      "title": "DOC// Mitropolitul Vladimir îndeamnă la unitate, după ce a pierdut „monopolul” asupra lăcașurilor de cult ocrotite de stat",
+      "url": "https://anticoruptie.md/ro/post_show/stiri/doc-mitropolitul-vladimir-indeamna-la-unitate-dupa-ce-a-pierdut-monopolul-asupra-lacasurilor-de-cult-ocrotite-de-stat",
+      "source": "Anticorupție.md",
+      "source_key": "anticoruptie_md",
+      "published": "2026-12-17T12:26:42Z",
+      "published_date": "2026-12-17",
+      "summary": "Mitropolitul Vladimir îndeamnă la pace și bună înțelegere, după ce Mitropolia Chișinăului și a Întregii Moldove a pierdut dreptul exclusiv de folosință a lăcașurilor de cult ocrotite de stat. Într-un comunicat, capul Bisericii Ortodoxe din Moldova, s...",
+      "categories": [
+        "justitie",
+        "politica"
+      ],
+      "category_scores": {
+        "justitie": 1,
+        "politica": 1
+      },
+      "investigative_score": 1,
+      "relevance_score": 4
+    },
+    {
+      "id": "18e6e463d4de",
+      "title": "Europol a destructurat rețele de fraudă alimentară, confiscând produse contrafăcute în valoare de 79 de milioane de euro",
+      "url": "https://anticoruptie.md/ro/post_show/dosare/europol-a-destructurat-retele-de-frauda-alimentara-confiscand-produse-contrafacute-in-valoare-de-79-de-milioane-de-euro",
+      "source": "Anticorupție.md",
+      "source_key": "anticoruptie_md",
+      "published": "2026-12-17T12:26:43Z",
+      "published_date": "2026-12-17",
+      "summary": "Armenia, Georgia, Moldova și Ucraina au participat la Operațiunea OPSON XV, o acțiune globală de combatere a fraudei alimentare și a produselor alimentare contrafăcute, desfășurată pe o perioadă de șase luni de către Europol și INTERPOL, cu sprijinul...",
+      "categories": [
+        "coruptie",
+        "justitie"
+      ],
+      "category_scores": {
+        "coruptie": 1,
+        "justitie": 1
+      },
+      "investigative_score": 1,
+      "relevance_score": 4
+    },
+    {
+      "id": "0ac894a97cfd",
+      "title": "Peste 25,8 milioane de lei au ajuns în 2026 la ONG-uri și culte prin mecanismul 2%",
+      "url": "https://anticoruptie.md/ro/post_show/stiri/peste-258-milioane-de-lei-au-ajuns-in-2026-la-ong-uri-si-culte-prin-mecanismul-2",
+      "source": "Anticorupție.md",
+      "source_key": "anticoruptie_md",
+      "published": "2026-12-17T12:26:39Z",
+      "published_date": "2026-12-17",
+      "summary": "Anul 2026 a fost cel de-al 10-lea an în care persoanele fizice plătitoare de impozite din Republica Moldova au avut dreptul de a redirecționa 2% din impozitul pe venit către o organizație necomercială sau o entitate religioasă, anunță Serviciul Fisca...",
+      "categories": [
+        "justitie"
+      ],
+      "category_scores": {
+        "justitie": 1
+      },
+      "investigative_score": 1,
+      "relevance_score": 3
+    },
+    {
+      "id": "b14168a0d25a",
+      "title": "UE și Franța lansează la Chișinău un proiect de 10,25 milioane de euro pentru combaterea corupției și a criminalității organizate",
+      "url": "https://anticoruptie.md/ro/post_show/stiri/ue-si-franta-lanseaza-la-chisinau-un-proiect-de-1025-milioane-de-euro-pentru-combaterea-coruptiei-si-a-criminalitatii-organizate",
+      "source": "Anticorupție.md",
+      "source_key": "anticoruptie_md",
+      "published": "2026-12-17T12:26:41Z",
+      "published_date": "2026-12-17",
+      "summary": "Cu ocazia Zilei Internaționale Anticorupție, la Chișinău a fost lansat oficial proiectul „Sprijin pentru combaterea și prevenirea corupției și a criminalității organizate în Republica Moldova”, cunoscut sub denumirea EU4AC. Proiectul este finanțat...",
+      "categories": [
+        "justitie"
+      ],
+      "category_scores": {
+        "justitie": 1
+      },
+      "investigative_score": 1,
+      "relevance_score": 3
+    },
+    {
+      "id": "c96ccfa33865",
+      "title": "VIDEO// Grupare internațională specializată în traficul de droguri sintetice, destructurată cu sprijinul Europol. Substanțele narcotice ajungeau și în Republica Moldova",
+      "url": "https://anticoruptie.md/ro/post_show/dosare/video-grupare-internationala-specializata-in-traficul-de-droguri-sintetice-destructurata-cu-sprijinul-europol-substantele-narcotice-ajungeau-si-in-republica-moldova",
+      "source": "Anticorupție.md",
+      "source_key": "anticoruptie_md",
+      "published": "2026-12-17T12:26:41Z",
+      "published_date": "2026-12-17",
+      "summary": "O grupare infracțională specializată în producerea și distribuirea drogurilor sintetice, care activa în mai multe țări, a fost destructurată în urma unei operațiuni internaționale desfășurate cu sprijinul Europol. Ancheta, în care au fost implicați o...",
+      "categories": [
+        "justitie"
+      ],
+      "category_scores": {
+        "justitie": 1
+      },
+      "investigative_score": 1,
+      "relevance_score": 3
+    },
+    {
+      "id": "b02e1888129f",
+      "title": "134 de kilometri de drumuri naționale intră în reparație. Fac legătura cu rețeaua europeană de transport TEN-T",
+      "url": "https://anticoruptie.md/ro/post_show/stiri/134-de-kilometri-de-drumuri-nationale-intra-in-reparatie-fac-legatura-cu-reteaua-europeana-de-transport-ten-t",
+      "source": "Anticorupție.md",
+      "source_key": "anticoruptie_md",
+      "published": "2026-12-17T12:26:43Z",
+      "published_date": "2026-12-17",
+      "summary": "Republica Moldova va moderniza aproximativ 134 de kilometri de drumuri naționale care fac legătura cu rețeaua europeană de transport TEN-T. Pentru realizarea proiectului, țara noastră va beneficia de un împrumut de până la 344 de milioane de euro din...",
+      "categories": [
+        "justitie"
+      ],
+      "category_scores": {
+        "justitie": 1
+      },
+      "investigative_score": 1,
+      "relevance_score": 3
+    },
+    {
+      "id": "a275ce3ec8c3",
+      "title": "VIDEO// Zeci de percheziții, într-un dosar de contrabandă cu 70 de milioane de țigări. Operațiune comună Republica Moldova-România",
+      "url": "https://anticoruptie.md/ro/post_show/dosare/video-zeci-de-perchezitii-intr-un-dosar-de-contrabanda-cu-70-de-milioane-de-tigari-operatiune-comuna-republica-moldova-romania",
+      "source": "Anticorupție.md",
+      "source_key": "anticoruptie_md",
+      "published": "2026-12-17T12:26:38Z",
+      "published_date": "2026-12-17",
+      "summary": "O rețea de contrabandă cu 70 de milioane de țigări, transportate din Grecia spre România, prin Bulgaria, a fost deconspirată de oamenii legii. În cadrul anchetei au fost desfășurate 39 de percheziții în centrul și nordul Republicii Moldova, fiind viz...",
+      "categories": [],
+      "category_scores": {},
+      "investigative_score": 1,
+      "relevance_score": 2
+    },
+    {
+      "id": "5f19d0fe002c",
+      "title": "Danemarca alocă 2,7 milioane de euro pentru a ajuta moldovenii să facă față costurilor crescute la energie",
+      "url": "https://anticoruptie.md/ro/post_show/stiri/danemarca-aloca-27-milioane-de-euro-pentru-a-ajuta-moldovenii-sa-faca-fata-costurilor-crescute-la-energie",
+      "source": "Anticorupție.md",
+      "source_key": "anticoruptie_md",
+      "published": "2026-12-17T12:26:43Z",
+      "published_date": "2026-12-17",
+      "summary": "Danemarca oferă 2,7 milioane de euro Fondului de Reducere a Vulnerabilității Energetice (EVRF) pentru a sprijini gospodăriile vulnerabile din Republica Moldova în perioada de iarnă, când facturile la energie pun presiune pe bugetele multor familii. A...",
+      "categories": [],
+      "category_scores": {},
+      "investigative_score": 1,
+      "relevance_score": 2
+    },
+    {
+      "id": "e02b44c0fe8a",
+      "title": "UE mai oferă încă 3 milioane de euro pentru tranziția verde a Republicii Moldova",
+      "url": "https://anticoruptie.md/ro/post_show/stiri/ue-mai-ofera-inca-3-milioane-de-euro-pentru-tranzitia-verde-a-republicii-moldova",
+      "source": "Anticorupție.md",
+      "source_key": "anticoruptie_md",
+      "published": "2026-12-17T12:26:42Z",
+      "published_date": "2026-12-17",
+      "summary": "Uniunea Europeană contribuie, prin intermediul Programului Națiunilor Unite pentru Dezvoltare, cu încă 3 milioane de euro la sprijinirea Republicii Moldova în procesul de transpunere și implementare a acquis-ului comunitar în domeniul mediului. Un ac...",
+      "categories": [],
+      "category_scores": {},
+      "investigative_score": 1,
+      "relevance_score": 2
+    },
+    {
+      "id": "e998f09c64b6",
+      "title": "Norvegia oferă Republicii Moldova 6,5 milioane de euro pentru compensațiile la energie. Circa 95.000 de gospodării vor beneficia de ajutor",
+      "url": "https://anticoruptie.md/ro/post_show/stiri/norvegia-ofera-republicii-moldova-65-milioane-de-euro-pentru-compensatiile-la-energie-circa-95000-de-gospodarii-vor-beneficia-de-ajutor",
+      "source": "Anticorupție.md",
+      "source_key": "anticoruptie_md",
+      "published": "2026-12-17T12:26:43Z",
+      "published_date": "2026-12-17",
+      "summary": "Norvegia va aloca Republicii Moldova 6,5 milioane de euro pentru a sprijini familiile vulnerabile să-și achite facturile la energia electrică și gazele naturale în sezonul rece. De acest ajutor ar urma să beneficieze aproximativ 95.000 de gospodării....",
+      "categories": [],
+      "category_scores": {},
+      "investigative_score": 1,
+      "relevance_score": 2
+    },
+    {
+      "id": "f7d9dc52b359",
+      "title": "10.000 de euro pentru a influența o sentință judecătorească. Un bărbat din Soroca, reținut pentru trafic de influență",
+      "url": "https://anticoruptie.md/ro/post_show/dosare/10000-de-euro-pentru-a-influenta-o-sentinta-judecatoreasca-un-barbat-din-soroca-este-retinut-si-cercetat-de-cna-si-pa-intr-un-dosar-de-trafic-de-influenta",
+      "source": "Anticorupție.md",
+      "source_key": "anticoruptie_md",
+      "published": "2026-12-17T12:26:38Z",
+      "published_date": "2026-12-17",
+      "summary": "Un bărbat din Soroca a fost reținut și este cercetat de Centrul Național Anticorupție (CNA), împreună cu Procuratura Anticorupție (PA), după ce ar fi pretins și primit 10.000 de euro pentru a influența o sentință judecătorească în favoarea fiului unu...",
+      "categories": [
+        "justitie",
+        "coruptie"
+      ],
+      "category_scores": {
+        "justitie": 4,
+        "coruptie": 1
+      },
+      "investigative_score": 0,
+      "relevance_score": 5
+    },
+    {
+      "id": "5a77f968317a",
+      "title": "Peste 20 de percheziții într-un dosar de corupție la postul vamal Sculeni: „Printre persoanele cercetate se numără funcționari vamali și transportatori”",
+      "url": "https://www.zdg.md/stiri/stiri-justitie/peste-20-de-perchezitii-intr-un-dosar-de-coruptie-la-postul-vamal-sculeni-printre-persoanele-cercetate-se-numara-functionari-vamali-si-transportatori/",
+      "source": "Ziarul de Gardă",
+      "source_key": "zdg_md",
+      "published": "2026-12-17T11:21:07Z",
+      "published_date": "2026-12-17",
+      "summary": "Oamenii legii efectuează joi, 17 decembrie, 23 de percheziții într-o cauză penală pornită pe fapte de corupere pasivă și activă, care vizează introducerea ilegală a mărfurilor în R. Moldova. „Printre persoanele cercetate se numără funcționari vamali și transportatori”, a anunțat Centrul Național Anticorupție (CNA), care efectuează perchezițiile în comun cu procurorii Procuraturii Anticorupție (PA). Potrivit...",
+      "categories": [
+        "justitie",
+        "politica"
+      ],
+      "category_scores": {
+        "justitie": 3,
+        "politica": 1
+      },
+      "investigative_score": 0,
+      "relevance_score": 4
+    },
+    {
+      "id": "0981df601557",
+      "title": "Parlamentul a aprobat reforma administrativ-teritorială: 275 de primării și trei regiuni în locul celor 32 de raioane. CALM: „Reforma a fost construită în afara unui dialog real cu autoritățile locale”",
+      "url": "https://www.zdg.md/stiri/parlamentul-a-aprobat-reforma-administrativ-teritoriala-275-de-primarii-si-trei-regiuni-in-locul-celor-32-de-raioane-calm-reforma-a-fost-construita-in-afara-unui-dialog-real-cu-autoritatil/",
+      "source": "Ziarul de Gardă",
+      "source_key": "zdg_md",
+      "published": "2026-12-17T10:15:00Z",
+      "published_date": "2026-12-17",
+      "summary": "Parlamentul a aprobat două proiecte de lege care pun bazele reformei administrativ-teritoriale a R. Moldova. Astfel, numărul primăriilor va fi redus la 275, iar cele 32 de raioane vor fi reorganizate în trei regiuni administrative: Nord, Centru și Sud. Noile prevederi vor intra în vigoare la data primului tur al alegerilor locale generale din 2027....",
+      "categories": [
+        "justitie",
+        "politica"
+      ],
+      "category_scores": {
+        "justitie": 2,
+        "politica": 2
+      },
+      "investigative_score": 0,
+      "relevance_score": 4
+    },
+    {
+      "id": "ca6f1bde543e",
+      "title": "Noi reguli pentru pregătirea militară, organizarea rezervei și beneficiile rezerviștilor Forțelor Armate. Proiectul, votat în prima lectură",
+      "url": "https://www.zdg.md/stiri/stiri-sociale/noi-reguli-pentru-pregatirea-militara-organizarea-rezervei-si-beneficiile-rezervistilor-fortelor-armate-proiectul-votat-in-prima-lectura/",
+      "source": "Ziarul de Gardă",
+      "source_key": "zdg_md",
+      "published": "2026-12-17T09:58:09Z",
+      "published_date": "2026-12-17",
+      "summary": "Parlamentul a susținut în prima lectură un proiect de lege care prevede modernizarea cadrului normativ privind organizarea și pregătirea rezervei Forțelor Armate. Inițiativa urmărește reorganizarea rezervei, introducerea pregătirii militare inițiale ca formă distinctă de serviciu militar, precum și acordarea unor stimulente financiare și beneficii sociale pentru rezerviști. Proiectul de lege, elaborat de Ministerul Apărării, prevede...",
+      "categories": [
+        "justitie",
+        "politica"
+      ],
+      "category_scores": {
+        "justitie": 2,
+        "politica": 2
+      },
+      "investigative_score": 0,
+      "relevance_score": 4
+    },
+    {
+      "id": "5c429b9de5f2",
+      "title": "Reforma administrativ-teritorială, votată cu proteste în Parlament. Opoziția a boicotat ședința, PAS invocă necesitatea consolidării primăriilor",
+      "url": "https://anticoruptie.md/ro/post_show/stiri/reforma-administrativ-teritoriala-intre-boicotul-opozitiei-si-argumentele-pas",
+      "source": "Anticorupție.md",
+      "source_key": "anticoruptie_md",
+      "published": "2026-12-17T12:26:36Z",
+      "published_date": "2026-12-17",
+      "summary": "Reforma administrativ-teritorială a Republicii Moldova a fost aprobată în lectura a doua de Parlament, cu voturile a 55 de deputați ai Partidului Acțiune și Solidaritate (PAS). Procedura de votare s-a desfășurat pe fundalul unui protest al deputațilo...",
+      "categories": [
+        "politica",
+        "justitie"
+      ],
+      "category_scores": {
+        "politica": 3,
+        "justitie": 1
+      },
+      "investigative_score": 0,
+      "relevance_score": 4
+    },
+    {
+      "id": "9c09b5257b6d",
+      "title": "LIVE// Premierul Vasile Tofan, la învestirea lui Alexandr Stoianoglo. Ce i-a cerut noului bașcan al Găgăuziei",
+      "url": "https://anticoruptie.md/ro/post_show/stiri/premierul-vasile-tofan-la-investirea-lui-alexandr-stoianoglo-ce-i-a-cerut-noului-bascan-al-gagauziei",
+      "source": "Anticorupție.md",
+      "source_key": "anticoruptie_md",
+      "published": "2026-12-17T12:26:41Z",
+      "published_date": "2026-12-17",
+      "summary": "Prim-ministrul Vasile Tofan participă la ceremonia de învestire a lui Alexandr Stoianoglo în funcția de bașcan al Găgăuziei, desfășurată la Comrat. Șeful Guvernului i-a transmis noului guvernator că autoritățile centrale sunt deschise pentru colabora...",
+      "categories": [
+        "politica",
+        "justitie"
+      ],
+      "category_scores": {
+        "politica": 3,
+        "justitie": 1
+      },
+      "investigative_score": 0,
+      "relevance_score": 4
+    },
+    {
+      "id": "4a06cb585d50",
+      "title": "Reforma salarizării în sectorul bugetar, adoptată de Parlament. Opoziția critică diferențele",
+      "url": "https://anticoruptie.md/ro/post_show/stiri/reforma-salarizarii-in-sectorul-bugetar-adoptata-de-parlament-opozitia-critica-diferentele",
+      "source": "Anticorupție.md",
+      "source_key": "anticoruptie_md",
+      "published": "2026-12-17T12:26:41Z",
+      "published_date": "2026-12-17",
+      "summary": "Parlamentul a adoptat reforma sistemului unitar de salarizare în sectorul bugetar, care prevede majorarea salariilor pentru peste 172.000 de angajați începând cu 1 ianuarie 2027. Guvernarea susține că modificările vor reduce inechitățile salariale și...",
+      "categories": [
+        "politica",
+        "justitie",
+        "securitate"
+      ],
+      "category_scores": {
+        "politica": 2,
+        "justitie": 1,
+        "securitate": 1
+      },
+      "investigative_score": 0,
+      "relevance_score": 4
+    },
+    {
+      "id": "3d5bafdfc698",
+      "title": "Alexandr Stoianoglo, felicitat de colegii din Parlament. Când va prelua oficial funcția de bașcan al Găgăuziei",
+      "url": "https://anticoruptie.md/ro/post_show/stiri/alexandr-stoianoglo-felicitat-de-colegii-din-parlament-cand-va-prelua-oficial-functia-de-bascan-al-gagauziei",
+      "source": "Anticorupție.md",
+      "source_key": "anticoruptie_md",
+      "published": "2026-12-17T12:26:41Z",
+      "published_date": "2026-12-17",
+      "summary": "Alexandr Stoianoglo a fost felicitat de colegii din Parlament după ce a câștigat alegerile pentru funcția de bașcan al Găgăuziei. Deputatul urmează să renunțe la mandatul parlamentar și să preia oficial conducerea autonomiei pe 11 decembrie. Cerem...",
+      "categories": [
+        "politica",
+        "justitie"
+      ],
+      "category_scores": {
+        "politica": 3,
+        "justitie": 1
+      },
+      "investigative_score": 0,
+      "relevance_score": 4
+    },
+    {
+      "id": "cea39984987a",
+      "title": "Trei foști polițiști din sectorul Botanica, vizați într-un dosar de corupție, condamnați la închisoare pentru abuz de serviciu",
+      "url": "https://anticoruptie.md/ro/post_show/dosare/trei-fosti-politisti-din-sectorul-botanica-vizati-intr-un-dosar-de-coruptie-condamnati-la-inchisoare-pentru-abuz-de-serviciu",
+      "source": "Anticorupție.md",
+      "source_key": "anticoruptie_md",
+      "published": "2026-12-17T12:26:43Z",
+      "published_date": "2026-12-17",
+      "summary": "Judecătoria Chișinău, sediul Buiucani, a pronunțat sentința de condamnare în privința a trei polițiști din cadrul Inspectoratului de Poliție Botanica, pentru săvârșirea infracțiunii de abuz de serviciu. Decizia, emisă în vineri, poate fi contestată l...",
+      "categories": [
+        "coruptie",
+        "justitie",
+        "politica"
+      ],
+      "category_scores": {
+        "coruptie": 1,
+        "justitie": 1,
+        "politica": 1,
+        "social": 1
+      },
+      "investigative_score": 0,
+      "relevance_score": 4
+    },
+    {
+      "id": "8948d979575a",
+      "title": "DOC// Investițiile Air Moldova rămân pe regim standby. Decizie nefavorabilă în prima instanță",
+      "url": "https://anticoruptie.md/ro/post_show/dosare/doc-investitiile-air-moldova-raman-pe-regim-standby-decizie-nefavorabila-in-prima-instanta",
+      "source": "Anticorupție.md",
+      "source_key": "anticoruptie_md",
+      "published": "2026-12-17T12:26:43Z",
+      "published_date": "2026-12-17",
+      "summary": "Air Moldova, compania care ar fi dirijată din umbră de polticianul fugar, Ilan Șor, a primit răspuns negativ la acțiunea în contencios administrativ împotriva Consiliului pentru Examinarea Investițiilor de Importanță pentru Securitatea Statului. Disp...",
+      "categories": [
+        "justitie",
+        "politica"
+      ],
+      "category_scores": {
+        "justitie": 3,
+        "politica": 1
+      },
+      "investigative_score": 0,
+      "relevance_score": 4
+    },
+    {
+      "id": "cb8c0338c729",
+      "title": "Vox/ Cum vor influența „alegerile” situația cetățenilor din stânga Nistrului?",
+      "url": "https://www.zdg.md/stiri/vox-cum-vor-influenta-alegerile-situatia-cetatenilor-din-stanga-nistrului/",
+      "source": "Ziarul de Gardă",
+      "source_key": "zdg_md",
+      "published": "2026-12-17T11:57:00Z",
+      "published_date": "2026-12-17",
+      "summary": "Pe 13 decembrie 2026, în stânga Nistrului s-au desfășurat așa-zisele alegeri pentru conducerea de facto a regiunii, nerecunoscute de autoritățile constituționale ale R. Moldova. Potrivit informațiilor publicate pe 14 decembrie 2026, Vitali Neagu a obținut peste 72 % din voturi, urmând să îl înlocuiască pe Vadim Krasnoselski. La scrutin au participat puțin peste 50 %...",
+      "categories": [
+        "politica",
+        "justitie"
+      ],
+      "category_scores": {
+        "politica": 2,
+        "justitie": 1
+      },
+      "investigative_score": 0,
+      "relevance_score": 3
+    },
+    {
+      "id": "88f34b6422a0",
+      "title": "Schemă de corupție la Vama Sculeni. Peste 20 de percheziții desfășurate de oamenii legii",
+      "url": "https://anticoruptie.md/ro/post_show/dosare/banuieli-de-coruptie-la-vama-sculeni-peste-20-de-perchezitii-desfasurate-de-oamenii-legii",
+      "source": "Anticorupție.md",
+      "source_key": "anticoruptie_md",
+      "published": "2026-12-17T12:29:54Z",
+      "published_date": "2026-12-17",
+      "summary": "Ofițerii Centrului Național Anticorupție (CNA), în comun cu procurorii Procuraturii Anticorupție (PA), efectuează 23 de percheziții într-o cauză penală pornită pe fapte de corupere pasivă și activă, care vizează introducerea ilegală a mărfurilor în R...",
+      "categories": [
+        "justitie"
+      ],
+      "category_scores": {
+        "justitie": 3
+      },
+      "investigative_score": 0,
+      "relevance_score": 3
+    },
+    {
+      "id": "b9c97e227d3a",
+      "title": "Fermierii, protejați încă șase luni împotriva executării silite. Guvernul a avizat prelungirea moratoriului",
+      "url": "https://anticoruptie.md/ro/post_show/stiri/fermierii-protejati-inca-sase-luni-impotriva-executarii-silite-guvernul-a-avizat-prelungirea-moratoriului",
+      "source": "Anticorupție.md",
+      "source_key": "anticoruptie_md",
+      "published": "2026-12-17T12:26:37Z",
+      "published_date": "2026-12-17",
+      "summary": "Fermierii afectați de calamitățile naturale din anii 2024–2025 ar putea beneficia de încă șase luni de protecție împotriva executării silite a bunurilor. Guvernul a avizat pozitiv inițiativa legislativă care prevede extinderea moratoriului de la 12 l...",
+      "categories": [
+        "coruptie",
+        "justitie",
+        "politica"
+      ],
+      "category_scores": {
+        "coruptie": 1,
+        "justitie": 1,
+        "politica": 1
+      },
+      "investigative_score": 0,
+      "relevance_score": 3
+    },
+    {
+      "id": "66f32b7170d9",
+      "title": "Noul bașcan al Găgăuziei, la prima ședință a Guvernului. Vasile Tofan: „Bine ați venit în echipă!”",
+      "url": "https://anticoruptie.md/ro/post_show/stiri/noul-bascan-al-gagauziei-la-prima-sedinta-a-guvernului-vasile-tofan-bine-ati-venit-in-echipa",
+      "source": "Anticorupție.md",
+      "source_key": "anticoruptie_md",
+      "published": "2026-12-17T12:26:38Z",
+      "published_date": "2026-12-17",
+      "summary": "Noul bașcan al Găgăuziei, Alexandr Stoianoglo, a participat miercuri, 16 decembrie, la prima sa ședință a Guvernului Republicii Moldova, după ce a depus jurământul în calitate de membru al Cabinetului de miniștri. Premierul Vasile Tofan i-a urat bun ...",
+      "categories": [
+        "politica",
+        "justitie"
+      ],
+      "category_scores": {
+        "politica": 2,
+        "justitie": 1
+      },
+      "investigative_score": 0,
+      "relevance_score": 3
+    },
+    {
+      "id": "100248810ec5",
+      "title": "LIVE// O nouă eră în relațiile Chișinău-Comrat. Bașcanul Găgăuziei, Alexandr Stoianoglo, devine membru al Guvernului",
+      "url": "https://anticoruptie.md/ro/post_show/stiri/live-o-noua-era-in-relatiile-chisinau-comrat-bascanul-gagauziei-alexandr-stoianoglo-devine-membru-al-guvernului",
+      "source": "Anticorupție.md",
+      "source_key": "anticoruptie_md",
+      "published": "2026-12-17T12:26:38Z",
+      "published_date": "2026-12-17",
+      "summary": "Alexandr Stoianoglo depune jurământul în calitate de membru al Guvernului. Ceremonia se desfășoară la sediul Președinției Republicii Moldova, iar evenimentul se desfășoară în prezența președintei Maia Sandu și a prim-ministrului Vasile Tofan. În d...",
+      "categories": [
+        "politica"
+      ],
+      "category_scores": {
+        "politica": 3
+      },
+      "investigative_score": 0,
+      "relevance_score": 3
+    },
+    {
+      "id": "e5b11aec3a16",
+      "title": "UE sancționează opt persoane și trei entități pentru manipulare informațională, inclusiv pentru discreditarea alegerilor din Moldova",
+      "url": "https://anticoruptie.md/ro/post_show/stiri/ue-il-sanctioneaza-pe-serghei-kiriyenko-si-pe-think-tank-ul-kremlinului-care-a-incercat-sa-discrediteze-alegerile-din-moldova",
+      "source": "Anticorupție.md",
+      "source_key": "anticoruptie_md",
+      "published": "2026-12-17T12:26:38Z",
+      "published_date": "2026-12-17",
+      "summary": "Consiliul Uniunii Europene a sancționat încă opt persoane și trei entități implicate în manipulare informațională și ingerințe străine, între care oficialul rus Serghei Kiriyenko și think tank-ul Kremlinului EISI, acuzat că a fost folosit pentru a di...",
+      "categories": [
+        "justitie",
+        "politica",
+        "media"
+      ],
+      "category_scores": {
+        "justitie": 1,
+        "politica": 1,
+        "media": 1
+      },
+      "investigative_score": 0,
+      "relevance_score": 3
+    },
+    {
+      "id": "770dfe5ee46c",
+      "title": "Congresul avocaților, 14-16 decembrie: rapoarte, bani, statut și o hotărâre de judecată care a reaprins disputa privind autonomia breslei",
+      "url": "https://anticoruptie.md/ro/post_show/stiri/congresul-avocatilor-14-16-decembrie-rapoarte-bani-statut-si-o-hotarare-de-judecata-care-a-reaprins-disputa-privind-autonomia-breslei",
+      "source": "Anticorupție.md",
+      "source_key": "anticoruptie_md",
+      "published": "2026-12-17T12:26:40Z",
+      "published_date": "2026-12-17",
+      "summary": "Uniunea Avocaților din Republica Moldova (UARM) își convoacă Congresul ordinar al avocaților pentru anul 2026 în perioada 14-16 decembrie 2026, în format mixt, cu prezență fizică și online. Timp de trei zile, avocații vor face bilanțul activității co...",
+      "categories": [
+        "justitie",
+        "politica"
+      ],
+      "category_scores": {
+        "justitie": 2,
+        "politica": 1
+      },
+      "investigative_score": 0,
+      "relevance_score": 3
+    },
+    {
+      "id": "5a6e691298d9",
+      "title": "Climatul investițional din Moldova, în raportul Departamentului de Stat al SUA: progrese reale spre UE, dar cu riscuri care încă sperie investitorii",
+      "url": "https://anticoruptie.md/ro/post_show/stiri/climatul-investitional-din-moldova-in-raportul-departamentului-de-stat-al-sua-progrese-reale-spre-ue-dar-cu-riscuri-care-inca-sperie-investitorii",
+      "source": "Anticorupție.md",
+      "source_key": "anticoruptie_md",
+      "published": "2026-12-17T12:26:40Z",
+      "published_date": "2026-12-17",
+      "summary": "Republica Moldova rămâne o țară cu direcție pro-europeană clară, economie în revenire și sector financiar mai solid decât acum câțiva ani, dar cu un climat de afaceri în care legile bune nu sunt aplicate la fel pentru toți, justiția inspiră încă ne...",
+      "categories": [
+        "justitie",
+        "politica"
+      ],
+      "category_scores": {
+        "justitie": 2,
+        "politica": 1
+      },
+      "investigative_score": 0,
+      "relevance_score": 3
+    },
+    {
+      "id": "49ba58e05cad",
+      "title": "Marile dosare de corupție din Moldova, așa cum le califică raportul Departamentului de Stat al SUA: „capturare a statului”, figuri „de neatins” și instituții în conflict",
+      "url": "https://anticoruptie.md/ro/post_show/dosare/marile-dosare-de-coruptie-din-moldova-asa-cum-le-califica-raportul-departamentului-de-stat-al-sua-capturare-a-statului-figuri-de-neatins-si-institutii-in-conflict",
+      "source": "Anticorupție.md",
+      "source_key": "anticoruptie_md",
+      "published": "2026-12-17T12:26:40Z",
+      "published_date": "2026-12-17",
+      "summary": "Departamentul de Stat al SUA constată, în raportul „2026 Investment Climate Statements: Moldova”, că, deși Republica Moldova a făcut pași pentru a adopta standarde europene și internaționale de combatere a corupției și crimei organizate, „corupția ră...",
+      "categories": [
+        "justitie",
+        "politica"
+      ],
+      "category_scores": {
+        "justitie": 2,
+        "politica": 1
+      },
+      "investigative_score": 0,
+      "relevance_score": 3
+    },
+    {
+      "id": "ade2e61e2c5c",
+      "title": "Raportul SUA: Corupția rămâne o problemă în Moldova, deși autoritățile au lansat al treilea val de reforme anticorupție",
+      "url": "https://anticoruptie.md/ro/post_show/stiri/raportul-sua-coruptia-ramane-o-problema-in-moldova-desi-autoritatile-au-lansat-al-treilea-val-de-reforme-anticoruptie",
+      "source": "Anticorupție.md",
+      "source_key": "anticoruptie_md",
+      "published": "2026-12-17T12:26:40Z",
+      "published_date": "2026-12-17",
+      "summary": "Deși Republica Moldova a făcut pași pentru a adopta standarde europene și internaționale de combatere a corupției și crimei organizate, corupția rămâne o problemă, se arată în Raportul Departamentului de Stat al SUA Investment Climate Statements: Mol...",
+      "categories": [
+        "justitie",
+        "politica"
+      ],
+      "category_scores": {
+        "justitie": 2,
+        "politica": 1
+      },
+      "investigative_score": 0,
+      "relevance_score": 3
+    },
+    {
+      "id": "faffc83e9e70",
+      "title": "Raportul SUA: Justiția din Moldova rămâne vulnerabilă la interferențe politice, în pofida reformei",
+      "url": "https://anticoruptie.md/ro/post_show/stiri/raportul-sua-justitia-din-moldova-ramane-vulnerabila-la-interferente-politice-in-pofida-reformei",
+      "source": "Anticorupție.md",
+      "source_key": "anticoruptie_md",
+      "published": "2026-12-17T12:26:41Z",
+      "published_date": "2026-12-17",
+      "summary": "Deși instanțele din Republica Moldova sunt independente din punct de vedere constituțional, sistemul judecătoresc rămâne vulnerabil și cu încredere scăzută din partea publicului, constată Departamentul de Stat al SUA în raportul său pentru 2026 privi...",
+      "categories": [
+        "justitie",
+        "politica",
+        "securitate"
+      ],
+      "category_scores": {
+        "justitie": 1,
+        "politica": 1,
+        "securitate": 1
+      },
+      "investigative_score": 0,
+      "relevance_score": 3
+    },
+    {
+      "id": "cf67e221d30d",
+      "title": "Sărbători după gratii pentru șeful Sindicatelor, Igor Zubcu. Arestul preventiv, prelungit cu încă 30 de zile",
+      "url": "https://anticoruptie.md/ro/post_show/dosare/sarbatori-dupa-gratii-pentru-seful-sindicatelor-igor-zubcu-arestul-preventiv-prelungit-cu-inca-30-de-zile",
+      "source": "Anticorupție.md",
+      "source_key": "anticoruptie_md",
+      "published": "2026-12-17T12:26:41Z",
+      "published_date": "2026-12-17",
+      "summary": "Președintele Confederației Naționale a Sindicatelor din Moldova (CNSM), Igor Zubcu, va petrece sărbătorile de iarnă în arest preventiv. Judecătoria Chișinău, sediul Ciocana, a dispus prelungirea măsurii preventive cu încă 30 de zile, la solicitarea p...",
+      "categories": [
+        "justitie",
+        "politica"
+      ],
+      "category_scores": {
+        "justitie": 2,
+        "politica": 1
+      },
+      "investigative_score": 0,
+      "relevance_score": 3
+    },
+    {
+      "id": "5085a5ed1a0b",
+      "title": "Vasile Costiuc ajunge pe mâna procurorilor. Ce spune Lilian Carp despre „făcătura” privind transportul de arme spre Ucraina",
+      "url": "https://anticoruptie.md/ro/post_show/stiri/vasile-costiuc-ajunge-pe-mana-procurorilor-ce-spune-lilian-carp-despre-facatura-privind-transportul-de-arme-spre-ucraina",
+      "source": "Anticorupție.md",
+      "source_key": "anticoruptie_md",
+      "published": "2026-12-17T12:26:41Z",
+      "published_date": "2026-12-17",
+      "summary": "Deputatul PAS Lilian Carp a sesizat Procuratura Generală, solicitând investigarea circumstanțelor în care un document fals despre un presupus transport de armament și muniții cu trenul de pasageri Chișinău–Kiev a ajuns în posesia deputatului Vasile C...",
+      "categories": [
+        "justitie",
+        "politica"
+      ],
+      "category_scores": {
+        "justitie": 2,
+        "politica": 1
+      },
+      "investigative_score": 0,
+      "relevance_score": 3
+    },
+    {
+      "id": "a5143e4cf733",
+      "title": "ATENȚIE: SMS-uri false cu „restituiri” pentru energie. Ministerul Muncii: Nu sunt de la autorități, nu accesați linkurile",
+      "url": "https://anticoruptie.md/ro/post_show/stiri/atentie-sms-uri-false-cu-restituiri-pentru-energie-ministerul-muncii-nu-sunt-de-la-autoritati-nu-accesati-linkurile",
+      "source": "Anticorupție.md",
+      "source_key": "anticoruptie_md",
+      "published": "2026-12-17T12:26:41Z",
+      "published_date": "2026-12-17",
+      "summary": "Ministerul Muncii și Protecției Sociale avertizează cetățenii cu privire la intensificarea tentativelor de fraudă privind Programul guvernamental „Ajutor la contor” și îi îndeamnă să manifeste maximă prudență și să ignore mesajele și linkurile suspec...",
+      "categories": [
+        "coruptie",
+        "justitie",
+        "politica"
+      ],
+      "category_scores": {
+        "coruptie": 1,
+        "justitie": 1,
+        "politica": 1
+      },
+      "investigative_score": 0,
+      "relevance_score": 3
+    },
+    {
+      "id": "3222316c7968",
+      "title": "Cancerul, a doua cauză de deces în Moldova: Guvernul aprobă un program de 2,48 miliarde de lei pentru depistare și tratament",
+      "url": "https://anticoruptie.md/ro/post_show/stiri/cancerul-a-doua-cauza-de-deces-in-moldova-guvernul-aproba-un-program-de-248-miliarde-de-lei-cu-peste-o-treime-din-bani-din-surse-externe",
+      "source": "Anticorupție.md",
+      "source_key": "anticoruptie_md",
+      "published": "2026-12-17T12:26:42Z",
+      "published_date": "2026-12-17",
+      "summary": "Pacienții oncologici vor fi depistați mai devreme, tratați mai aproape de casă și însoțiți pe tot parcursul bolii de un navigator dedicat. Un nou program național de control al cancerului pentru anii 2026-2030, aprobat recent de Guvern, prevede extin...",
+      "categories": [
+        "justitie",
+        "politica"
+      ],
+      "category_scores": {
+        "justitie": 2,
+        "politica": 1
+      },
+      "investigative_score": 0,
+      "relevance_score": 3
+    },
+    {
+      "id": "8671f9855c93",
+      "title": "Reguli mai clare și protecție sporită pentru pasageri în cazul zborurilor anulate sau întârziate prelungit",
+      "url": "https://anticoruptie.md/ro/post_show/stiri/reguli-mai-clare-si-protectie-sporita-pentru-pasageri-in-cazul-zborurilor-anulate-sau-intarziate-prelungit",
+      "source": "Anticorupție.md",
+      "source_key": "anticoruptie_md",
+      "published": "2026-12-17T12:26:42Z",
+      "published_date": "2026-12-17",
+      "summary": "Pasagerii care călătoresc cu avionul vor beneficia de o protecție sporită a drepturilor în raport cu operatorii aerieni și de reguli mai clare privind acordarea compensațiilor și a asistenței. Guvernul a aprobat, în ședința din 7 decembrie, modificăr...",
+      "categories": [
+        "justitie",
+        "politica",
+        "securitate"
+      ],
+      "category_scores": {
+        "justitie": 1,
+        "politica": 1,
+        "securitate": 1
+      },
+      "investigative_score": 0,
+      "relevance_score": 3
+    },
+    {
+      "id": "901dabc6dacf",
+      "title": "Gala Moldova Eco Energetică 2026: printre premianți un freelance al portalului Anticoruptie.md",
+      "url": "https://anticoruptie.md/ro/post_show/stiri/gala-ecoenergetica-printre-premianti",
+      "source": "Anticorupție.md",
+      "source_key": "anticoruptie_md",
+      "published": "2026-12-17T12:26:42Z",
+      "published_date": "2026-12-17",
+      "summary": "Jurnalista Eleonora Lisnic, colaboratoare freelance a portalului Anticoruptie.md, a câștigat premiul pentru cel mai bun material radio în cadrul concursului «Promovarea energiei durabile în Republica Moldova», organizat de Centrul Național pentru Ene...",
+      "categories": [
+        "coruptie",
+        "justitie",
+        "media"
+      ],
+      "category_scores": {
+        "coruptie": 1,
+        "justitie": 1,
+        "media": 1
+      },
+      "investigative_score": 0,
+      "relevance_score": 3
+    },
+    {
+      "id": "bdae58f2a271",
+      "title": "Fostul deputat Constantin Țuțu, condamnat la opt ani de închisoare, a fost adus sub escortă la dentist",
+      "url": "https://jurnal.md/ro/news/0627db20dcd32a05/video-fostul-deputat-constantin-tutu-condamnat-la-opt-ani-de-inchisoare-a-fost-adus-sub-escorta-la-dentist.html",
+      "source": "Jurnal.md",
+      "source_key": "jurnal_md",
+      "published": "",
+      "published_date": "",
+      "summary": "",
+      "categories": [
+        "justitie",
+        "politica"
+      ],
+      "category_scores": {
+        "justitie": 2,
+        "politica": 1
+      },
+      "investigative_score": 0,
+      "relevance_score": 3
+    },
+    {
+      "id": "79208d5b56d1",
+      "title": "VIDEO/ Ședința Parlamentului. Deputații au adoptat noua lege a investițiilor: reguli clare și predictibile pentru investitorii locali și străini",
+      "url": "https://www.zdg.md/stiri/video-sedinta-parlamentului-deputatii-au-adoptat-noua-lege-a-investitiilor-reguli-clare-si-predictibile-pentru-investitorii-locali-si-straini/",
+      "source": "Ziarul de Gardă",
+      "source_key": "zdg_md",
+      "published": "2026-12-17T11:20:00Z",
+      "published_date": "2026-12-17",
+      "summary": "Parlamentul va audia, în ședința plenară din 18 decembrie, Raportul privind gestionarea stării de urgență în sectoarele energetic și hidrologic, prezentat de Centrul Național de Management al Crizelor. Biroul permanent a aprobat suplimentul la ordinea de zi a ședințelor plenare ale Parlamentului pentru perioada 17-18 decembrie. În prima lectură, deputații vor examina proiectele de lege...",
+      "categories": [
+        "justitie",
+        "politica"
+      ],
+      "category_scores": {
+        "justitie": 1,
+        "politica": 1
+      },
+      "investigative_score": 0,
+      "relevance_score": 2
+    },
+    {
+      "id": "b04518802ad4",
+      "title": "VIDEO/ Au început lucrările de extindere la Aeroportul Internațional „Eugen Doga”. Ce trebuie să știe pasagerii despre perioada următoare",
+      "url": "https://www.zdg.md/stiri/stiri-sociale/video-au-inceput-lucrarile-de-extindere-la-aeroportul-international-eugen-doga-ce-trebuie-sa-stie-pasagerii-despre-perioada-urmatoare/",
+      "source": "Ziarul de Gardă",
+      "source_key": "zdg_md",
+      "published": "2026-12-17T10:51:43Z",
+      "published_date": "2026-12-17",
+      "summary": "Au început lucrările de extindere ale Aeroportului Internațional „Eugen Doga” – Chișinău, au anunțat autoritățile joi, 17 decembrie. Proiectul prevede reorganizarea zonelor de check-in și de procesare a bagajelor, construirea unor extensii pentru plecări și introducerea tehnologiilor moderne. Pentru călători, aceste schimbări înseamnă „mai mult loc înainte de îmbarcare, o mai bună organizare la controalele...",
+      "categories": [
+        "justitie"
+      ],
+      "category_scores": {
+        "justitie": 2
+      },
+      "investigative_score": 0,
+      "relevance_score": 2
+    },
+    {
+      "id": "5d5f616c478f",
+      "title": "Amendă record de 1,91 miliarde de euro pentru TikTok. UE acuză platforma că încurajează dependența utilizatorilor",
+      "url": "https://anticoruptie.md/ro/post_show/stiri/amenda-record-de-191-miliarde-de-euro-pentru-tiktok-ue-acuza-platforma-ca-incurajeaza-dependenta-utilizatorilor",
+      "source": "Anticorupție.md",
+      "source_key": "anticoruptie_md",
+      "published": "2026-12-17T12:32:06Z",
+      "published_date": "2026-12-17",
+      "summary": "Comisia Europeană a amendat compania TikTok cu 1,91 miliarde de euro pentru încălcarea Regulamentului privind serviciile digitale (DSA). Este cea mai mare sancțiune aplicată până acum în baza acestui regulament, iar Bruxelles-ul motivează decizia pri...",
+      "categories": [
+        "justitie"
+      ],
+      "category_scores": {
+        "justitie": 2
+      },
+      "investigative_score": 0,
+      "relevance_score": 2
+    },
+    {
+      "id": "8d69587da7a0",
+      "title": "Congresul Autorităților Locale din Moldova: „Niciunul dintre cele 20 de amendamente propuse nu a fost acceptat”",
+      "url": "https://anticoruptie.md/ro/post_show/stiri/congresul-autoritatilor-locale-din-moldova-niciunul-dintre-cele-20-de-amendamente-propuse-nu-a-fost-acceptat",
+      "source": "Anticorupție.md",
+      "source_key": "anticoruptie_md",
+      "published": "2026-12-17T12:26:36Z",
+      "published_date": "2026-12-17",
+      "summary": "Congresul Autorităților Locale din Moldova (CALM) a cerut amânarea votului final asupra reformei administrativ-teritoriale sau suspendarea aplicării amalgamării normative. Într-o adresare transmisă conducerii țării și tuturor deputaților, organizația...",
+      "categories": [
+        "justitie",
+        "politica"
+      ],
+      "category_scores": {
+        "justitie": 1,
+        "politica": 1
+      },
+      "investigative_score": 0,
+      "relevance_score": 2
+    },
+    {
+      "id": "69a50b5f834c",
+      "title": "«Compas european»: o nouă rubrică de analiză despre Europa și interesele marilor puteri, pe Anticoruptie.md",
+      "url": "https://anticoruptie.md/ro/post_show/stiri/compas-european-o-noua-rubrica-de-analiza-despre-europa-si-interesele-marilor-puteri-pe-anticoruptiemd",
+      "source": "Anticorupție.md",
+      "source_key": "anticoruptie_md",
+      "published": "2026-12-17T12:26:37Z",
+      "published_date": "2026-12-17",
+      "summary": "Portalul Anticoruptie.md lansează rubrica de analiză «Compas european», o platformă independentă care promovează gândirea critică și analiza factuală. Rubrica va fi susținută de politologul Denis Cenușa și va analiza interesele marilor puteri și s...",
+      "categories": [
+        "coruptie",
+        "justitie"
+      ],
+      "category_scores": {
+        "coruptie": 1,
+        "justitie": 1
+      },
+      "investigative_score": 0,
+      "relevance_score": 2
+    },
+    {
+      "id": "611b2f06a6c4",
+      "title": "Premierul Vasile Tofan preia interimatul funcției de ministru al Apărării",
+      "url": "https://anticoruptie.md/ro/post_show/stiri/premierul-vasile-tofan-preia-interimatul-functiei-de-ministru-al-apararii",
+      "source": "Anticorupție.md",
+      "source_key": "anticoruptie_md",
+      "published": "2026-12-17T12:26:37Z",
+      "published_date": "2026-12-17",
+      "summary": "Premierul Vasile Tofan va asigura interimatul funcției de ministru al Apărării, după demisia lui Anatolie Nosatîi. Decizia a fost luată în contextul anchetei privind presupuse acte de corupție în procesul de achiziții publice din cadrul instituției. ...",
+      "categories": [
+        "politica"
+      ],
+      "category_scores": {
+        "politica": 2
+      },
+      "investigative_score": 0,
+      "relevance_score": 2
+    },
+    {
+      "id": "447d23a5c983",
+      "title": "Se schimbă regulile la cumpărarea mașinilor second-hand, pentru a evita fraudele. Ce trebuie să știe cumpărătorii",
+      "url": "https://anticoruptie.md/ro/post_show/stiri/se-schimba-regulile-la-cumpararea-masinilor-pentru-a-evita-fraudele",
+      "source": "Anticorupție.md",
+      "source_key": "anticoruptie_md",
+      "published": "2026-12-17T12:26:38Z",
+      "published_date": "2026-12-17",
+      "summary": "Guvernul a aprobat un proiect care îi protejează pe cumpărătorii de mașini second-hand de fraudele cu acte și numere de identificare falsificate și scoate din circulație mașinile care nu mai pot fi reparate ca să circule în siguranță după accidente g...",
+      "categories": [
+        "justitie",
+        "politica"
+      ],
+      "category_scores": {
+        "justitie": 1,
+        "politica": 1
+      },
+      "investigative_score": 0,
+      "relevance_score": 2
+    },
+    {
+      "id": "84e153d6b5f1",
+      "title": "Wikipedia refuză să cedeze în fața amenințării Rusiei de a o declara „organizație indezirabilă”",
+      "url": "https://anticoruptie.md/ro/post_show/stiri/rusia-ameninta-sa-declare-wikipedia-organizatie-indezirabila-fondatorul-jimmy-wales-nu-incercam-sa-rasturnam-guvernul-rus",
+      "source": "Anticorupție.md",
+      "source_key": "anticoruptie_md",
+      "published": "2026-12-17T12:26:39Z",
+      "published_date": "2026-12-17",
+      "summary": "Fundația Wikimedia și fondatorul Wikipedia, Jimmy Wales, resping amenințarea autorităților ruse de a declara Wikipedia „organizație indezirabilă” și spun că enciclopedia nu va ceda cererilor de cenzură ale Moscovei. Aceasta după ce, în noiembrie, Pr...",
+      "categories": [
+        "justitie",
+        "media"
+      ],
+      "category_scores": {
+        "justitie": 1,
+        "media": 1
+      },
+      "investigative_score": 0,
+      "relevance_score": 2
+    },
+    {
+      "id": "99ace2f83934",
+      "title": "Experiența CIJM, promovată în Kârgâzstan: laborator pentru jurnaliști în cadrul Festivalului „Bir Duino”",
+      "url": "https://anticoruptie.md/ro/post_show/stiri/experienta-cijm-promovata-in-kargazstan-laborator-pentru-jurnalistii-in-cadrul-festivalului-bir-duino",
+      "source": "Anticorupție.md",
+      "source_key": "anticoruptie_md",
+      "published": "2026-12-17T12:26:40Z",
+      "published_date": "2026-12-17",
+      "summary": "Experiența Centrului de Investigații Jurnalistice din Moldova (CIJM) în combaterea propagandei și a corupției electorale a fost prezentată jurnaliștilor din Kârgâzstan, la Bișkek, în cadrul celei de-a XIX-a ediții a Festivalului Internațional de Film...",
+      "categories": [
+        "justitie",
+        "media"
+      ],
+      "category_scores": {
+        "justitie": 1,
+        "media": 1
+      },
+      "investigative_score": 0,
+      "relevance_score": 2
+    },
+    {
+      "id": "461a2494c11f",
+      "title": "Președinta CIJM, Cornelia Cozonac, membră a juriului Festivalului „Bir Duino – Kârgâzstan 2025”: „Prin filmul documentar putem ajunge și la oameni, și la instituțiile care trebuie să rezolve problemele”",
+      "url": "https://anticoruptie.md/ro/post_show/stiri/presedinta-cijm-cornelia-cozonac-membra-a-juriului-festivalului-bir-duino-kargazstan-2025-prin-filmul-documentar-putem-ajunge-si-la-oameni-si-la-institutiile-care-trebuie-sa-rezolve-problemele",
+      "source": "Anticorupție.md",
+      "source_key": "anticoruptie_md",
+      "published": "2026-12-17T12:26:40Z",
+      "published_date": "2026-12-17",
+      "summary": "Președinta Centrului de Investigații Jurnalistice din Moldova (CIJM), Cornelia Cozonac, a fost membră a juriului celei de-a XIX-a ediții a Festivalului Internațional de Film Documentar despre Drepturile Omului „Bir Duino – Kârgâzstan 2025”, desfășura...",
+      "categories": [
+        "media",
+        "social"
+      ],
+      "category_scores": {
+        "media": 1,
+        "social": 1
+      },
+      "investigative_score": 0,
+      "relevance_score": 2
+    },
+    {
+      "id": "8188b0f8ef4d",
+      "title": "Alarmă de securitate cibernetică: peste 575.000 de clienți ai companiilor aeriene, afectați de breșe de securitate",
+      "url": "https://anticoruptie.md/ro/post_show/stiri/alarma-de-securitate-cibernetica-peste-575000-de-clienti-ai-companiilor-aeriene-afectati-de-brese-de-securitate-amploarea-incidentului-wizz-air-ramane-necunoscuta",
+      "source": "Anticorupție.md",
+      "source_key": "anticoruptie_md",
+      "published": "2026-12-17T12:26:40Z",
+      "published_date": "2026-12-17",
+      "summary": "Datele personale a peste 575.000 de pasageri au fost compromise în urma unor breșe de securitate dezvăluite pe 11 decembrie, care au vizat companiile aeriene Ryanair și Jet2, printr-un furnizor extern de servicii de plată. Într-un incident separat, W...",
+      "categories": [
+        "justitie"
+      ],
+      "category_scores": {
+        "justitie": 2
+      },
+      "investigative_score": 0,
+      "relevance_score": 2
+    },
+    {
+      "id": "edeb2cc7fc3b",
+      "title": "Achizițiile publice: legi există, dar nu se aplică. Raportul SUA: achizițiile de mică valoare sunt fără transparență și predispuse la corupție",
+      "url": "https://anticoruptie.md/ro/post_show/achizitii-publice/achizitiile-publice-legi-exista-dar-nu-se-aplica-raportul-sua-achizitiile-de-mica-valoare-sunt-fara-transparenta-si-predispuse-la-coruptie",
+      "source": "Anticorupție.md",
+      "source_key": "anticoruptie_md",
+      "published": "2026-12-17T12:26:40Z",
+      "published_date": "2026-12-17",
+      "summary": "Republica Moldova are legi care reglementează conflictele de interese la atribuirea contractelor și procesul de achiziții publice, dar „aceste legi nu sunt aplicate efectiv”. Iar achizițiile de mică valoare „încă duc lipsă de transparență și sunt pre...",
+      "categories": [
+        "justitie",
+        "social"
+      ],
+      "category_scores": {
+        "justitie": 1,
+        "social": 1
+      },
+      "investigative_score": 0,
+      "relevance_score": 2
+    },
+    {
+      "id": "165caca76513",
+      "title": "O treime din populație lucrează peste hotare. Raportul SUA: Moldova ar putea pierde încă 20% din populație până în 2050",
+      "url": "https://anticoruptie.md/ro/post_show/stiri/o-treime-din-populatie-lucreaza-peste-hotare-raportul-sua-moldova-ar-putea-pierde-inca-20-din-populatie-pana-in-2050",
+      "source": "Anticorupție.md",
+      "source_key": "anticoruptie_md",
+      "published": "2026-12-17T12:26:40Z",
+      "published_date": "2026-12-17",
+      "summary": "Aproximativ o treime din populația Moldovei, peste 800.000 de cetățeni, trăiesc și muncesc în străinătate. Dacă tendințele actuale de emigrare continuă, Moldova va mai pierde 20% din populație până în 2050. Asta arată raportul Departamentului de Stat...",
+      "categories": [
+        "justitie",
+        "politica"
+      ],
+      "category_scores": {
+        "justitie": 1,
+        "politica": 1
+      },
+      "investigative_score": 0,
+      "relevance_score": 2
+    },
+    {
+      "id": "9d03c5d755d9",
+      "title": "Protest la Bruxelles: jurnaliștii cer Comisiei Europene acces la documente",
+      "url": "https://anticoruptie.md/ro/post_show/stiri/jurnalistii-au-protestat-la-bruxelles-dati-ne-acces-la-documente-ca-sa-ne-facem-meseria",
+      "source": "Anticorupție.md",
+      "source_key": "anticoruptie_md",
+      "published": "2026-12-17T12:26:41Z",
+      "published_date": "2026-12-17",
+      "summary": "Jurnaliști și reprezentanți ai organizațiilor de presă au cerut marți, 8 decembrie, în fața sediului Comisiei Europene, acces la documentele de interes public de care au nevoie pentru reportaje. Protestul a fost organizat de CPJ împreună cu EUobserve...",
+      "categories": [
+        "justitie",
+        "media"
+      ],
+      "category_scores": {
+        "justitie": 1,
+        "media": 1
+      },
+      "investigative_score": 0,
+      "relevance_score": 2
+    },
+    {
+      "id": "080b81163a76",
+      "title": "Parlamentul de la Chișinău a ratificat Acordul de cooperare tehnico-militară dintre R.Moldova și Ucraina",
+      "url": "https://anticoruptie.md/ro/post_show/stiri/parlamentul-de-la-chisinau-a-ratificat-acordul-de-cooperare-tehnico-militara-dintre-rmoldova-si-ucraina",
+      "source": "Anticorupție.md",
+      "source_key": "anticoruptie_md",
+      "published": "2026-12-17T12:26:41Z",
+      "published_date": "2026-12-17",
+      "summary": "Acordul de cooperare tehnico-militară dintre R.Moldova și Ucraina a fost ratificat, joi, de Parlamentul de la Chișinău. Documentul stabilește cadrul unei cooperări bilaterale în mai multe domenii, printre care modernizarea repararea și mentenanța teh...",
+      "categories": [
+        "justitie",
+        "politica"
+      ],
+      "category_scores": {
+        "justitie": 1,
+        "politica": 1
+      },
+      "investigative_score": 0,
+      "relevance_score": 2
+    },
+    {
+      "id": "590539e3311f",
+      "title": "Justiția europeană și inteligența artificială: 30 de țări folosesc cel puțin un instrument AI, față de 3 în 2022",
+      "url": "https://anticoruptie.md/ro/post_show/stiri/justitia-europeana-si-inteligenta-artificiala-30-de-tari-folosesc-cel-putin-un-instrument-ai-fata-de-3-in-2022",
+      "source": "Anticorupție.md",
+      "source_key": "anticoruptie_md",
+      "published": "2026-12-17T12:26:41Z",
+      "published_date": "2026-12-17",
+      "summary": "Treizeci de țări au raportat utilizarea a cel puțin unui instrument bazat pe inteligență artificială în sistemele lor judiciare în 2025, potrivit datelor Comisiei Europene pentru Eficiența Justiției (CEPEJ), organism al Consiliului Europei. Cifrele a...",
+      "categories": [
+        "justitie",
+        "securitate"
+      ],
+      "category_scores": {
+        "justitie": 1,
+        "securitate": 1
+      },
+      "investigative_score": 0,
+      "relevance_score": 2
+    },
+    {
+      "id": "674b7e20d198",
+      "title": "Corupția nu dispare peste noapte. Și nici nu-i pasă de discreditare",
+      "url": "https://anticoruptie.md/ro/post_show/blog/coruptia-nu-dispare-peste-noapte-si-nici-nu-i-pasa-de-discreditare",
+      "source": "Anticorupție.md",
+      "source_key": "anticoruptie_md",
+      "published": "2026-12-17T12:26:42Z",
+      "published_date": "2026-12-17",
+      "summary": "Corupția, într-o societate afectată de ani buni de acest viciu, nu dispare peste noapte, oricât de mult și-ar dori-o o conducere sau alta. Am spus-o de multe ori: în Moldova, corupția nu are cum să dispară printr-o simplă schimbare la vârf. Pentru...",
+      "categories": [
+        "justitie"
+      ],
+      "category_scores": {
+        "justitie": 2
+      },
+      "investigative_score": 0,
+      "relevance_score": 2
+    },
+    {
+      "id": "e9c6dc9ccdb4",
+      "title": "„Un deceniu al Generației Integrității”: zece ani în care voluntarii CNA le vorbesc tinerilor despre integritate",
+      "url": "https://anticoruptie.md/ro/post_show/stiri/un-deceniu-al-generatiei-integritatii-zece-ani-in-care-voluntarii-cna-le-vorbesc-tinerilor-despre-integritate",
+      "source": "Anticorupție.md",
+      "source_key": "anticoruptie_md",
+      "published": "2026-12-17T12:26:42Z",
+      "published_date": "2026-12-17",
+      "summary": "De zece ani, voluntarii Centrului Național Anticorupție (CNA) vorbesc cu tinerii din școlile și comunitățile Republicii Moldova despre integritate, despre cum pot recunoaște corupția și cum pot acționa atunci când se confruntă cu practici incorecte. ...",
+      "categories": [
+        "justitie"
+      ],
+      "category_scores": {
+        "justitie": 2
+      },
+      "investigative_score": 0,
+      "relevance_score": 2
+    },
+    {
+      "id": "af7eb6e592d1",
+      "title": "Sergiu Sochircă, președintele Ligii Islamice din Republica Moldova: „Sperăm ca apropierea de UE să aducă o schimbare reală de mentalitate”",
+      "url": "https://anticoruptie.md/ro/post_show/interviuri/presedintele-ligii-islamice-interviu",
+      "source": "Anticorupție.md",
+      "source_key": "anticoruptie_md",
+      "published": "2026-12-17T12:26:42Z",
+      "published_date": "2026-12-17",
+      "summary": "M-am întors recent dintr-o vizită de lucru pentru jurnaliști la Bruxelles. Pe străzile capitalei europene am văzut femei cu hijab mergând la serviciu, la universitate, la cumpărături, fără să atragă privirile nimănui. Diversitatea religioasă face par...",
+      "categories": [
+        "justitie",
+        "politica"
+      ],
+      "category_scores": {
+        "justitie": 1,
+        "politica": 1
+      },
+      "investigative_score": 0,
+      "relevance_score": 2
+    },
+    {
+      "id": "ef8fec373131",
+      "title": "Bunurile provenite din activități infracționale vor putea fi confiscate și în lipsa unei condamnări penale",
+      "url": "https://anticoruptie.md/ro/post_show/stiri/bunurile-provenite-din-activitati-infractionale-vor-putea-fi-confiscate-si-in-lipsa-unei-condamnari-penale",
+      "source": "Anticorupție.md",
+      "source_key": "anticoruptie_md",
+      "published": "2026-12-17T12:26:42Z",
+      "published_date": "2026-12-17",
+      "summary": "Combaterea criminalității organizate, creșterea siguranței cetățenilor și protejarea economiei de influența grupărilor criminale vor fi susținute prin noi instrumente de recuperare a bunurilor obținute din activități infracționale. Guvernul a aprobat...",
+      "categories": [
+        "justitie",
+        "politica"
+      ],
+      "category_scores": {
+        "justitie": 1,
+        "politica": 1
+      },
+      "investigative_score": 0,
+      "relevance_score": 2
+    },
+    {
+      "id": "142957101d3a",
+      "title": "«Amintește-ți numele tău», un documentar despre cetățeni din Asia Centrală ajunși în războiul Rusiei împotriva Ucrainei, prezentat la Chișinău",
+      "url": "https://anticoruptie.md/ro/post_show/stiri/aminteste-ti-numele-tau-un-documentar-despre-cetateni-din-asia-centrala-ajunsi-in-razboiul-rusiei-impotriva-ucrainei-prezentat-la-chisinau",
+      "source": "Anticorupție.md",
+      "source_key": "anticoruptie_md",
+      "published": "2026-12-17T12:26:43Z",
+      "published_date": "2026-12-17",
+      "summary": "Cum ajung cetățeni din Asia Centrală să lupte de partea Rusiei în războiul din Ucraina? Un film documentar al jurnalistului kârgâz Adil Turdukulov, prezentat săptămâna aceasta la Chișinău, caută răspunsul la această întrebare. Proiecția a avut loc în...",
+      "categories": [
+        "justitie",
+        "media"
+      ],
+      "category_scores": {
+        "justitie": 1,
+        "media": 1
+      },
+      "investigative_score": 0,
+      "relevance_score": 2
+    },
+    {
+      "id": "e800a4cb5e32",
+      "title": "16 state cer retragerea necondiționată a trupelor ruse din regiunea transnistreană. Moldova, menționată pentru prima dată într-o declarație comună",
+      "url": "https://anticoruptie.md/ro/post_show/stiri/16-state-cer-retragerea-neconditionata-a-trupelor-ruse-din-regiunea-transnistreana-moldova-mentionata-pentru-prima-data-intr-o-declaratie-comuna",
+      "source": "Anticorupție.md",
+      "source_key": "anticoruptie_md",
+      "published": "2026-12-17T12:26:43Z",
+      "published_date": "2026-12-17",
+      "summary": "Republica Moldova este menționată, pentru prima dată, într-o declarație comună semnată de 16 state participante la Reuniunea miniștrilor apărării din Europa de Sud-Est (SEDM), în contextul solicitării privind retragerea necondiționată a trupelor ruse...",
+      "categories": [
+        "justitie",
+        "politica"
+      ],
+      "category_scores": {
+        "justitie": 1,
+        "politica": 1
+      },
+      "investigative_score": 0,
+      "relevance_score": 2
+    },
+    {
+      "id": "8d58fb97e2b5",
+      "title": "Un singur șef în loc de 23. Moldsilva se transformă în Pădurile Moldovei",
+      "url": "https://anticoruptie.md/ro/post_show/stiri/un-singur-sef-in-loc-de-23-moldsilva-se-transforma-in-padurile-moldovei",
+      "source": "Anticorupție.md",
+      "source_key": "anticoruptie_md",
+      "published": "2026-12-17T12:26:43Z",
+      "published_date": "2026-12-17",
+      "summary": "23 de întreprinderi de stat din subordinea Agenției „Moldsilva” vor fi reorganizate într-o singură întreprindere - „Pădurile Moldovei”. Decizia are drept scop eficientizarea gestionării pădurilor, reducerea cheltuielilor administrative și creșterea i...",
+      "categories": [
+        "justitie",
+        "politica"
+      ],
+      "category_scores": {
+        "justitie": 1,
+        "politica": 1
+      },
+      "investigative_score": 0,
+      "relevance_score": 2
+    },
+    {
+      "id": "a58c479467cb",
+      "title": "Maib lansează campania de brand de Crăciun „Tu conduci sărbătorile” – o invitație de a redescoperi patrimoniul cultural al Moldovei prin tradițiile sale",
+      "url": "https://mold-street.com/noutate/maib-lanseaza-campania-de-brand-de-craciun-tu-conduci-sarbatorile-o-invitatie-de-a-redescoperi-patrimoniul-cultural-al-moldovei-prin-traditiile-sale",
+      "source": "Mold-Street",
+      "source_key": "mold_street",
+      "published": "",
+      "published_date": "",
+      "summary": "",
+      "categories": [
+        "justitie"
+      ],
+      "category_scores": {
+        "justitie": 2
+      },
+      "investigative_score": 0,
+      "relevance_score": 2
+    },
+    {
+      "id": "5f9d7a90e322",
+      "title": "Transportatori și vameși de la Postul Sculeni, vizați într-o schemă de corupție; CNA și procurorii desfășoară percheziții",
+      "url": "https://jurnal.md/ro/news/b9ef5e72462b2a2b/transportatori-si-vamesi-de-la-postul-sculeni-vizati-intr-o-schema-de-coruptie-cna-si-procurorii-desfasoara-perchezitii.html",
+      "source": "Jurnal.md",
+      "source_key": "jurnal_md",
+      "published": "",
+      "published_date": "",
+      "summary": "",
+      "categories": [
+        "justitie"
+      ],
+      "category_scores": {
+        "justitie": 2
+      },
+      "investigative_score": 0,
+      "relevance_score": 2
+    },
+    {
+      "id": "375cd29e4913",
+      "title": "Comunicăm. Producem. Plasăm.Crești împreună cu AGORA",
+      "url": "https://agora.md/media-kit",
+      "source": "Agora.md",
+      "source_key": "agora_md",
+      "published": "",
+      "published_date": "",
+      "summary": "Dezvoltăm istorii care ajung natural la oameni — prin parteneriate editoriale, conținut sponsorizat nativ, video, evenimente și acoperire multiplatformă.",
+      "categories": [
+        "justitie",
+        "media"
+      ],
+      "category_scores": {
+        "justitie": 1,
+        "media": 1
+      },
+      "investigative_score": 0,
+      "relevance_score": 2
+    },
+    {
+      "id": "231e1596f9a4",
+      "title": "LIVE TEXT/ O dronă rusească a lovit o gospodărie privată. Victime nu au fost înregistrate. Război în Ucraina, ziua 1758",
+      "url": "https://www.zdg.md/stiri/live-text-o-drona-ruseasca-a-lovit-o-gospodarie-privata-victime-nu-au-fost-inregistrate-razboi-in-ucraina-ziua-1758/",
+      "source": "Ziarul de Gardă",
+      "source_key": "zdg_md",
+      "published": "2026-12-17T09:25:00Z",
+      "published_date": "2026-12-17",
+      "summary": "UPDATE 11:20 O dronă rusească a lovit o gospodărie privată din Sloviansk, provocând un incendiu într-un garaj. Salvatorii au localizat incendiul, însă, din cauza activității intense a dronelor rusești și a pericolului pentru viața personalului, lucrările de stingere au fost suspendate. De această dată, nu au fost înregistrate victime. Cu toate acestea, forțele ruse continuă...",
+      "categories": [
+        "social"
+      ],
+      "category_scores": {
+        "social": 1
+      },
+      "investigative_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "75076ce6046f",
+      "title": "Cariera judecătorului Vladislav Negru, în mâinile membrilor CSM. Comisia Vetting a emis raport nefavorabil",
+      "url": "https://anticoruptie.md/ro/post_show/stiri/cariera-judecatorului-vladislav-negru-in-mainile-membrilor-csm-comisia-vetting-a-emis-raport-nefavorabil",
+      "source": "Anticorupție.md",
+      "source_key": "anticoruptie_md",
+      "published": "2026-12-17T12:26:36Z",
+      "published_date": "2026-12-17",
+      "summary": "Comisia Vetting propune nepromovarea evaluării externe de către judecătorul Vladislav Negru. Raportul urmează să ajungă pe masa membrilor Consiliului Superior al Magistraturii (CSM), care vor decide dacă aprobă sau nu constatările Comisiei. Compl...",
+      "categories": [
+        "politica"
+      ],
+      "category_scores": {
+        "politica": 1
+      },
+      "investigative_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "bbaa8bfc3544",
+      "title": "341 de jurnaliști se aflau în închisoare în întreaga lume la 1 decembrie 2026. Peste jumătate, reținuți sub acuzații antistatale – raport CPJ",
+      "url": "https://anticoruptie.md/ro/post_show/stiri/numarul-jurnalistilor-inchisi-a-ajuns-la-341-in-2026-majoritatea-fiind-acuzati-de-acte-anti-statale",
+      "source": "Anticorupție.md",
+      "source_key": "anticoruptie_md",
+      "published": "2026-12-17T12:26:36Z",
+      "published_date": "2026-12-17",
+      "summary": "La nivel global, la 1 decembrie 2026, 341 de jurnaliști erau închiși în legătură cu munca lor, peste jumătate dintre aceștia fiind reținuți sub acuzații antistatale, ceea ce reflectă un efort tot mai mare al autorităților de a califica jurnalismul dr...",
+      "categories": [
+        "politica"
+      ],
+      "category_scores": {
+        "politica": 1
+      },
+      "investigative_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "5b8c2f7a9a03",
+      "title": "Moldova ar putea avea o instituție de finanțare a dezvoltării, cu un capital de circa 6 miliarde de lei până în 2030",
+      "url": "https://anticoruptie.md/ro/post_show/stiri/moldova-ar-putea-avea-o-institutie-de-finantare-a-dezvoltarii-cu-un-capital-de-circa-6-miliarde-de-lei-pana-in-2030",
+      "source": "Anticorupție.md",
+      "source_key": "anticoruptie_md",
+      "published": "2026-12-17T12:26:37Z",
+      "published_date": "2026-12-17",
+      "summary": "Crearea unei instituții de finanțare a dezvoltării, care să reunească instrumentele de creditare și garantare pentru antreprenori, este principala recomandare a unui studiu lansat la 15 decembrie, la Chișinău, de Asociația Obștească „Parteneriate pen...",
+      "categories": [
+        "justitie"
+      ],
+      "category_scores": {
+        "justitie": 1
+      },
+      "investigative_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "be80c0d04357",
+      "title": "ANALIZĂ: 5 riscuri majore care pot schimba fața UE în 2027",
+      "url": "https://anticoruptie.md/ro/post_show/compas-european/denis-cenusa",
+      "source": "Anticorupție.md",
+      "source_key": "anticoruptie_md",
+      "published": "2026-12-17T12:26:37Z",
+      "published_date": "2026-12-17",
+      "summary": "O rubrică de analiză dedicată interacțiunii dintre interesele marilor puteri, transformările ordinii internaționale și riscurile geopolitice emergente. Uniunea Europeană pășește în anul 2027 cu incertitudini serioase privind capacitatea sa de a m...",
+      "categories": [
+        "justitie"
+      ],
+      "category_scores": {
+        "justitie": 1
+      },
+      "investigative_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "1640a6415d5c",
+      "title": "Chișinăul acuză Tiraspolul că a indus în eroare OSCE. Ce spune Valeriu Chiveri despe compromisa reuniune 1+1",
+      "url": "https://anticoruptie.md/ro/post_show/stiri/chisinaul-acuza-tiraspolul-ca-a-indus-in-eroare-osce-ce-spune-valeriu-chiveri-despe-compromisa-reuniunea-11",
+      "source": "Anticorupție.md",
+      "source_key": "anticoruptie_md",
+      "published": "2026-12-17T12:26:38Z",
+      "published_date": "2026-12-17",
+      "summary": "Reuniunea în formatul „1+1” dintre reprezentanții politici ai Chișinăului și Tiraspolului, propusă pentru această săptămână de Misiunea OSCE, nu a mai avut loc. Vicepremierul pentru Reintegrare, Valeriu Chiveri, acuză administrația de la Tiraspol că ...",
+      "categories": [
+        "politica"
+      ],
+      "category_scores": {
+        "politica": 1
+      },
+      "investigative_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "be9614d75fcd",
+      "title": "DOC// Angelica Caraman, cu un nou mandat la CEC. Maia Sandu a semnat decretul",
+      "url": "https://anticoruptie.md/ro/post_show/stiri/angelica-caraman-un-nou-mandat-la-conducerea-cec-maia-sandu-a-semnat-decretul",
+      "source": "Anticorupție.md",
+      "source_key": "anticoruptie_md",
+      "published": "2026-12-17T12:26:38Z",
+      "published_date": "2026-12-17",
+      "summary": "Angelica Caraman va exercita un nou mandat la Comisia Electorală Centrală (CEC), după ce președinta Republicii Moldova, Maia Sandu, a semnat decretul de numire în funcție. Potrivit documentului, Angelica Caraman este numită în calitate de membră a C...",
+      "categories": [
+        "coruptie"
+      ],
+      "category_scores": {
+        "coruptie": 1
+      },
+      "investigative_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "3637cb81240d",
+      "title": "Comitetul Consiliului Europei împotriva torturii cere închisorilor să țină cont de nevoile specifice ale femeilor deținute",
+      "url": "https://anticoruptie.md/ro/post_show/stiri/comitetul-consiliului-europei-impotriva-torturii-cere-inchisorilor-sa-tina-cont-de-nevoile-specifice-ale-femeilor-detinute",
+      "source": "Anticorupție.md",
+      "source_key": "anticoruptie_md",
+      "published": "2026-12-17T12:26:38Z",
+      "published_date": "2026-12-17",
+      "summary": "Comitetul pentru Prevenirea Torturii (CPT) al Consiliului Europei a publicat un nou standard prin care cere sistemelor penitenciare europene să adopte o abordare sensibilă la gen, care să respecte nevoile specifice ale femeilor, să le protejeze de re...",
+      "categories": [
+        "securitate"
+      ],
+      "category_scores": {
+        "securitate": 1
+      },
+      "investigative_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "e5d8bbdf531e",
+      "title": "O nouă dronă, în spațiul aerian al Republicii Moldova",
+      "url": "https://anticoruptie.md/ro/post_show/stiri/o-noua-drona-in-spatiul-aerian-al-republicii-moldova",
+      "source": "Anticorupție.md",
+      "source_key": "anticoruptie_md",
+      "published": "2026-12-17T12:26:38Z",
+      "published_date": "2026-12-17",
+      "summary": "Un obiect de zbor fără pilot, adică o dronă, a pătruns marți seară, la ora 18:16, în spațiul aerian al Republicii Moldova, dinspre Ucraina, și a părăsit spațiul aerian după 12 minute, în contextul atacurilor masive ale Federației Ruse asupra Ucrainei...",
+      "categories": [
+        "justitie"
+      ],
+      "category_scores": {
+        "justitie": 1
+      },
+      "investigative_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "0c256a7cdad2",
+      "title": "Salariul minim crește la 7.000 de lei, iar salariul mediu prognozat ajunge la 18.800 de lei din 2027",
+      "url": "https://anticoruptie.md/ro/post_show/stiri/salariul-minim-creste-la-7000-de-lei-iar-salariul-mediu-prognozat-ajunge-la-18800-de-lei-din-2027",
+      "source": "Anticorupție.md",
+      "source_key": "anticoruptie_md",
+      "published": "2026-12-17T12:26:38Z",
+      "published_date": "2026-12-17",
+      "summary": "Salariul minim pe țară va crește cu 700 de lei, de la 6.300 la 7.000 de lei lunar, adică o majorare de 11,1%, începând cu 1 ianuarie 2027. Guvernul a aprobat și creșterea salariului mediu lunar pe economie, prognozat pentru 2027, la 18.800 de lei. ...",
+      "categories": [
+        "politica"
+      ],
+      "category_scores": {
+        "politica": 1
+      },
+      "investigative_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "3d40df6f1743",
+      "title": "Fostul procuror general interimar Dumitru Robu riscă să nu treacă evaluarea externă. Ce a propus Comisia de vetting",
+      "url": "https://anticoruptie.md/ro/post_show/stiri/fostul-procuror-general-interimar-dumitru-robu-risca-sa-nu-treaca-evaluarea-externa-ce-a-propus-comisia-de-vetting",
+      "source": "Anticorupție.md",
+      "source_key": "anticoruptie_md",
+      "published": "2026-12-17T12:26:39Z",
+      "published_date": "2026-12-17",
+      "summary": "Comisia de evaluare a procurorilor a finalizat evaluarea externă a fostului procuror general interimar Dumitru Robu, în prezent adjunct interimar al șefului PCCOCS, și a propus nepromovarea evaluării acestuia, pe motiv că nu întrunește criteriul de i...",
+      "categories": [
+        "justitie"
+      ],
+      "category_scores": {
+        "justitie": 1
+      },
+      "investigative_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "80a32475703b",
+      "title": "„Un drept pe care nu-l cunoști este un drept pe care nu-l ai.” Protecția datelor în Moldova după GDPR",
+      "url": "https://anticoruptie.md/ro/post_show/interviuri/un-drept-pe-care-nu-l-cunosti-este-un-drept-pe-care-nu-l-ai-protectia-datelor-in-moldova-dupa-gdpr",
+      "source": "Anticorupție.md",
+      "source_key": "anticoruptie_md",
+      "published": "2026-12-17T12:26:39Z",
+      "published_date": "2026-12-17",
+      "summary": "Luna trecută am participat la o vizită de lucru pentru jurnaliști la Bruxelles. În discuțiile cu reprezentanți ai Serviciului European de Acțiune Externă (SEAE), inclusiv cu echipa responsabilă de relațiile cu Moldova și cu East StratCom Task Force, ...",
+      "categories": [
+        "justitie"
+      ],
+      "category_scores": {
+        "justitie": 1
+      },
+      "investigative_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "9eb2015ce406",
+      "title": "Ghid național pentru investigarea atacurilor asupra jurnaliștilor, lansat la Chișinău. Ce instrumente vor avea la dispoziție oamenii legii",
+      "url": "https://anticoruptie.md/ro/post_show/stiri/ghid-national-pentru-investigarea-atacurilor-asupra-jurnalistilor-lansat-la-chisinau-ce-instrumente-vor-avea-la-dispozitie-oamenii-legii",
+      "source": "Anticorupție.md",
+      "source_key": "anticoruptie_md",
+      "published": "2026-12-17T12:26:41Z",
+      "published_date": "2026-12-17",
+      "summary": "Un Ghid național privind investigarea atacurilor asupra jurnaliștilor a fost lansat joi, 10 decembrie, la Chișinău. Documentul este destinat consolidării capacităților instituțiilor de drept de a investiga cazurile de agresiune, amenințare și intimid...",
+      "categories": [
+        "justitie"
+      ],
+      "category_scores": {
+        "justitie": 1
+      },
+      "investigative_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "fcd08e2d2794",
+      "title": "ATENȚIE: Vestă reflectorizantă periculoasă. Un nou caz care confirmă că „lanțul de siguranță” se rupe",
+      "url": "https://anticoruptie.md/ro/post_show/stiri/atentie-vesta-reflectorizanta-periculoasa-de-categoria-ii-un-nou-caz-care-confirma-ca-lantul-de-siguranta-se-rupe",
+      "source": "Anticorupție.md",
+      "source_key": "anticoruptie_md",
+      "published": "2026-12-17T12:26:41Z",
+      "published_date": "2026-12-17",
+      "summary": "Inspectoratul de Stat pentru Supravegherea Produselor Nealimentare și Protecția Consumatorilor avertizează consumatorii despre o vestă reflectorizantă de categoria II, care nu îndeplinește cerințele de siguranță și poate pune în pericol viața celui c...",
+      "categories": [
+        "politica"
+      ],
+      "category_scores": {
+        "politica": 1
+      },
+      "investigative_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "ed8b9251f617",
+      "title": "O dronă a explodat în raionul Edineț, după ce două aparate de zbor au survolat ilegal spațiul aerian al Republicii Moldova",
+      "url": "https://anticoruptie.md/ro/post_show/stiri/o-drona-a-explodat-in-raionul-edinet-dupa-ce-doua-aparate-de-zbor-au-survolat-ilegal-spatiul-aerian-al-republicii-moldova",
+      "source": "Anticorupție.md",
+      "source_key": "anticoruptie_md",
+      "published": "2026-12-17T12:26:42Z",
+      "published_date": "2026-12-17",
+      "summary": "Fragmentele unei drone au fost descoperite în dimineața zilei de 9 decembrie, între localitățile Tîrnova și Trinca, raionul Edineț, după ce în zonă s-a auzit o bubuitură puternică. Incidentul s-a produs la scurt timp după ce două aparate de zbor fără...",
+      "categories": [
+        "justitie"
+      ],
+      "category_scores": {
+        "justitie": 1
+      },
+      "investigative_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "9dbc79d82ac5",
+      "title": "Dimineață, sub amenințarea dronelor. Două aparate de zbor au survolat ilegal spațiul aerian al Republicii Moldova",
+      "url": "https://anticoruptie.md/ro/post_show/stiri/noapte-sub-amenintarea-dronelor-doua-aparate-de-zbor-au",
+      "source": "Anticorupție.md",
+      "source_key": "anticoruptie_md",
+      "published": "2026-12-17T12:26:42Z",
+      "published_date": "2026-12-17",
+      "summary": "Două obiecte aeriene, dintre care unul identificat drept aparat de zbor fără pilot, au traversat neautorizat spațiul aerian al Republicii Moldova, în dimineața zilei de 8 decembrie. Incidentele au fost înregistrate în contextul atacurilor lansate de ...",
+      "categories": [
+        "justitie"
+      ],
+      "category_scores": {
+        "justitie": 1
+      },
+      "investigative_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "72e92b446c95",
+      "title": "UE propune interdicție sportivilor ruși sub drapelul Rusiei. Kremlinul vorbește despre „persecuție\" și „neonazism\"",
+      "url": "https://anticoruptie.md/ro/post_show/stiri/ue-propune-interzicerea-echipelor-ruse-sub-drapelul-rusiei-kremlinul-vorbeste-despre-persecutie-si-neonazism",
+      "source": "Anticorupție.md",
+      "source_key": "anticoruptie_md",
+      "published": "2026-12-17T12:26:42Z",
+      "published_date": "2026-12-17",
+      "summary": "Comisia Europeană propune, în cel de-al 22-lea pachet de sancțiuni, interzicerea echipelor și sportivilor ruși de a concura sub drapelul Rusiei la evenimente găzduite în UE, restricționarea sponsorizărilor ruse și interzicerea accesului cetățenilor r...",
+      "categories": [
+        "justitie"
+      ],
+      "category_scores": {
+        "justitie": 1
+      },
+      "investigative_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "71b89235ad1b",
+      "title": "Crucea Roșie din Moldova și Crucea Roșie Ucraineană au semnat un acord de cooperare pentru dezvoltare instituțională, pregătire și răspuns la dezastre și sprijinirea comunităților",
+      "url": "https://anticoruptie.md/ro/post_show/special/crucea-rosie-din-moldova-si-crucea-rosie-ucraineana-au-semnat-un-acord-de-cooperare-pentru-dezvoltare-institutionala-pregatire-si-raspuns-la-dezastre-si-sprijinirea-comunitatilor",
+      "source": "Anticorupție.md",
+      "source_key": "anticoruptie_md",
+      "published": "2026-12-17T12:26:43Z",
+      "published_date": "2026-12-17",
+      "summary": "Societatea de Cruce Roșie din Moldova și Crucea Roșie Ucraineană au semnat un Memorandum de Înțelegere care stabilește, pentru o perioadă de trei ani, cadrul cooperării bilaterale în domeniul dezvoltării instituționale, consolidării rețelelor de fili...",
+      "categories": [
+        "justitie"
+      ],
+      "category_scores": {
+        "justitie": 1
+      },
+      "investigative_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "9879a349aade",
+      "title": "JUSTIȚIA CLIMATICĂ: La Zubrești, femeile au cerut umbră pentru copii, iar comunitatea a transformat ideea în realitate",
+      "url": "https://anticoruptie.md/ro/post_show/special/justitia-climatica-la-zubresti-femeile-au-cerut-umbra-pentru-copii-iar-comunitatea-a-transformat-ideea-in-realitate",
+      "source": "Anticorupție.md",
+      "source_key": "anticoruptie_md",
+      "published": "2026-12-17T12:26:43Z",
+      "published_date": "2026-12-17",
+      "summary": "O problemă semnalată de femeile din satul Zubrești, raionul Strășeni, a devenit punctul de pornire al unui proiect de adaptare la schimbările climatice. Pe terenul de joacă de pe stadion au fost instalate opt pânze de umbrire și plantați 20 de platan...",
+      "categories": [
+        "afaceri"
+      ],
+      "category_scores": {
+        "afaceri": 1
+      },
+      "investigative_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "43f2a50d5c5f",
+      "title": "Zece morți și peste 50 de răniți, în urma atacului rusesc asupra Kievului. La nivel național, bilanțul ajunge la 24 de victime",
+      "url": "https://anticoruptie.md/ro/post_show/stiri/zece-morti-si-peste-50-de-raniti-in-urma-atacului-rusesc-asupra-kievului-la-nivel-national-bilantul-ajunge-la-24-de-victime",
+      "source": "Anticorupție.md",
+      "source_key": "anticoruptie_md",
+      "published": "2026-12-17T12:26:43Z",
+      "published_date": "2026-12-17",
+      "summary": "Zece persoane au fost ucise, iar alte peste 50 au fost rănite în urma atacului masiv lansat de armata rusă asupra capitalei Ucrainei, Kiev, noaptea trecută. În total, atacurile rusești asupra mai multor regiuni ale țării s-au soldat cu 24 de morți și...",
+      "categories": [
+        "social"
+      ],
+      "category_scores": {
+        "social": 1
+      },
+      "investigative_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "7b58981010b6",
+      "title": "Infrastructura unei rețele globale, destructurată la Chișinău. Peste 5.000 de escroci, blocați într-o operațiune comună SUA, Canada și Republica Moldova",
+      "url": "https://anticoruptie.md/ro/post_show/dosare/infrastructura-unei-retele-globale-destructurata-la-chisinau-peste-5000-de-escroci-blocati-intr-o-operatiune-comuna-sua-canada-si-republicii-moldova",
+      "source": "Anticorupție.md",
+      "source_key": "anticoruptie_md",
+      "published": "2026-12-17T12:26:43Z",
+      "published_date": "2026-12-17",
+      "summary": "Peste 5.000 de escroci care activau la nivel global au fost blocați în urma unei operațiuni internaționale desfășurate de autoritățile din Republica Moldova, Statele Unite și Canada. Acțiunea a vizat destructurarea infrastructurii IT din Chișinău, ut...",
+      "categories": [
+        "politica"
+      ],
+      "category_scores": {
+        "politica": 1
+      },
+      "investigative_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "fb0741844748",
+      "title": "Заблокированная трибуна и «Долой предателей». Депутаты PAS сократили число мэрий и убрали 32 района",
+      "url": "https://newsmaker.md/ru/zablokirovannaya-tribuna-i-doloi-predatelei-deputaty-pas-sokratili-chislo-merii-i-ubrali-32-raiona",
+      "source": "Newsmaker.md",
+      "source_key": "newsmaker_md",
+      "published": "",
+      "published_date": "",
+      "summary": "",
+      "categories": [
+        "justitie"
+      ],
+      "category_scores": {
+        "justitie": 1
+      },
+      "investigative_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "eb78d4a9540c",
+      "title": "Transoil, salvat de la incapacitate de plată: grupul lui Vaja Jhashi și-a prelungit linia de finanțare a exporturilor până la mijlocul lui 2027",
+      "url": "https://mold-street.com/noutate/transoil-salvat-de-la-incapacitate-de-plata-grupul-lui-vaja-jhashi-si-a-prelungit-linia-de-finantare-a-exporturilor-pana-la-mijlocul-lui-2027",
+      "source": "Mold-Street",
+      "source_key": "mold_street",
+      "published": "",
+      "published_date": "",
+      "summary": "",
+      "categories": [
+        "justitie"
+      ],
+      "category_scores": {
+        "justitie": 1
+      },
+      "investigative_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "71f906e1e80c",
+      "title": "Maib launches its Christmas brand campaign, “You drive the holidays” – an invitation to rediscover Moldova’s cultural heritage through its winter traditions",
+      "url": "https://mold-street.com/noutate/maib-launches-its-christmas-brand-campaign-you-drive-the-holidays-an-invitation-to-rediscover-moldovas-cultural-heritage-through-its-winter-traditions",
+      "source": "Mold-Street",
+      "source_key": "mold_street",
+      "published": "",
+      "published_date": "",
+      "summary": "",
+      "categories": [
+        "justitie"
+      ],
+      "category_scores": {
+        "justitie": 1
+      },
+      "investigative_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "a16791f3344b",
+      "title": "Maia Sandu și Vasile Tofan au salutat decizia statelor UE de a da undă...",
+      "url": "https://jurnal.md/ro/news/51a6b9c2bc73e8ee/maia-sandu-si-vasile-tofan-au-salutat-decizia-statelor-ue-de-a-da-unda-verde-deschiderii-ultimelor-capitole-de-negociere.html",
+      "source": "Jurnal.md",
+      "source_key": "jurnal_md",
+      "published": "",
+      "published_date": "",
+      "summary": "",
+      "categories": [
+        "politica"
+      ],
+      "category_scores": {
+        "politica": 1
+      },
+      "investigative_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "8872602cc979",
+      "title": "Noutăţile partenerilor",
+      "url": "https://jurnal.md/ro/news/6755185b29dca840/2027-de-stele-cadou-la-conectarea-la-starnet.html",
+      "source": "Jurnal.md",
+      "source_key": "jurnal_md",
+      "published": "",
+      "published_date": "",
+      "summary": "",
+      "categories": [
+        "justitie"
+      ],
+      "category_scores": {
+        "justitie": 1
+      },
+      "investigative_score": 0,
+      "relevance_score": 1
+    },
+    {
+      "id": "cfdc663e8755",
+      "title": "Ungaria și Slovacia și-au ridicat veto-ul. UE vrea deschiderea tuturor clusterelor de negociere cu Ucraina și Republica Moldova până la sfârșitul anului",
+      "url": "https://anticoruptie.md/ro/post_show/stiri/ungaria-si-slovacia-si-au-ridicat-veto-ul-ue-vrea-deschiderea-tuturor-clusterelor-de-negociere-cu-ucraina-si-republica-moldova-pana-la-sfarsitul-anului",
+      "source": "Anticorupție.md",
+      "source_key": "anticoruptie_md",
+      "published": "2026-12-17T12:26:37Z",
+      "published_date": "2026-12-17",
+      "summary": "Consiliul European a confirmat, miercuri seara, la Bruxelles, obiectivul de a deschide până la sfârșitul acestui an toate clusterele de negociere rămase pentru aderarea Ucrainei și a Republicii Moldova la Uniunea Europeană, după ce Ungaria și Slovaci...",
+      "categories": [],
+      "category_scores": {},
+      "investigative_score": 0,
+      "relevance_score": 0
+    },
+    {
+      "id": "688d92c2ba78",
+      "title": "DOC// Filip Kirkorov, „ultimul cântec” în Republica Moldova. Decizie irevocabilă",
+      "url": "https://anticoruptie.md/ro/post_show/dosare/doc-filip-kirkorov-ultimul-cantec-in-republica-moldova-decizie-irevocabila",
+      "source": "Anticorupție.md",
+      "source_key": "anticoruptie_md",
+      "published": "2026-12-17T12:26:36Z",
+      "published_date": "2026-12-17",
+      "summary": "Intepretul Filip Kirkorov a pierdut irevocabil procesul împotriva Inspectoratului General al Poliţiei de Frontieră, care i-a interzis, în iulie 2022, intrarea în Republica Moldova. Vedeta din Federația Rusă, care și-a început cariera muzicală la Chiș...",
+      "categories": [],
+      "category_scores": {},
+      "investigative_score": 0,
+      "relevance_score": 0
+    },
+    {
+      "id": "1f83b4b57272",
+      "title": "Regizorul Andrey Zvyagintsev, care i-a cerut lui Putin să oprească „carnagiul” din Ucraina, a devenit cetățean al Republicii Moldova",
+      "url": "https://anticoruptie.md/ro/post_show/stiri/regizorul-andrey-zvyagintsev-care-i-a-cerut-lui-putin-sa-inceteze-carnagiul-din-ucraina-a-devenit-cetatean-al-republicii-moldova",
+      "source": "Anticorupție.md",
+      "source_key": "anticoruptie_md",
+      "published": "2026-12-17T12:26:37Z",
+      "published_date": "2026-12-17",
+      "summary": "Președinta Maia Sandu a semnat astăzi decretul privind acordarea cetățeniei Republicii Moldova regizorului Andrey Zvyagintsev. „Andrey Zvyagintsev spune în filmele sale adevărul despre Rusia. De astăzi este cetățean al Republicii Moldova, o țară l...",
+      "categories": [],
+      "category_scores": {},
+      "investigative_score": 0,
+      "relevance_score": 0
+    },
+    {
+      "id": "09ae4dd9f68c",
+      "title": "Șapte persoane au fost ucise în urma unui atac rusesc cu rachete balistice asupra Kievului. 12 oameni au fost răniți",
+      "url": "https://anticoruptie.md/ro/post_show/stiri/sapte-persoane-au-fost-ucise-in-urma-unui-atac-rusesc-cu-rachete-balistice-asupra-kievului-12-oameni-au-fost-raniti",
+      "source": "Anticorupție.md",
+      "source_key": "anticoruptie_md",
+      "published": "2026-12-17T12:26:38Z",
+      "published_date": "2026-12-17",
+      "summary": "Șapte persoane au fost ucise, iar alte 12 au fost rănite în urma unui atac rusesc cu rachete balistice asupra capitalei Ucrainei, Kiev. Printre răniți se numără și trei copii, anunță autoritățile ucrainene, citate de UNIAN. Potrivit primarului Kie...",
+      "categories": [],
+      "category_scores": {},
+      "investigative_score": 0,
+      "relevance_score": 0
+    },
+    {
+      "id": "9f22de98f1ca",
+      "title": "Maia Sandu a retras cetățenia Republicii Moldova pentru 41 de persoane din structuri militare și de securitate ilegale din regiunea transnistreană",
+      "url": "https://anticoruptie.md/ro/post_show/stiri/maia-sandu-a-retras-cetatenia-republicii-moldova-pentru-41-de-persoane-din-structuri-militare-si-de-securitate-ilegale-din-regiunea-transnistreana",
+      "source": "Anticorupție.md",
+      "source_key": "anticoruptie_md",
+      "published": "2026-12-17T12:26:38Z",
+      "published_date": "2026-12-17",
+      "summary": "Președinta Maia Sandu a retras cetățenia Republicii Moldova pentru 41 de persoane care activează în structuri militare și de securitate dislocate sau constituite ilegal în regiunea transnistreană, regiune condusă de un regim neconstituțional. Șefa st...",
+      "categories": [],
+      "category_scores": {},
+      "investigative_score": 0,
+      "relevance_score": 0
+    },
+    {
+      "id": "93647dc7d849",
+      "title": "Atac rusesc asupra regiunii Kiev. 16 rachete balistice lansate în mai puțin de o oră",
+      "url": "https://anticoruptie.md/ro/post_show/stiri/atac-rusesc-cu-16-rachete-balistice-asupra-kievului-sunt-morti-si-raniti",
+      "source": "Anticorupție.md",
+      "source_key": "anticoruptie_md",
+      "published": "2026-12-17T12:26:41Z",
+      "published_date": "2026-12-17",
+      "summary": "Două persoane au murit, iar alte șase au fost rănite în urma unui atac lansat de armata rusă în noaptea de 11 decembrie asupra raionului Bucea, din regiunea Kiev. Printre persoanele rănite se numără doi copii mici, care au suferit reacții acute la st...",
+      "categories": [],
+      "category_scores": {},
+      "investigative_score": 0,
+      "relevance_score": 0
+    },
+    {
+      "id": "ead64b0ad6c0",
+      "title": "Adolescenți recrutați online pentru atacuri în Ucraina. Serviciile ruse ar folosi jocuri și canale de Telegram pentru a-i convinge să dea foc, să otrăvească sau să împuște",
+      "url": "https://anticoruptie.md/ro/post_show/stiri/adolescenti-recrutati-online-pentru-atacuri-in-ucraina-serviciile-ruse-ar-folosi-jocuri-si-canale-de-telegram-pentru-a-i-convinge-sa-dea-foc-sa-otraveasca-sau-sa-impuste",
+      "source": "Anticorupție.md",
+      "source_key": "anticoruptie_md",
+      "published": "2026-12-17T12:26:42Z",
+      "published_date": "2026-12-17",
+      "summary": "Adolescenți din Ucraina sunt recrutați online, prin jocuri și canale de Telegram, pentru a comite, la comanda serviciilor ruse, atacuri armate în școli, incendieri și sabotaje, susțin autoritățile ucrainene. Între 2024 și 2026, 365 de adolescenți au ...",
+      "categories": [],
+      "category_scores": {},
+      "investigative_score": 0,
+      "relevance_score": 0
+    },
+    {
+      "id": "a89fd370ff99",
+      "title": "Ambasadoarea UE: Progresele Moldovei în justiție au fost evaluate pozitiv de Comisia Europeană, dar sunt necesare rezultate concrete în dosarele de corupție la nivel înalt",
+      "url": "https://anticoruptie.md/ro/post_show/stiri/ambasadoarea-ue-progresele-moldovei-in-justitie-au-fost-evaluate-pozitiv-de-comisia-europeana-dar-sunt-necesare-rezultate-concrete-in-dosarele-de-coruptie-la-nivel-inalt",
+      "source": "Anticorupție.md",
+      "source_key": "anticoruptie_md",
+      "published": "2026-12-17T12:26:43Z",
+      "published_date": "2026-12-17",
+      "summary": "Progresele înregistrate de Republica Moldova în domeniul justiției au fost evaluate pozitiv de Comisia Europeană, însă autoritățile trebuie să obțină rezultate concrete în dosarele de corupție la nivel înalt, să reducă durata examinării cauzelor și s...",
+      "categories": [],
+      "category_scores": {},
+      "investigative_score": 0,
+      "relevance_score": 0
+    },
+    {
+      "id": "ee52cf427763",
+      "title": "Moldova se aliniază sancțiunilor UE. 32 de posturi și agenții media ruse ar putea fi interzise",
+      "url": "https://anticoruptie.md/ro/post_show/stiri/moldova-se-aliniaza-sanctiunilor-ue-32-de-posturi-si-agentii-media-ruse-ar-putea-fi-interzise",
+      "source": "Anticorupție.md",
+      "source_key": "anticoruptie_md",
+      "published": "2026-12-17T12:26:43Z",
+      "published_date": "2026-12-17",
+      "summary": "Republica Moldova a început pregătirile pentru alinierea la sancțiunile Uniunii Europene care vizează 32 de instituții și platforme media din Federația Rusă. Printre acestea se numără Russia Today, Sputnik, RIA Novosti, Pervîi Kanal, NTV și Izvestia....",
+      "categories": [],
+      "category_scores": {},
+      "investigative_score": 0,
+      "relevance_score": 0
+    },
+    {
+      "id": "9922398650dc",
+      "title": "Кишинев открывает кошелек для Приднестровья? 5 вопросов о Фонде конвергенции",
+      "url": "https://newsmaker.md/ru/kak-budet-rabotat-reintegracziya-5-voprosov-o-fonde-konvergenczii",
+      "source": "Newsmaker.md",
+      "source_key": "newsmaker_md",
+      "published": "",
+      "published_date": "",
+      "summary": "DUOMO. Когда качество — не просто слово, это обязательство",
+      "categories": [],
+      "category_scores": {},
+      "investigative_score": 0,
+      "relevance_score": 0
+    },
+    {
+      "id": "09fa5efa0fc3",
+      "title": "Молдова откроет последние два кластера переговоров о вступлении в ЕС. Впереди — переговоры по всем 33 главам",
+      "url": "https://newsmaker.md/ru/moldova-otkroet-poslednie-dva-klastera-peregovorov-o-vstuplenii-v-es-vperedi-peregovory-po-vsem-33-glavam",
+      "source": "Newsmaker.md",
+      "source_key": "newsmaker_md",
+      "published": "",
+      "published_date": "",
+      "summary": "",
+      "categories": [],
+      "category_scores": {},
+      "investigative_score": 0,
+      "relevance_score": 0
+    },
+    {
+      "id": "035c34eb147d",
+      "title": "Жителям левобережья Днестра стали доступны молдавские телеканалы. В ОБСЕ назвали это «важным шагом»",
+      "url": "https://newsmaker.md/ru/jitelyam-levoberejya-dnestra-stali-dostupny-moldavskie-telekanaly-v-obse-nazvali-eto-vajnym-shagom",
+      "source": "Newsmaker.md",
+      "source_key": "newsmaker_md",
+      "published": "",
+      "published_date": "",
+      "summary": "",
+      "categories": [],
+      "category_scores": {},
+      "investigative_score": 0,
+      "relevance_score": 0
+    },
+    {
+      "id": "138d02b3059c",
+      "title": "simbol",
+      "url": "https://mold-street.com/noutate/exporturile-moldovei-au-crescut-cu-aproape-10-in-zece-luni-oleaginoasele-si-cerealele-domina-livrarile-iar-romania-si-turcia-conduc-topul-destinatiilor",
+      "source": "Mold-Street",
+      "source_key": "mold_street",
+      "published": "",
+      "published_date": "",
+      "summary": "",
+      "categories": [],
+      "category_scores": {},
+      "investigative_score": 0,
+      "relevance_score": 0
+    },
+    {
+      "id": "123ae2e9e55e",
+      "title": "Maib запускает рождественскую бренд кампанию «Tu conduci sărbătorile» - приглашение заново открыть культурное наследие Молдовы через её зимние традиции",
+      "url": "https://mold-street.com/noutate/maib-zapuskaet-rozdestvenskuiu-brend-kampaniiu-tu-conduci-sarbatorile-priglasenie-zanovo-otkryt-kulturnoe-nasledie-moldovy-cerez-ee-zimnie-tradicii",
+      "source": "Mold-Street",
+      "source_key": "mold_street",
+      "published": "",
+      "published_date": "",
+      "summary": "",
+      "categories": [],
+      "category_scores": {},
+      "investigative_score": 0,
+      "relevance_score": 0
+    },
+    {
+      "id": "a6c991cfa405",
+      "title": "Banca Națională menține rata de bază la cel mai ridicat nivel înregistrat din aprilie 2023",
+      "url": "https://mold-street.com/noutate/banca-nationala-mentine-rata-de-baza-la-cel-mai-ridicat-nivel-inregistrat-din-aprilie-2023",
+      "source": "Mold-Street",
+      "source_key": "mold_street",
+      "published": "",
+      "published_date": "",
+      "summary": "",
+      "categories": [],
+      "category_scores": {},
+      "investigative_score": 0,
+      "relevance_score": 0
+    },
+    {
+      "id": "3bf2ad05ffc7",
+      "title": "Cinci proiecte tech din Moldova, premiate la MITP Awards 2026. Un startup primește finanțare dublă",
+      "url": "https://mold-street.com/noutate/cinci-proiecte-tech-din-moldova-premiate-la-mitp-awards-2026-un-startup-primeste-finantare-dubla",
+      "source": "Mold-Street",
+      "source_key": "mold_street",
+      "published": "",
+      "published_date": "",
+      "summary": "",
+      "categories": [],
+      "category_scores": {},
+      "investigative_score": 0,
+      "relevance_score": 0
+    },
+    {
+      "id": "904af493e629",
+      "title": "Republica Moldova va deschide vineri la Bruxelles ultimele două clustere...",
+      "url": "https://jurnal.md/ro/news/93846431b21dd8f2/republica-moldova-va-deschide-vineri-la-bruxelles-ultimele-doua-clustere-de-negocieri-de-aderare-la-ue.html",
+      "source": "Jurnal.md",
+      "source_key": "jurnal_md",
+      "published": "",
+      "published_date": "",
+      "summary": "",
+      "categories": [],
+      "category_scores": {},
+      "investigative_score": 0,
+      "relevance_score": 0
+    },
+    {
+      "id": "8fe8b695d724",
+      "title": "Cu poftă de upgrade, Victoriabank lansează VB24, o nouă aplicație de banking",
+      "url": "https://jurnal.md/ro/news/47a07d0bf07718ef/cu-pofta-de-upgrade-victoriabank-lanseaza-vb24-o-noua-aplicatie-de-banking.html",
+      "source": "Jurnal.md",
+      "source_key": "jurnal_md",
+      "published": "",
+      "published_date": "",
+      "summary": "",
+      "categories": [],
+      "category_scores": {},
+      "investigative_score": 0,
+      "relevance_score": 0
+    }
+  ]
+}
